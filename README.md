@@ -1,4 +1,4 @@
-# Hi, I'm Raidh Waleed 👋
+# Hi, I'm Raidh Shaaz Waleed 👋
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
