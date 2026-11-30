@@ -3,8 +3,10 @@
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
 
-## 🧮 Merged Lean 4 contributions
+## 🧮 Merged Lean 4 contributions (7)
 
+- [Fuzzy filters formalization (FORM-20302)](https://github.com/Okidoki9903/unsolved-science/pull/1478), Unsolved Science
+- [Problem 2.5: sphere-to-ellipsoid reduction](https://github.com/Okidoki9903/unsolved-science/pull/1489), Unsolved Science
 - [Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034), Unsolved Science
 - [No finite semigroup has a non-cancellative S/~o (independent replication)](https://github.com/Okidoki9903/unsolved-science/pull/1110), Unsolved Science
 - [Problem 8: ellipse vector-sum inequality and normalized sharpness](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
