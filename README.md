@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
 
-![merged](https://img.shields.io/badge/merged-41-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-30_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-44-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-33_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -14,7 +14,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)**, a real physics proof merged into the Lean community's Physlib
 - 🧠 **[Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)**, approved at Google DeepMind
 
-## 🏛 Meta FAIR ATLAS: 12 proofs and 18 formal statements
+## 🏛 Meta FAIR ATLAS: 12 proofs and 21 formal statements
 
 <details>
 <summary><b>12 proofs</b> (number theory, Fibonacci and Lucas identities)</summary>
@@ -35,7 +35,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 </details>
 
 <details>
-<summary><b>18 formal statements</b> (physics and astrophysics)</summary>
+<summary><b>21 formal statements</b> (physics and astrophysics)</summary>
 
 - ✅ [Non-paralyzable dead-time correction](https://github.com/facebookresearch/atlas-lean/pull/14585)
 - ✅ [Positive spanning sets and first-order form closure](https://github.com/facebookresearch/atlas-lean/pull/14643)
@@ -55,10 +55,13 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Doppler-broadened line profile](https://github.com/facebookresearch/atlas-lean/pull/14600)
 - ✅ [Helical motion of a charge in a uniform magnetic field](https://github.com/facebookresearch/atlas-lean/pull/14642)
 - ✅ [Field of charged sheets and parallel-plate capacitance](https://github.com/facebookresearch/atlas-lean/pull/14658)
+- ✅ [Earnshaw's theorem](https://github.com/facebookresearch/atlas-lean/pull/14640)
+- ✅ [Gray atmosphere temperature in the Eddington approximation](https://github.com/facebookresearch/atlas-lean/pull/14645)
+- ✅ [Reynolds equation from the lubrication approximation](https://github.com/facebookresearch/atlas-lean/pull/14648)
 
 </details>
 
-## 🧠 Google DeepMind formal-conjectures (6 approved)
+## 🧠 Google DeepMind formal-conjectures (9 approved)
 
 <details>
 <summary>Show all</summary>
@@ -69,6 +72,9 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Two prime-factor cases of Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
 - ✅ [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
 - ✅ [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823)
+- ✅ [Written on the Wall II conjectures 232, 235, 247 and more](https://github.com/google-deepmind/formal-conjectures/pull/8824)
+- ✅ [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
+- ✅ [Erdős Problem 346 variant](https://github.com/google-deepmind/formal-conjectures/pull/8929)
 
 </details>
 
