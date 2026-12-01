@@ -4,22 +4,27 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
 
-![merged](https://img.shields.io/badge/merged-44-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-33_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-61-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-50_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
 - 📄 **[Gcd of sums of Fibonacci and Lucas cubes](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)**, my own result: exact formulas answering Question 6.1 of Mbirika and Spilker (Fibonacci Quarterly, 2022), fully proved in Lean 4
+- 🖥 **[Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)**, a classic of computability theory proved in Meta FAIR's ATLAS
 - 🧮 **[No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)**, a full proof merged into Meta FAIR's ATLAS
 - 📐 **[Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)**, a classic inequality proved in ATLAS
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)**, a conjecture disproved in Lean 4
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)**, a real physics proof merged into the Lean community's Physlib
 - 🧠 **[Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)**, approved at Google DeepMind
 
-## 🏛 Meta FAIR ATLAS: 12 proofs and 21 formal statements
+## 🏛 Meta FAIR ATLAS: 16 proofs and 34 formal statements
 
 <details>
-<summary><b>12 proofs</b> (number theory, Fibonacci and Lucas identities)</summary>
+<summary><b>16 proofs</b> (number theory, computability, Fibonacci and Lucas identities)</summary>
 
+- ✅ [Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)
+- ✅ [Alzer–Richards identity for Euler numbers](https://github.com/facebookresearch/atlas-lean/pull/14805)
+- ✅ [Farey rank formula for unit fractions](https://github.com/facebookresearch/atlas-lean/pull/14760)
+- ✅ [Convolution of the Jacobsthal and tribonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14426)
 - ✅ [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
 - ✅ [No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)
 - ✅ [Reciprocal divisor sum factorization](https://github.com/facebookresearch/atlas-lean/pull/13803)
@@ -36,7 +41,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 </details>
 
 <details>
-<summary><b>21 formal statements</b> (physics and astrophysics)</summary>
+<summary><b>34 formal statements</b> (physics and astrophysics)</summary>
 
 - ✅ [Non-paralyzable dead-time correction](https://github.com/facebookresearch/atlas-lean/pull/14585)
 - ✅ [Positive spanning sets and first-order form closure](https://github.com/facebookresearch/atlas-lean/pull/14643)
@@ -59,6 +64,19 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Earnshaw's theorem](https://github.com/facebookresearch/atlas-lean/pull/14640)
 - ✅ [Gray atmosphere temperature in the Eddington approximation](https://github.com/facebookresearch/atlas-lean/pull/14645)
 - ✅ [Reynolds equation from the lubrication approximation](https://github.com/facebookresearch/atlas-lean/pull/14648)
+- ✅ [Betatron two-to-one condition](https://github.com/facebookresearch/atlas-lean/pull/14653)
+- ✅ [Noether's theorem for point symmetries of a Lagrangian](https://github.com/facebookresearch/atlas-lean/pull/14652)
+- ✅ [Phase equations of the two-amplitude Josephson junction](https://github.com/facebookresearch/atlas-lean/pull/14650)
+- ✅ [Griffith energy balance for brittle fracture](https://github.com/facebookresearch/atlas-lean/pull/14649)
+- ✅ [Allowed beta spectrum shape](https://github.com/facebookresearch/atlas-lean/pull/14647)
+- ✅ [Vanishing field in an empty conductor cavity](https://github.com/facebookresearch/atlas-lean/pull/14641)
+- ✅ [Dirac's identity for quantum Poisson brackets](https://github.com/facebookresearch/atlas-lean/pull/14639)
+- ✅ [Fermi–Dirac occupation of independent modes](https://github.com/facebookresearch/atlas-lean/pull/14635)
+- ✅ [Darcy's law with intrinsic permeability](https://github.com/facebookresearch/atlas-lean/pull/14631)
+- ✅ [Orientation polarization of polar molecules](https://github.com/facebookresearch/atlas-lean/pull/14610)
+- ✅ [Numerical dispersion of the leapfrog oscillator](https://github.com/facebookresearch/atlas-lean/pull/14608)
+- ✅ [Oscillation probability in two-state decay](https://github.com/facebookresearch/atlas-lean/pull/14601)
+- ✅ [Two-level paramagnet and Curie's law](https://github.com/facebookresearch/atlas-lean/pull/14592)
 
 </details>
 
