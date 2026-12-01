@@ -3,9 +3,9 @@
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
 
-**17 merged · 6 more approved at Google DeepMind**
+**18 merged · 6 more approved at Google DeepMind**
 
-## 🏛 Meta FAIR ATLAS (8 merged)
+## 🏛 Meta FAIR ATLAS (9 merged)
 
 - ✅ [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
 - ✅ [No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)
@@ -15,6 +15,7 @@ I build AI travel products (like the [Esoru AI concierge](https://resortlife.tra
 - ✅ [Generating function of lattice points by l1 norm](https://github.com/facebookresearch/atlas-lean/pull/14411)
 - ✅ [Convolution of the Fibonacci and pentanacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14415)
 - ✅ [Alternating sum of even-indexed k-Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14400)
+- ✅ [Alternating sum of differences of odd-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14447)
 
 ## ⚛️ Physics in Lean (Physlib, 1 merged)
 
