@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
 
-![merged](https://img.shields.io/badge/merged-77-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-66_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-82-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-71_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -17,12 +17,17 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)**, a real physics proof merged into the Lean community's Physlib
 - 🧠 **[Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)**, approved at Google DeepMind
 
-## 🏛 Meta FAIR ATLAS: 27 proofs and 39 formal statements
+## 🏛 Meta FAIR ATLAS: 32 proofs and 39 formal statements
 
 <details>
-<summary><b>27 proofs</b> (number theory, combinatorics, statistics, computability, Fibonacci and Lucas identities)</summary>
+<summary><b>32 proofs</b> (number theory, combinatorics, statistics, computability, Fibonacci and Lucas identities)</summary>
 
 - ✅ [Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)
+- ✅ [Schur's composition theorem for real-rooted polynomials](https://github.com/facebookresearch/atlas-lean/pull/14943)
+- ✅ [Jacobi's two-square formula as divisor counts mod 4](https://github.com/facebookresearch/atlas-lean/pull/14782)
+- ✅ [Legendre's identity for partitions into distinct parts](https://github.com/facebookresearch/atlas-lean/pull/14783)
+- ✅ [Cumulative binary digit sums via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14797)
+- ✅ [Arithmetic progressions in an initial segment](https://github.com/facebookresearch/atlas-lean/pull/14768)
 - ✅ [Steuerwald's theorem on the exponents of an odd perfect number](https://github.com/facebookresearch/atlas-lean/pull/14930)
 - ✅ [Olson's theorem for abelian groups of rank at most two](https://github.com/facebookresearch/atlas-lean/pull/14795)
 - ✅ [Goldman–Joichi–White factorization theorem for rook numbers](https://github.com/facebookresearch/atlas-lean/pull/14791)
