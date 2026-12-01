@@ -3,7 +3,7 @@
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
 
-**20 merged · 6 more approved at Google DeepMind**
+**21 merged · 6 more approved at Google DeepMind**
 
 ## 🏛 Meta FAIR ATLAS (11 merged)
 
@@ -22,6 +22,10 @@ I build AI travel products (like the [Esoru AI concierge](https://resortlife.tra
 ## ⚛️ Physics in Lean (Physlib, 1 merged)
 
 - ✅ [Energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253)
+
+## 🧬 Protein structure AI (OpenFold-3, 1 merged)
+
+- ✅ [Fix fork-sync instructions in the contributor guide](https://github.com/aqlaboratory/openfold-3/pull/528)
 
 ## 🧠 Google DeepMind formal-conjectures (6 approved)
 
