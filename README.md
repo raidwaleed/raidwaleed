@@ -4,13 +4,14 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
 
-![merged](https://img.shields.io/badge/merged-40-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-30_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-41-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-30_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
 - 🧮 **[No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)**, a full proof merged into Meta FAIR's ATLAS
 - 📐 **[Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)**, a classic inequality proved in ATLAS
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)**, a conjecture disproved in Lean 4
+- ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)**, a real physics proof merged into the Lean community's Physlib
 - 🧠 **[Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)**, approved at Google DeepMind
 
 ## 🏛 Meta FAIR ATLAS: 12 proofs and 18 formal statements
@@ -89,6 +90,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 
 ## 🔬 Science libraries
 
+- ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258)
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253)
 - 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
 
