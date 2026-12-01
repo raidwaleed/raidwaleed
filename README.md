@@ -4,24 +4,35 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
 
-![merged](https://img.shields.io/badge/merged-65-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-54_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-77-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-66_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
 - 📄 **[Gcd of sums of Fibonacci and Lucas cubes](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)**, my own result: exact formulas answering Question 6.1 of Mbirika and Spilker (Fibonacci Quarterly, 2022), fully proved in Lean 4
 - 🖥 **[Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)**, a classic of computability theory proved in Meta FAIR's ATLAS
+- 🔢 **[Steuerwald's theorem on odd perfect numbers](https://github.com/facebookresearch/atlas-lean/pull/14930)**, a classic constraint on the exponents of any odd perfect number, proved in Meta FAIR's ATLAS
 - 🧮 **[No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)**, a full proof merged into Meta FAIR's ATLAS
 - 📐 **[Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)**, a classic inequality proved in ATLAS
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)**, a conjecture disproved in Lean 4
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)**, a real physics proof merged into the Lean community's Physlib
 - 🧠 **[Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)**, approved at Google DeepMind
 
-## 🏛 Meta FAIR ATLAS: 17 proofs and 37 formal statements
+## 🏛 Meta FAIR ATLAS: 27 proofs and 39 formal statements
 
 <details>
-<summary><b>17 proofs</b> (number theory, computability, Fibonacci and Lucas identities)</summary>
+<summary><b>27 proofs</b> (number theory, combinatorics, statistics, computability, Fibonacci and Lucas identities)</summary>
 
 - ✅ [Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)
+- ✅ [Steuerwald's theorem on the exponents of an odd perfect number](https://github.com/facebookresearch/atlas-lean/pull/14930)
+- ✅ [Olson's theorem for abelian groups of rank at most two](https://github.com/facebookresearch/atlas-lean/pull/14795)
+- ✅ [Goldman–Joichi–White factorization theorem for rook numbers](https://github.com/facebookresearch/atlas-lean/pull/14791)
+- ✅ [Newton's inequalities for real-rooted polynomials](https://github.com/facebookresearch/atlas-lean/pull/14748)
+- ✅ [Dalezman's Schatunowsky theorem for the Gaussian integers](https://github.com/facebookresearch/atlas-lean/pull/14858)
+- ✅ [An immune set exists](https://github.com/facebookresearch/atlas-lean/pull/14764)
+- ✅ [Stable matching sequences, Lemma 4](https://github.com/facebookresearch/atlas-lean/pull/14776)
+- ✅ [Moments and symmetry of the Wilcoxon null law](https://github.com/facebookresearch/atlas-lean/pull/14746)
+- ✅ [Null moments of the Kruskal–Wallis rank sums](https://github.com/facebookresearch/atlas-lean/pull/14757)
+- ✅ [Alternating sum of differences of even-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14435)
 - ✅ [Binary-digit formula for the divide-and-conquer D-node count](https://github.com/facebookresearch/atlas-lean/pull/14778)
 - ✅ [Alzer–Richards identity for Euler numbers](https://github.com/facebookresearch/atlas-lean/pull/14805)
 - ✅ [Farey rank formula for unit fractions](https://github.com/facebookresearch/atlas-lean/pull/14760)
@@ -42,8 +53,10 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 </details>
 
 <details>
-<summary><b>37 formal statements</b> (physics and astrophysics)</summary>
+<summary><b>39 formal statements</b> (physics and astrophysics)</summary>
 
+- ✅ [Electric field of a uniformly charged ball](https://github.com/facebookresearch/atlas-lean/pull/14655)
+- ✅ [Spin-exchange operator identity](https://github.com/facebookresearch/atlas-lean/pull/14636)
 - ✅ [Non-paralyzable dead-time correction](https://github.com/facebookresearch/atlas-lean/pull/14585)
 - ✅ [Positive spanning sets and first-order form closure](https://github.com/facebookresearch/atlas-lean/pull/14643)
 - ✅ [Lower bound on the central pressure of a star](https://github.com/facebookresearch/atlas-lean/pull/14605)
