@@ -3,9 +3,9 @@
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
 
-**31 merged · 6 more approved at Google DeepMind**
+**40 merged · 6 more approved at Google DeepMind**
 
-## 🏛 Meta FAIR ATLAS (21 merged)
+## 🏛 Meta FAIR ATLAS (30 merged)
 
 - ✅ [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
 - ✅ [No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)
@@ -28,6 +28,15 @@ I build AI travel products (like the [Esoru AI concierge](https://resortlife.tra
 - ✅ [Compton scattering energy relation (statement)](https://github.com/facebookresearch/atlas-lean/pull/14586)
 - ✅ [Extinction-free distance modulus (statement)](https://github.com/facebookresearch/atlas-lean/pull/14584)
 - ✅ [Bulk and shear moduli from Young's modulus and Poisson's ratio (statement)](https://github.com/facebookresearch/atlas-lean/pull/14583)
+- ✅ [One-group criticality of a bare slab reactor (statement)](https://github.com/facebookresearch/atlas-lean/pull/14598)
+- ✅ [Magnetic energy of two coupled circuits (statement)](https://github.com/facebookresearch/atlas-lean/pull/14609)
+- ✅ [Hahn spin echo refocusing of static dephasing (statement)](https://github.com/facebookresearch/atlas-lean/pull/14599)
+- ✅ [Hall coefficient of the Drude model (statement)](https://github.com/facebookresearch/atlas-lean/pull/14593)
+- ✅ [Eddington luminosity (statement)](https://github.com/facebookresearch/atlas-lean/pull/14590)
+- ✅ [Tangent-point method for a rotation curve (statement)](https://github.com/facebookresearch/atlas-lean/pull/14606)
+- ✅ [Doppler-broadened line profile (statement)](https://github.com/facebookresearch/atlas-lean/pull/14600)
+- ✅ [Helical motion of a charge in a uniform magnetic field (statement)](https://github.com/facebookresearch/atlas-lean/pull/14642)
+- ✅ [Field of charged sheets and parallel-plate capacitance (statement)](https://github.com/facebookresearch/atlas-lean/pull/14658)
 
 ## ⚛️ Physics in Lean (Physlib, 1 merged)
 
