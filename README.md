@@ -8,6 +8,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 
 ## ⭐ Featured
 
+- 📄 **[Gcd of sums of Fibonacci and Lucas cubes](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)**, my own result: exact formulas answering Question 6.1 of Mbirika and Spilker (Fibonacci Quarterly, 2022), fully proved in Lean 4
 - 🧮 **[No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)**, a full proof merged into Meta FAIR's ATLAS
 - 📐 **[Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)**, a classic inequality proved in ATLAS
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)**, a conjecture disproved in Lean 4
