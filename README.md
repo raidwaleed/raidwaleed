@@ -3,9 +3,9 @@
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
 
-**22 merged · 6 more approved at Google DeepMind**
+**31 merged · 6 more approved at Google DeepMind**
 
-## 🏛 Meta FAIR ATLAS (12 merged)
+## 🏛 Meta FAIR ATLAS (21 merged)
 
 - ✅ [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
 - ✅ [No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)
@@ -19,6 +19,15 @@ I build AI travel products (like the [Esoru AI concierge](https://resortlife.tra
 - ✅ [Alternating sums of Fibonacci and Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14402)
 - ✅ [Iterated convolution of Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14387)
 - ✅ [Non-paralyzable dead-time correction (statement)](https://github.com/facebookresearch/atlas-lean/pull/14585)
+- ✅ [Convolution with consecutive sums of Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14398)
+- ✅ [Positive spanning sets and first-order form closure (statement)](https://github.com/facebookresearch/atlas-lean/pull/14643)
+- ✅ [Lower bound on the central pressure of a star (statement)](https://github.com/facebookresearch/atlas-lean/pull/14605)
+- ✅ [Van der Pauw sheet resistance (statement)](https://github.com/facebookresearch/atlas-lean/pull/14597)
+- ✅ [Energy conservation for a time-independent Lagrangian (statement)](https://github.com/facebookresearch/atlas-lean/pull/14594)
+- ✅ [Clausius–Mossotti relation (statement)](https://github.com/facebookresearch/atlas-lean/pull/14587)
+- ✅ [Compton scattering energy relation (statement)](https://github.com/facebookresearch/atlas-lean/pull/14586)
+- ✅ [Extinction-free distance modulus (statement)](https://github.com/facebookresearch/atlas-lean/pull/14584)
+- ✅ [Bulk and shear moduli from Young's modulus and Poisson's ratio (statement)](https://github.com/facebookresearch/atlas-lean/pull/14583)
 
 ## ⚛️ Physics in Lean (Physlib, 1 merged)
 
