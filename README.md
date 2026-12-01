@@ -1,24 +1,33 @@
-# Hi, I'm Raidh Shaaz Waleed 👋
+# Hi, I'm Raidh Waleed 👋
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
 
+**9 merged · 6 more approved at Google DeepMind**
+
+## 🏛 Meta FAIR ATLAS
+
+- ✅ **Merged:** [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
+
+## 🧠 Google DeepMind formal-conjectures (6 approved)
+
+- ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)
+- ✅ [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
+- ✅ [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
+- ✅ [Two prime-factor cases of Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
+- ✅ [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
+- ✅ [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823)
+
 ## 🧮 Merged Lean 4 contributions (8)
 
-- [Shi's answer to Feng Qi's open problem on exp of a sum and power sums (FORM-20663)](https://github.com/Okidoki9903/unsolved-science/pull/1557), Unsolved Science
-- [Fuzzy filters formalization (FORM-20302)](https://github.com/Okidoki9903/unsolved-science/pull/1478), Unsolved Science
-- [Problem 2.5: sphere-to-ellipsoid reduction](https://github.com/Okidoki9903/unsolved-science/pull/1489), Unsolved Science
 - [Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034), Unsolved Science
+- [Shi's answer to Feng Qi's open problem on exp of a sum and power sums](https://github.com/Okidoki9903/unsolved-science/pull/1557), Unsolved Science
+- [Fuzzy filters: negative answer to the Jun-Shim-Lele problem](https://github.com/Okidoki9903/unsolved-science/pull/1478), Unsolved Science
 - [No finite semigroup has a non-cancellative S/~o (independent replication)](https://github.com/Okidoki9903/unsolved-science/pull/1110), Unsolved Science
-- [Problem 8: ellipse vector-sum inequality and normalized sharpness](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
-- [Problem 2.3: exact circle-to-ellipse concurrence reduction](https://github.com/Okidoki9903/unsolved-science/pull/715), Unsolved Science
-- [OEIS A110312](https://github.com/lefttosolve2/open-math-agents/pull/111422), Left to Solve (Lean-checked, human-reviewed)
-
-## 🧠 Google DeepMind formal-conjectures
-
-- ✅ **Approved:** [Formalize Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
-- 🔍 In review: [Verify two prime-factor cases for Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
-- 🔍 In review: [20 Written on the Wall II total-domination statements, incl. a Lean proof of Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8788)
+- [Problem 2.5: sphere-to-ellipsoid reduction](https://github.com/Okidoki9903/unsolved-science/pull/1489), Unsolved Science
+- [Problem 2.3: circle-to-ellipse concurrence reduction](https://github.com/Okidoki9903/unsolved-science/pull/715), Unsolved Science
+- [Problem 8: ellipse vector-sum inequality](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
+- [OEIS A110312](https://github.com/lefttosolve2/open-math-agents/pull/111422), Left to Solve
 
 ## 🛠 Also building
 - [resortlife-mcp](https://github.com/raidwaleed/resortlife-mcp) and [n8n-nodes-resortlife](https://github.com/raidwaleed/n8n-nodes-resortlife), tools for travel agents and AI assistants
