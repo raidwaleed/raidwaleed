@@ -3,11 +3,14 @@
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali.
 I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write machine-checked math proofs in Lean 4 on the side.
 
-**9 merged · 6 more approved at Google DeepMind**
+**12 merged · 6 more approved at Google DeepMind**
 
-## 🏛 Meta FAIR ATLAS
+## 🏛 Meta FAIR ATLAS (4 merged)
 
-- ✅ **Merged:** [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
+- ✅ [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
+- ✅ [No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)
+- ✅ [Reciprocal divisor sum factorization](https://github.com/facebookresearch/atlas-lean/pull/13803)
+- ✅ [The available count for three distinct primes](https://github.com/facebookresearch/atlas-lean/pull/14312)
 
 ## 🧠 Google DeepMind formal-conjectures (6 approved)
 
