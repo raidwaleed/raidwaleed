@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
 
-![merged](https://img.shields.io/badge/merged-61-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-50_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-65-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-54_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-9_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -16,12 +16,13 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)**, a real physics proof merged into the Lean community's Physlib
 - 🧠 **[Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)**, approved at Google DeepMind
 
-## 🏛 Meta FAIR ATLAS: 16 proofs and 34 formal statements
+## 🏛 Meta FAIR ATLAS: 17 proofs and 37 formal statements
 
 <details>
-<summary><b>16 proofs</b> (number theory, computability, Fibonacci and Lucas identities)</summary>
+<summary><b>17 proofs</b> (number theory, computability, Fibonacci and Lucas identities)</summary>
 
 - ✅ [Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)
+- ✅ [Binary-digit formula for the divide-and-conquer D-node count](https://github.com/facebookresearch/atlas-lean/pull/14778)
 - ✅ [Alzer–Richards identity for Euler numbers](https://github.com/facebookresearch/atlas-lean/pull/14805)
 - ✅ [Farey rank formula for unit fractions](https://github.com/facebookresearch/atlas-lean/pull/14760)
 - ✅ [Convolution of the Jacobsthal and tribonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14426)
@@ -41,7 +42,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 </details>
 
 <details>
-<summary><b>34 formal statements</b> (physics and astrophysics)</summary>
+<summary><b>37 formal statements</b> (physics and astrophysics)</summary>
 
 - ✅ [Non-paralyzable dead-time correction](https://github.com/facebookresearch/atlas-lean/pull/14585)
 - ✅ [Positive spanning sets and first-order form closure](https://github.com/facebookresearch/atlas-lean/pull/14643)
@@ -77,6 +78,9 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Numerical dispersion of the leapfrog oscillator](https://github.com/facebookresearch/atlas-lean/pull/14608)
 - ✅ [Oscillation probability in two-state decay](https://github.com/facebookresearch/atlas-lean/pull/14601)
 - ✅ [Two-level paramagnet and Curie's law](https://github.com/facebookresearch/atlas-lean/pull/14592)
+- ✅ [Potential and field of an electric dipole](https://github.com/facebookresearch/atlas-lean/pull/14654)
+- ✅ [Lane–Emden equation of a polytropic star](https://github.com/facebookresearch/atlas-lean/pull/14633)
+- ✅ [Distance from a symmetric parallax baseline](https://github.com/facebookresearch/atlas-lean/pull/14591)
 
 </details>
 
