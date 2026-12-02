@@ -4,10 +4,11 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
 
-![merged](https://img.shields.io/badge/merged-91-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-80_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-10_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-93-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-80_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-10_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
+- 🌻 **[Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)**, the Annals 2021 sunflower bound proved in Lean 4 via an elementary counting route, merged into Meta FAIR's ATLAS
 - 📄 **[Gcd of sums of Fibonacci and Lucas cubes](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)**, my own result: exact formulas answering Question 6.1 of Mbirika and Spilker (Fibonacci Quarterly, 2022), fully proved in Lean 4
 - 🖥 **[Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)**, a classic of computability theory proved in Meta FAIR's ATLAS
 - 🔢 **[Steuerwald's theorem on odd perfect numbers](https://github.com/facebookresearch/atlas-lean/pull/14930)**, a classic constraint on the exponents of any odd perfect number, proved in Meta FAIR's ATLAS
@@ -22,6 +23,13 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 <details>
 <summary><b>39 proofs</b> (number theory, combinatorics, statistics, computability, Fibonacci and Lucas identities)</summary>
 
+- ✅ [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)
+- ✅ [Spread families contain many pairwise disjoint members](https://github.com/facebookresearch/atlas-lean/pull/15168)
+- ✅ [Lemke–Kleitman theorem](https://github.com/facebookresearch/atlas-lean/pull/15091)
+- ✅ [Chung's pebbling theorem, payload form](https://github.com/facebookresearch/atlas-lean/pull/15073)
+- ✅ [Dirichlet's asymptotic for the divisor summatory function](https://github.com/facebookresearch/atlas-lean/pull/14971)
+- ✅ [Infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939)
+- ✅ [Trollope's formula via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14812)
 - ✅ [Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)
 - ✅ [Schur's composition theorem for real-rooted polynomials](https://github.com/facebookresearch/atlas-lean/pull/14943)
 - ✅ [Jacobi's two-square formula as divisor counts mod 4](https://github.com/facebookresearch/atlas-lean/pull/14782)
@@ -58,8 +66,10 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 </details>
 
 <details>
-<summary><b>41 formal statements</b> (physics and astrophysics)</summary>
+<summary><b>41 formal statements</b> (physics, astrophysics and combinatorics)</summary>
 
+- ✅ [Sunflower bounds of Rao and of Bell, Chueluecha and Warnke](https://github.com/facebookresearch/atlas-lean/pull/15180)
+- ✅ [Fringe visibility of two partially coherent beams](https://github.com/facebookresearch/atlas-lean/pull/14630)
 - ✅ [Electric field of a uniformly charged ball](https://github.com/facebookresearch/atlas-lean/pull/14655)
 - ✅ [Spin-exchange operator identity](https://github.com/facebookresearch/atlas-lean/pull/14636)
 - ✅ [Non-paralyzable dead-time correction](https://github.com/facebookresearch/atlas-lean/pull/14585)
@@ -107,6 +117,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 <details>
 <summary>Show all</summary>
 
+- ✅ [Erdős Problem 457: upper bound](https://github.com/google-deepmind/formal-conjectures/pull/8901)
 - ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)
 - ✅ [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
 - ✅ [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
@@ -119,11 +130,13 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 
 </details>
 
-## 🧮 More merged Lean 4 work (8)
+## 🧮 More merged Lean 4 work (10)
 
 <details>
-<summary>Unsolved Science and Left to Solve</summary>
+<summary>Unsolved Science, Left to Solve and TauCeti</summary>
 
+- [Generalize edge counts under subgraph maps](https://github.com/TauCetiProject/TauCeti/pull/50124), TauCeti
+- [Generalize the step bound for graph walks](https://github.com/TauCetiProject/TauCeti/pull/50148), TauCeti
 - [Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034), Unsolved Science
 - [Shi's answer to Feng Qi's open problem on exp of a sum and power sums](https://github.com/Okidoki9903/unsolved-science/pull/1557), Unsolved Science
 - [Fuzzy filters: negative answer to the Jun-Shim-Lele problem](https://github.com/Okidoki9903/unsolved-science/pull/1478), Unsolved Science
