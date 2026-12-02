@@ -1,162 +1,161 @@
 # Hi, I'm Raidh Waleed 👋
 
-**Formalizing open problems in Lean 4, from conjecture to machine-checked proof.**
+**Formalizing open problems and landmark theorems in Lean 4, from conjecture to machine-checked proof.**
 
-Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and write Lean proofs on the side.
+Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-94-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-80_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-10_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-merged-8a2be2?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-93-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-80_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-10_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
-- 🌻 **[Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)**, the Annals 2021 sunflower bound proved in Lean 4 via an elementary counting route, merged into Meta FAIR's ATLAS
-- 📄 **[Gcd of sums of Fibonacci and Lucas cubes](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)**, my own result: exact formulas answering Question 6.1 of Mbirika and Spilker (Fibonacci Quarterly, 2022), fully proved in Lean 4
-- 🖥 **[Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)**, a classic of computability theory proved in Meta FAIR's ATLAS
-- 🔢 **[Steuerwald's theorem on odd perfect numbers](https://github.com/facebookresearch/atlas-lean/pull/14930)**, a classic constraint on the exponents of any odd perfect number, proved in Meta FAIR's ATLAS
-- 🧮 **[No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)**, a full proof merged into Meta FAIR's ATLAS
-- 📐 **[Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)**, a classic inequality proved in ATLAS
-- ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)**, a conjecture disproved in Lean 4
-- ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)**, a real physics proof merged into the Lean community's Physlib
-- 🧠 **[Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)**, approved at Google DeepMind
+- 📄 **[Gcd of sums of consecutive Fibonacci and Lucas powers](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)** — original result answering Question 6.1 of Mbirika & Spilker (*Fibonacci Quarterly*, 2022): 10 exact formulas for cubes through 7th powers fully proved in Lean 4, plus paper proofs & 47M+ exact checks for all odd powers $p \le 101$
+- 🌻 **[Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)** (with [spread families](https://github.com/facebookresearch/atlas-lean/pull/15168) and [Rao / Bell–Chueluecha–Warnke bounds](https://github.com/facebookresearch/atlas-lean/pull/15180)) — merged into Meta FAIR's ATLAS
+- ✈️ **[NASA DAIDALUS well-clear lattice in Lean 4](https://github.com/raidwaleed/daidalus-lean)** — independent Lean 4 port of 73 mapped NASA PVS results across all four WellClear detectors (`WCV_tau ⊆ WCV_tcpa ⊆ WCV_taumod ⊆ WCV_tep`, incl. RTCA DO-365 `taumod`), 189 regression tests, and axiom auditing
+- 🧠 **[Proof & sharpness of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)** ([standalone repo](https://github.com/raidwaleed/wowii-310)) — approved at Google DeepMind `formal-conjectures`
+- 🖥 **[Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)** & **[Infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939)** — merged into Meta FAIR's ATLAS
+- 🔢 **[Steuerwald's theorem on odd perfect numbers](https://github.com/facebookresearch/atlas-lean/pull/14930)** & **[Lemke–Kleitman theorem](https://github.com/facebookresearch/atlas-lean/pull/15091)** — merged into Meta FAIR's ATLAS
+- ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
+- ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 39 proofs and 41 formal statements
+## 🏛 Meta FAIR ATLAS: 40 proofs and 40 formal statements (80 merged)
 
 <details>
-<summary><b>39 proofs</b> (number theory, combinatorics, statistics, computability, Fibonacci and Lucas identities)</summary>
+<summary><b>40 proofs</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities)</summary>
 
+- ✅ [Sunflower bounds of Rao and of Bell, Chueluecha and Warnke](https://github.com/facebookresearch/atlas-lean/pull/15180)
 - ✅ [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)
 - ✅ [Spread families contain many pairwise disjoint members](https://github.com/facebookresearch/atlas-lean/pull/15168)
 - ✅ [Lemke–Kleitman theorem](https://github.com/facebookresearch/atlas-lean/pull/15091)
-- ✅ [Chung's pebbling theorem, payload form](https://github.com/facebookresearch/atlas-lean/pull/15073)
+- ✅ [Payload form of Chung's pebbling theorem for weighted directed cubes](https://github.com/facebookresearch/atlas-lean/pull/15073)
 - ✅ [Dirichlet's asymptotic for the divisor summatory function](https://github.com/facebookresearch/atlas-lean/pull/14971)
-- ✅ [Infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939)
-- ✅ [Trollope's formula via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14812)
-- ✅ [Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)
 - ✅ [Schur's composition theorem for real-rooted polynomials](https://github.com/facebookresearch/atlas-lean/pull/14943)
-- ✅ [Jacobi's two-square formula as divisor counts mod 4](https://github.com/facebookresearch/atlas-lean/pull/14782)
-- ✅ [Legendre's identity for partitions into distinct parts](https://github.com/facebookresearch/atlas-lean/pull/14783)
-- ✅ [Cumulative binary digit sums via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14797)
-- ✅ [Arithmetic progressions in an initial segment](https://github.com/facebookresearch/atlas-lean/pull/14768)
+- ✅ [Infinitary Hales–Jewett theorem and Karagiannis's increasing-alphabet version](https://github.com/facebookresearch/atlas-lean/pull/14939)
 - ✅ [Steuerwald's theorem on the exponents of an odd perfect number](https://github.com/facebookresearch/atlas-lean/pull/14930)
+- ✅ [Dalezman's Schatunowsky theorem for the Gaussian integers](https://github.com/facebookresearch/atlas-lean/pull/14858)
+- ✅ [Trollope's formula via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14812)
+- ✅ [Alzer–Richards identity for Euler numbers](https://github.com/facebookresearch/atlas-lean/pull/14805)
+- ✅ [Cumulative binary digit sums via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14797)
 - ✅ [Olson's theorem for abelian groups of rank at most two](https://github.com/facebookresearch/atlas-lean/pull/14795)
 - ✅ [Goldman–Joichi–White factorization theorem for rook numbers](https://github.com/facebookresearch/atlas-lean/pull/14791)
-- ✅ [Newton's inequalities for real-rooted polynomials](https://github.com/facebookresearch/atlas-lean/pull/14748)
-- ✅ [Dalezman's Schatunowsky theorem for the Gaussian integers](https://github.com/facebookresearch/atlas-lean/pull/14858)
-- ✅ [An immune set exists](https://github.com/facebookresearch/atlas-lean/pull/14764)
-- ✅ [Stable matching sequences, Lemma 4](https://github.com/facebookresearch/atlas-lean/pull/14776)
-- ✅ [Moments and symmetry of the Wilcoxon null law](https://github.com/facebookresearch/atlas-lean/pull/14746)
-- ✅ [Null moments of the Kruskal–Wallis rank sums](https://github.com/facebookresearch/atlas-lean/pull/14757)
-- ✅ [Alternating sum of differences of even-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14435)
+- ✅ [Legendre's identity for partitions into distinct parts](https://github.com/facebookresearch/atlas-lean/pull/14783)
+- ✅ [Jacobi's two-square formula as divisor counts mod 4](https://github.com/facebookresearch/atlas-lean/pull/14782)
 - ✅ [Binary-digit formula for the divide-and-conquer D-node count](https://github.com/facebookresearch/atlas-lean/pull/14778)
-- ✅ [Alzer–Richards identity for Euler numbers](https://github.com/facebookresearch/atlas-lean/pull/14805)
+- ✅ [Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)
+- ✅ [Stable matching sequences, Lemma 4](https://github.com/facebookresearch/atlas-lean/pull/14776)
+- ✅ [Arithmetic progressions in an initial segment](https://github.com/facebookresearch/atlas-lean/pull/14768)
+- ✅ [An immune set exists](https://github.com/facebookresearch/atlas-lean/pull/14764)
 - ✅ [Farey rank formula for unit fractions](https://github.com/facebookresearch/atlas-lean/pull/14760)
+- ✅ [Null moments of the Kruskal–Wallis rank sums](https://github.com/facebookresearch/atlas-lean/pull/14757)
+- ✅ [Newton's inequalities for real-rooted polynomials](https://github.com/facebookresearch/atlas-lean/pull/14748)
+- ✅ [Moments and symmetry of the Wilcoxon null law](https://github.com/facebookresearch/atlas-lean/pull/14746)
+- ✅ [Alternating sum of differences of odd-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14447)
+- ✅ [Alternating sum of differences of even-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14435)
 - ✅ [Convolution of the Jacobsthal and tribonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14426)
-- ✅ [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
+- ✅ [Convolution of the Fibonacci and pentanacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14415)
+- ✅ [Generating function of lattice points by l1 norm](https://github.com/facebookresearch/atlas-lean/pull/14411)
+- ✅ [Alternating sums of Fibonacci and Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14402)
+- ✅ [Alternating sum of even-indexed k-Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14400)
+- ✅ [Convolution with consecutive sums of Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14398)
+- ✅ [Iterated convolution of Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14387)
+- ✅ [Weighted sums of (a, b)-Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14382)
+- ✅ [The available count for three distinct primes](https://github.com/facebookresearch/atlas-lean/pull/14312)
 - ✅ [No Sylvester number is perfect](https://github.com/facebookresearch/atlas-lean/pull/14288)
 - ✅ [Reciprocal divisor sum factorization](https://github.com/facebookresearch/atlas-lean/pull/13803)
-- ✅ [The available count for three distinct primes](https://github.com/facebookresearch/atlas-lean/pull/14312)
-- ✅ [Weighted sums of (a, b)-Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14382)
-- ✅ [Generating function of lattice points by l1 norm](https://github.com/facebookresearch/atlas-lean/pull/14411)
-- ✅ [Convolution of the Fibonacci and pentanacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14415)
-- ✅ [Alternating sum of even-indexed k-Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14400)
-- ✅ [Alternating sum of differences of odd-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14447)
-- ✅ [Alternating sums of Fibonacci and Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14402)
-- ✅ [Iterated convolution of Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14387)
-- ✅ [Convolution with consecutive sums of Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14398)
+- ✅ [Sharp square-root bound for Euler's totient](https://github.com/facebookresearch/atlas-lean/pull/13756)
 
 </details>
 
 <details>
-<summary><b>41 formal statements</b> (physics, astrophysics and combinatorics)</summary>
+<summary><b>40 formal statements</b> (physics and astrophysics)</summary>
 
-- ✅ [Sunflower bounds of Rao and of Bell, Chueluecha and Warnke](https://github.com/facebookresearch/atlas-lean/pull/15180)
-- ✅ [Fringe visibility of two partially coherent beams](https://github.com/facebookresearch/atlas-lean/pull/14630)
-- ✅ [Electric field of a uniformly charged ball](https://github.com/facebookresearch/atlas-lean/pull/14655)
-- ✅ [Spin-exchange operator identity](https://github.com/facebookresearch/atlas-lean/pull/14636)
-- ✅ [Non-paralyzable dead-time correction](https://github.com/facebookresearch/atlas-lean/pull/14585)
-- ✅ [Positive spanning sets and first-order form closure](https://github.com/facebookresearch/atlas-lean/pull/14643)
-- ✅ [Lower bound on the central pressure of a star](https://github.com/facebookresearch/atlas-lean/pull/14605)
-- ✅ [Van der Pauw sheet resistance](https://github.com/facebookresearch/atlas-lean/pull/14597)
-- ✅ [Energy conservation for a time-independent Lagrangian](https://github.com/facebookresearch/atlas-lean/pull/14594)
-- ✅ [Clausius–Mossotti relation](https://github.com/facebookresearch/atlas-lean/pull/14587)
-- ✅ [Compton scattering energy relation](https://github.com/facebookresearch/atlas-lean/pull/14586)
-- ✅ [Extinction-free distance modulus](https://github.com/facebookresearch/atlas-lean/pull/14584)
-- ✅ [Bulk and shear moduli from Young's modulus and Poisson's ratio](https://github.com/facebookresearch/atlas-lean/pull/14583)
-- ✅ [One-group criticality of a bare slab reactor](https://github.com/facebookresearch/atlas-lean/pull/14598)
-- ✅ [Magnetic energy of two coupled circuits](https://github.com/facebookresearch/atlas-lean/pull/14609)
-- ✅ [Hahn spin echo refocusing of static dephasing](https://github.com/facebookresearch/atlas-lean/pull/14599)
-- ✅ [Hall coefficient of the Drude model](https://github.com/facebookresearch/atlas-lean/pull/14593)
-- ✅ [Eddington luminosity](https://github.com/facebookresearch/atlas-lean/pull/14590)
-- ✅ [Tangent-point method for a rotation curve](https://github.com/facebookresearch/atlas-lean/pull/14606)
-- ✅ [Doppler-broadened line profile](https://github.com/facebookresearch/atlas-lean/pull/14600)
-- ✅ [Helical motion of a charge in a uniform magnetic field](https://github.com/facebookresearch/atlas-lean/pull/14642)
 - ✅ [Field of charged sheets and parallel-plate capacitance](https://github.com/facebookresearch/atlas-lean/pull/14658)
-- ✅ [Earnshaw's theorem](https://github.com/facebookresearch/atlas-lean/pull/14640)
-- ✅ [Gray atmosphere temperature in the Eddington approximation](https://github.com/facebookresearch/atlas-lean/pull/14645)
-- ✅ [Reynolds equation from the lubrication approximation](https://github.com/facebookresearch/atlas-lean/pull/14648)
+- ✅ [Electric field of a uniformly charged ball](https://github.com/facebookresearch/atlas-lean/pull/14655)
+- ✅ [Potential and field of an electric dipole](https://github.com/facebookresearch/atlas-lean/pull/14654)
 - ✅ [Betatron two-to-one condition](https://github.com/facebookresearch/atlas-lean/pull/14653)
 - ✅ [Noether's theorem for point symmetries of a Lagrangian](https://github.com/facebookresearch/atlas-lean/pull/14652)
 - ✅ [Phase equations of the two-amplitude Josephson junction](https://github.com/facebookresearch/atlas-lean/pull/14650)
 - ✅ [Griffith energy balance for brittle fracture](https://github.com/facebookresearch/atlas-lean/pull/14649)
+- ✅ [Reynolds equation from the lubrication approximation](https://github.com/facebookresearch/atlas-lean/pull/14648)
 - ✅ [Allowed beta spectrum shape](https://github.com/facebookresearch/atlas-lean/pull/14647)
+- ✅ [Gray atmosphere temperature in the Eddington approximation](https://github.com/facebookresearch/atlas-lean/pull/14645)
+- ✅ [Positive spanning sets and first-order form closure](https://github.com/facebookresearch/atlas-lean/pull/14643)
+- ✅ [Helical motion of a charge in a uniform magnetic field](https://github.com/facebookresearch/atlas-lean/pull/14642)
 - ✅ [Vanishing field in an empty conductor cavity](https://github.com/facebookresearch/atlas-lean/pull/14641)
+- ✅ [Earnshaw's theorem](https://github.com/facebookresearch/atlas-lean/pull/14640)
 - ✅ [Dirac's identity for quantum Poisson brackets](https://github.com/facebookresearch/atlas-lean/pull/14639)
+- ✅ [Spin-exchange operator identity](https://github.com/facebookresearch/atlas-lean/pull/14636)
 - ✅ [Fermi–Dirac occupation of independent modes](https://github.com/facebookresearch/atlas-lean/pull/14635)
-- ✅ [Darcy's law with intrinsic permeability](https://github.com/facebookresearch/atlas-lean/pull/14631)
-- ✅ [Orientation polarization of polar molecules](https://github.com/facebookresearch/atlas-lean/pull/14610)
-- ✅ [Numerical dispersion of the leapfrog oscillator](https://github.com/facebookresearch/atlas-lean/pull/14608)
-- ✅ [Oscillation probability in two-state decay](https://github.com/facebookresearch/atlas-lean/pull/14601)
-- ✅ [Two-level paramagnet and Curie's law](https://github.com/facebookresearch/atlas-lean/pull/14592)
-- ✅ [Potential and field of an electric dipole](https://github.com/facebookresearch/atlas-lean/pull/14654)
 - ✅ [Lane–Emden equation of a polytropic star](https://github.com/facebookresearch/atlas-lean/pull/14633)
+- ✅ [Darcy's law with intrinsic permeability](https://github.com/facebookresearch/atlas-lean/pull/14631)
+- ✅ [Fringe visibility of two partially coherent beams](https://github.com/facebookresearch/atlas-lean/pull/14630)
+- ✅ [Orientation polarization of polar molecules](https://github.com/facebookresearch/atlas-lean/pull/14610)
+- ✅ [Magnetic energy of two coupled circuits](https://github.com/facebookresearch/atlas-lean/pull/14609)
+- ✅ [Numerical dispersion of the leapfrog oscillator](https://github.com/facebookresearch/atlas-lean/pull/14608)
+- ✅ [Tangent-point method for a rotation curve](https://github.com/facebookresearch/atlas-lean/pull/14606)
+- ✅ [Lower bound on the central pressure of a star](https://github.com/facebookresearch/atlas-lean/pull/14605)
+- ✅ [Oscillation probability in two-state decay](https://github.com/facebookresearch/atlas-lean/pull/14601)
+- ✅ [Doppler-broadened line profile](https://github.com/facebookresearch/atlas-lean/pull/14600)
+- ✅ [Hahn spin echo refocusing of static dephasing](https://github.com/facebookresearch/atlas-lean/pull/14599)
+- ✅ [One-group criticality of a bare slab reactor](https://github.com/facebookresearch/atlas-lean/pull/14598)
+- ✅ [Van der Pauw sheet resistance](https://github.com/facebookresearch/atlas-lean/pull/14597)
+- ✅ [Energy conservation for a time-independent Lagrangian](https://github.com/facebookresearch/atlas-lean/pull/14594)
+- ✅ [Hall coefficient of the Drude model](https://github.com/facebookresearch/atlas-lean/pull/14593)
+- ✅ [Two-level paramagnet and Curie's law](https://github.com/facebookresearch/atlas-lean/pull/14592)
 - ✅ [Distance from a symmetric parallax baseline](https://github.com/facebookresearch/atlas-lean/pull/14591)
+- ✅ [Eddington luminosity](https://github.com/facebookresearch/atlas-lean/pull/14590)
+- ✅ [Clausius–Mossotti relation](https://github.com/facebookresearch/atlas-lean/pull/14587)
+- ✅ [Compton scattering energy relation](https://github.com/facebookresearch/atlas-lean/pull/14586)
+- ✅ [Non-paralyzable dead-time correction](https://github.com/facebookresearch/atlas-lean/pull/14585)
+- ✅ [Extinction-free distance modulus](https://github.com/facebookresearch/atlas-lean/pull/14584)
+- ✅ [Bulk and shear moduli from Young's modulus and Poisson's ratio](https://github.com/facebookresearch/atlas-lean/pull/14583)
 
 </details>
 
-## 🧠 Google DeepMind formal-conjectures (10 approved)
+## 🧠 Google DeepMind formal-conjectures (10 approved, awaiting merge)
 
 <details>
-<summary>Show all</summary>
+<summary>Show all 10 approved PRs</summary>
 
-- ✅ [Erdős Problem 457: upper bound](https://github.com/google-deepmind/formal-conjectures/pull/8901)
 - ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)
-- ✅ [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
+- ✅ [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
+- ✅ [Erdős Problem 457: upper bound `q(n, log n) ≤ (1 + o(1))(log n)²`](https://github.com/google-deepmind/formal-conjectures/pull/8901)
+- ✅ [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
 - ✅ [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
+- ✅ [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
 - ✅ [Two prime-factor cases of Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
 - ✅ [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
+- ✅ [Written on the Wall II conjectures 232, 235, 247 and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
 - ✅ [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823)
-- ✅ [Written on the Wall II conjectures 232, 235, 247 and more](https://github.com/google-deepmind/formal-conjectures/pull/8824)
-- ✅ [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
-- ✅ [Erdős Problem 346 variant](https://github.com/google-deepmind/formal-conjectures/pull/8929)
 
 </details>
 
-## 🧮 More merged Lean 4 work (11)
+## 🧮 More merged Lean 4 work (10)
 
 <details>
-<summary>Unsolved Science, Left to Solve and TauCeti</summary>
+<summary>TauCeti, Unsolved Science, and Left to Solve</summary>
 
-- [Generalize edge counts under subgraph maps](https://github.com/TauCetiProject/TauCeti/pull/50124), TauCeti
-- [Generalize the step bound for graph walks](https://github.com/TauCetiProject/TauCeti/pull/50148), TauCeti
-- [Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034), Unsolved Science
-- [Shi's answer to Feng Qi's open problem on exp of a sum and power sums](https://github.com/Okidoki9903/unsolved-science/pull/1557), Unsolved Science
-- [Fuzzy filters: negative answer to the Jun-Shim-Lele problem](https://github.com/Okidoki9903/unsolved-science/pull/1478), Unsolved Science
-- [No finite semigroup has a non-cancellative S/~o (independent replication)](https://github.com/Okidoki9903/unsolved-science/pull/1110), Unsolved Science
-- [Problem 2.5: sphere-to-ellipsoid reduction](https://github.com/Okidoki9903/unsolved-science/pull/1489), Unsolved Science
-- [Problem 2.3: circle-to-ellipse concurrence reduction](https://github.com/Okidoki9903/unsolved-science/pull/715), Unsolved Science
-- [Problem 8: ellipse vector-sum inequality](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
-- [OEIS A110312](https://github.com/lefttosolve2/open-math-agents/pull/111422), Left to Solve
-- [OEIS A071282](https://github.com/lefttosolve2/open-math-agents/pull/133217), Left to Solve
+- ✅ [Generalize the step bound for graph walks](https://github.com/TauCetiProject/TauCeti/pull/50148), TauCeti *(merged by Bors)*
+- ✅ [Generalize edge counts under subgraph maps](https://github.com/TauCetiProject/TauCeti/pull/50124), TauCeti *(merged by Bors)*
+- ✅ [Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034), Unsolved Science
+- ✅ [Shi's answer to Feng Qi's open problem on exp of a sum and power sums](https://github.com/Okidoki9903/unsolved-science/pull/1557), Unsolved Science
+- ✅ [Fuzzy filters: negative answer to the Jun-Shim-Lele problem](https://github.com/Okidoki9903/unsolved-science/pull/1478), Unsolved Science
+- ✅ [No finite semigroup has a non-cancellative S/~o (independent replication)](https://github.com/Okidoki9903/unsolved-science/pull/1110), Unsolved Science
+- ✅ [Problem 2.5: sphere-to-ellipsoid reduction](https://github.com/Okidoki9903/unsolved-science/pull/1489), Unsolved Science
+- ✅ [Problem 2.3: circle-to-ellipse concurrence reduction](https://github.com/Okidoki9903/unsolved-science/pull/715), Unsolved Science
+- ✅ [Problem 8: ellipse vector-sum inequality](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
+- ✅ [OEIS A110312](https://github.com/lefttosolve2/open-math-agents/pull/111422), Left to Solve
 
 </details>
 
 ## 🔬 Science libraries
 
-- ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258)
-- ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253)
-- 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
+- ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
+- ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
+- 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
+- 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(approved)*
 
 ## 🛠 Also building
-- [resortlife-mcp](https://github.com/raidwaleed/resortlife-mcp) and [n8n-nodes-resortlife](https://github.com/raidwaleed/n8n-nodes-resortlife), tools for travel agents and AI assistants
-- [lean-proofs](https://github.com/raidwaleed/lean-proofs), my Lean 4 work
+- [lean-proofs](https://github.com/raidwaleed/lean-proofs), [daidalus-lean](https://github.com/raidwaleed/daidalus-lean), and [wowii-310](https://github.com/raidwaleed/wowii-310) — standalone Lean 4 math & formal verification repos
+- [resortlife-mcp](https://github.com/raidwaleed/resortlife-mcp) and [n8n-nodes-resortlife](https://github.com/raidwaleed/n8n-nodes-resortlife) — tools for travel agents and AI assistants
 
 📫 [X @raidhwaleed](https://x.com/raidhwaleed)
