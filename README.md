@@ -17,11 +17,15 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 40 proofs and 40 formal statements (80 merged)
+## 🏛 Meta FAIR ATLAS: 48 proofs, 1 source-note correction, and 40 formal statements (89 merged)
 
 <details>
-<summary><b>40 proofs</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities)</summary>
+<summary><b>48 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities)</summary>
 
+- ✅ [Strict noncollapsibility of the odds ratio](https://github.com/facebookresearch/atlas-lean/pull/16575)
+- ✅ [Positivity at zero for the hypergeometric distribution](https://github.com/facebookresearch/atlas-lean/pull/16574)
+- ✅ [Two Mantel–Haenszel summary-statistic identities](https://github.com/facebookresearch/atlas-lean/pull/16217)
+- ✅ [Clarify the source for alternating geometric sums of prime-power length](https://github.com/facebookresearch/atlas-lean/pull/16185) *(source-note correction)*
 - ✅ [Sunflower bounds of Rao and of Bell, Chueluecha and Warnke](https://github.com/facebookresearch/atlas-lean/pull/15180)
 - ✅ [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)
 - ✅ [Spread families contain many pairwise disjoint members](https://github.com/facebookresearch/atlas-lean/pull/15168)
@@ -32,11 +36,15 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Infinitary Hales–Jewett theorem and Karagiannis's increasing-alphabet version](https://github.com/facebookresearch/atlas-lean/pull/14939)
 - ✅ [Steuerwald's theorem on the exponents of an odd perfect number](https://github.com/facebookresearch/atlas-lean/pull/14930)
 - ✅ [Dalezman's Schatunowsky theorem for the Gaussian integers](https://github.com/facebookresearch/atlas-lean/pull/14858)
+- ✅ [Symmetry of the D-node counts](https://github.com/facebookresearch/atlas-lean/pull/14824)
 - ✅ [Trollope's formula via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14812)
 - ✅ [Alzer–Richards identity for Euler numbers](https://github.com/facebookresearch/atlas-lean/pull/14805)
 - ✅ [Cumulative binary digit sums via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14797)
+- ✅ [Nyirenda's identity for distinct parts modulo a multiple of four](https://github.com/facebookresearch/atlas-lean/pull/14796)
 - ✅ [Olson's theorem for abelian groups of rank at most two](https://github.com/facebookresearch/atlas-lean/pull/14795)
 - ✅ [Goldman–Joichi–White factorization theorem for rook numbers](https://github.com/facebookresearch/atlas-lean/pull/14791)
+- ✅ [Dickson's formula for x² + 2y² as divisor counts mod 8](https://github.com/facebookresearch/atlas-lean/pull/14787)
+- ✅ [Elements of order two in the unit group modulo n](https://github.com/facebookresearch/atlas-lean/pull/14785)
 - ✅ [Legendre's identity for partitions into distinct parts](https://github.com/facebookresearch/atlas-lean/pull/14783)
 - ✅ [Jacobi's two-square formula as divisor counts mod 4](https://github.com/facebookresearch/atlas-lean/pull/14782)
 - ✅ [Binary-digit formula for the divide-and-conquer D-node count](https://github.com/facebookresearch/atlas-lean/pull/14778)
@@ -51,6 +59,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Alternating sum of differences of odd-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14447)
 - ✅ [Alternating sum of differences of even-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14435)
 - ✅ [Convolution of the Jacobsthal and tribonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14426)
+- ✅ [Convolution of the pentanacci and tribonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14420)
 - ✅ [Convolution of the Fibonacci and pentanacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14415)
 - ✅ [Generating function of lattice points by l1 norm](https://github.com/facebookresearch/atlas-lean/pull/14411)
 - ✅ [Alternating sums of Fibonacci and Lucas numbers](https://github.com/facebookresearch/atlas-lean/pull/14402)
@@ -152,7 +161,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
 - 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
-- 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(approved)*
+- 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 
 ## 🛠 Also building
 - [lean-proofs](https://github.com/raidwaleed/lean-proofs), [daidalus-lean](https://github.com/raidwaleed/daidalus-lean), and [wowii-310](https://github.com/raidwaleed/wowii-310) — standalone Lean 4 math & formal verification repos
