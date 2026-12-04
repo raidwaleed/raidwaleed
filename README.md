@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-134-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-97_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-10_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-138-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-101_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -17,11 +17,14 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 56 proofs, 1 source-note correction, and 40 formal statements (97 merged)
+## 🏛 Meta FAIR ATLAS: 60 proofs, 1 source-note correction, and 40 formal statements (101 merged)
 
 <details>
-<summary><b>56 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
+<summary><b>60 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
 
+- ✅ [Household reproduction number thresholds and extinction criterion](https://github.com/facebookresearch/atlas-lean/pull/18939)
+- ✅ [Generalized Frobenius numbers of triangular triples](https://github.com/facebookresearch/atlas-lean/pull/18937)
+- ✅ [Translated Nicomachean bag squares and run-and-repeat generating functions](https://github.com/facebookresearch/atlas-lean/pull/18936)
 - ✅ [Maynard Smith's war of attrition](https://github.com/facebookresearch/atlas-lean/pull/17344)
 - ✅ [Bishop–Cannings theorem, Haigh's condition, and regular ESS](https://github.com/facebookresearch/atlas-lean/pull/17343)
 - ✅ [Charnov's marginal value theorem](https://github.com/facebookresearch/atlas-lean/pull/17342)
@@ -43,6 +46,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Infinitary Hales–Jewett theorem and Karagiannis's increasing-alphabet version](https://github.com/facebookresearch/atlas-lean/pull/14939)
 - ✅ [Steuerwald's theorem on the exponents of an odd perfect number](https://github.com/facebookresearch/atlas-lean/pull/14930)
 - ✅ [Dalezman's Schatunowsky theorem for the Gaussian integers](https://github.com/facebookresearch/atlas-lean/pull/14858)
+- ✅ [Nyirenda's identity for distinct parts modulo an odd number](https://github.com/facebookresearch/atlas-lean/pull/14851)
 - ✅ [Symmetry of the D-node counts](https://github.com/facebookresearch/atlas-lean/pull/14824)
 - ✅ [Trollope's formula via the Takagi function](https://github.com/facebookresearch/atlas-lean/pull/14812)
 - ✅ [Alzer–Richards identity for Euler numbers](https://github.com/facebookresearch/atlas-lean/pull/14805)
@@ -128,12 +132,13 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 
 </details>
 
-## 🧠 Google DeepMind formal-conjectures (10 approved, awaiting merge)
+## 🧠 Google DeepMind formal-conjectures (11 approved, awaiting merge)
 
 <details>
-<summary>Show all 10 approved PRs</summary>
+<summary>Show all 11 approved PRs</summary>
 
 - ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)
+- ✅ [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
 - ✅ [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
 - ✅ [Erdős Problem 457: upper bound `q(n, log n) ≤ (1 + o(1))(log n)²`](https://github.com/google-deepmind/formal-conjectures/pull/8901)
 - ✅ [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
