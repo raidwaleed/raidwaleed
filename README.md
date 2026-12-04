@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-125-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-89_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-10_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-134-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-97_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-10_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -17,11 +17,18 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 48 proofs, 1 source-note correction, and 40 formal statements (89 merged)
+## 🏛 Meta FAIR ATLAS: 56 proofs, 1 source-note correction, and 40 formal statements (97 merged)
 
 <details>
-<summary><b>48 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities)</summary>
+<summary><b>56 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
 
+- ✅ [Maynard Smith's war of attrition](https://github.com/facebookresearch/atlas-lean/pull/17344)
+- ✅ [Bishop–Cannings theorem, Haigh's condition, and regular ESS](https://github.com/facebookresearch/atlas-lean/pull/17343)
+- ✅ [Charnov's marginal value theorem](https://github.com/facebookresearch/atlas-lean/pull/17342)
+- ✅ [Sylver coinage {4, k} pairing theorems](https://github.com/facebookresearch/atlas-lean/pull/17341)
+- ✅ [Subcritical decay for the next-generation operator](https://github.com/facebookresearch/atlas-lean/pull/17340)
+- ✅ [Local ESS-stability and invasion potential for singular strategies](https://github.com/facebookresearch/atlas-lean/pull/17225)
+- ✅ [Kong–Cox admissible range and log-likelihood concavity](https://github.com/facebookresearch/atlas-lean/pull/16576)
 - ✅ [Strict noncollapsibility of the odds ratio](https://github.com/facebookresearch/atlas-lean/pull/16575)
 - ✅ [Positivity at zero for the hypergeometric distribution](https://github.com/facebookresearch/atlas-lean/pull/16574)
 - ✅ [Two Mantel–Haenszel summary-statistic identities](https://github.com/facebookresearch/atlas-lean/pull/16217)
@@ -56,6 +63,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Null moments of the Kruskal–Wallis rank sums](https://github.com/facebookresearch/atlas-lean/pull/14757)
 - ✅ [Newton's inequalities for real-rooted polynomials](https://github.com/facebookresearch/atlas-lean/pull/14748)
 - ✅ [Moments and symmetry of the Wilcoxon null law](https://github.com/facebookresearch/atlas-lean/pull/14746)
+- ✅ [Tight-binding chain with a single impurity site](https://github.com/facebookresearch/atlas-lean/pull/14659)
 - ✅ [Alternating sum of differences of odd-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14447)
 - ✅ [Alternating sum of differences of even-order Fibonacci step numbers](https://github.com/facebookresearch/atlas-lean/pull/14435)
 - ✅ [Convolution of the Jacobsthal and tribonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14426)
@@ -138,7 +146,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 
 </details>
 
-## 🧮 More merged Lean 4 work (10)
+## 🧮 More merged Lean 4 work (11)
 
 <details>
 <summary>TauCeti, Unsolved Science, and Left to Solve</summary>
@@ -153,6 +161,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Problem 2.3: circle-to-ellipse concurrence reduction](https://github.com/Okidoki9903/unsolved-science/pull/715), Unsolved Science
 - ✅ [Problem 8: ellipse vector-sum inequality](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
 - ✅ [OEIS A110312](https://github.com/lefttosolve2/open-math-agents/pull/111422), Left to Solve
+- ✅ [Fundamental units in ℤ[√d] with d ≡ 1 mod 4](https://github.com/lefttosolve2/open-math-agents/pull/139932), Left to Solve
 
 </details>
 
