@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-138-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-101_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-150-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-113_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -17,11 +17,23 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 60 proofs, 1 source-note correction, and 40 formal statements (101 merged)
+## 🏛 Meta FAIR ATLAS: 72 proofs, 1 source-note correction, and 40 formal statements (113 merged)
 
 <details>
-<summary><b>60 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
+<summary><b>72 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
 
+- ✅ [Cohen bet-hedging germination optimality and strict concavity](https://github.com/facebookresearch/atlas-lean/pull/18986)
+- ✅ [Summation and monotonicity of Irwin series](https://github.com/facebookresearch/atlas-lean/pull/18872)
+- ✅ [Boundary ESS asymptotic stability and four-member hypercycle converse](https://github.com/facebookresearch/atlas-lean/pull/18988)
+- ✅ [Generation of the monoid of lex-minimal binomid extensions](https://github.com/facebookresearch/atlas-lean/pull/18870)
+- ✅ [Modular Schur numbers modulo 6 and 7](https://github.com/facebookresearch/atlas-lean/pull/18874)
+- ✅ [Ten results in number theory, rook placements and rank statistics](https://github.com/facebookresearch/atlas-lean/pull/16081)
+- ✅ [23 results on recurrences and Diophantine families](https://github.com/facebookresearch/atlas-lean/pull/16136)
+- ✅ [Units modulo L whose square is not 1](https://github.com/facebookresearch/atlas-lean/pull/14779)
+- ✅ [Binomial sums with second-order recurrences](https://github.com/facebookresearch/atlas-lean/pull/18873)
+- ✅ [Integer values of Fibonacci polynomial generating functions](https://github.com/facebookresearch/atlas-lean/pull/18871)
+- ✅ [Generalized cubic partition congruences](https://github.com/facebookresearch/atlas-lean/pull/18938)
+- ✅ [(m−2)-metered parking functions](https://github.com/facebookresearch/atlas-lean/pull/18935)
 - ✅ [Household reproduction number thresholds and extinction criterion](https://github.com/facebookresearch/atlas-lean/pull/18939)
 - ✅ [Generalized Frobenius numbers of triangular triples](https://github.com/facebookresearch/atlas-lean/pull/18937)
 - ✅ [Translated Nicomachean bag squares and run-and-repeat generating functions](https://github.com/facebookresearch/atlas-lean/pull/18936)
