@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-150-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-113_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-157-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-120_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -17,11 +17,18 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 72 proofs, 1 source-note correction, and 40 formal statements (113 merged)
+## 🏛 Meta FAIR ATLAS: 79 proofs, 1 source-note correction, and 40 formal statements (120 merged)
 
 <details>
-<summary><b>72 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
+<summary><b>79 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
 
+- ✅ [Exact mean and variance of overlapping pattern counts](https://github.com/facebookresearch/atlas-lean/pull/18987)
+- ✅ [Infinitude of {−1, m}-perfect numbers and even {−1, 1}-perfect characterization](https://github.com/facebookresearch/atlas-lean/pull/19247)
+- ✅ [Superpolynomial Shannon count and combined Shannon diversity bounds](https://github.com/facebookresearch/atlas-lean/pull/19246)
+- ✅ [MAX-CUT/MAX-2SAT SDP feasibility and relaxation attainment](https://github.com/facebookresearch/atlas-lean/pull/19249)
+- ✅ [Goemans–Williamson MAX-DICUT constant attainment and 0.79607 lower bound](https://github.com/facebookresearch/atlas-lean/pull/19251)
+- ✅ [Schaefer MSY and Gordon bionomic equilibrium](https://github.com/facebookresearch/atlas-lean/pull/18989)
+- ✅ [Guibas–Odlyzko string correlation theorems and Conway's odds](https://github.com/facebookresearch/atlas-lean/pull/18985)
 - ✅ [Cohen bet-hedging germination optimality and strict concavity](https://github.com/facebookresearch/atlas-lean/pull/18986)
 - ✅ [Summation and monotonicity of Irwin series](https://github.com/facebookresearch/atlas-lean/pull/18872)
 - ✅ [Boundary ESS asymptotic stability and four-member hypercycle converse](https://github.com/facebookresearch/atlas-lean/pull/18988)
