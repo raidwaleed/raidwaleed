@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-167-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-129_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-182-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-144_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -17,7 +17,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 80 proofs, 1 source-note correction, and 40 formal statements (129 merged)
+## 🏛 Meta FAIR ATLAS: 80 proofs, 1 source-note correction, and 40 formal statements (144 merged)
 
 <details>
 <summary><b>80 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
