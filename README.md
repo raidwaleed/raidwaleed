@@ -17,11 +17,41 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
 - ❌ **[The Price of Asynchrony conjecture is false](https://github.com/Okidoki9903/unsolved-science/pull/1034)** — independent Lean 4 disproof merged in Unsolved Science
 
-## 🏛 Meta FAIR ATLAS: 80 proofs, 1 source-note correction, and 40 formal statements (151 merged)
+## 🏛 Meta FAIR ATLAS: 109 proofs, 1 source-note correction, and 41 formal statements (151 merged)
 
 <details>
-<summary><b>80 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
+<summary><b>109 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
 
+- ✅ [Congruences for overpartition pairs with even parts distinct](https://github.com/facebookresearch/atlas-lean/pull/25050)
+- ✅ [Existence and basis ambiguity in the tensor GSVD](https://github.com/facebookresearch/atlas-lean/pull/24718)
+- ✅ [Greene-Sellers initial-repetition parity and Rogers-Ramanujan dissection theorems](https://github.com/facebookresearch/atlas-lean/pull/24910)
+- ✅ [Density-one divisibility theorems for middle binomial coefficients](https://github.com/facebookresearch/atlas-lean/pull/24883)
+- ✅ [Integer-pair binary tree bijection theorems](https://github.com/facebookresearch/atlas-lean/pull/25051)
+- ✅ [Sparse univariate moment cone theorems](https://github.com/facebookresearch/atlas-lean/pull/25044)
+- ✅ [Linear chord-diagram bubble count formulas and density limit](https://github.com/facebookresearch/atlas-lean/pull/25016)
+- ✅ [Remaining second-order generating function integer value theorems](https://github.com/facebookresearch/atlas-lean/pull/20146)
+- ✅ [Perfect subset-sum cover counts](https://github.com/facebookresearch/atlas-lean/pull/20148)
+- ✅ [Remaining (a, b)-Fibonacci and Lucas identities (Schwab 2025)](https://github.com/facebookresearch/atlas-lean/pull/20079)
+- ✅ [Constant-term linear representation theorems mod p and p^k](https://github.com/facebookresearch/atlas-lean/pull/24721)
+- ✅ [Counting base phi representations](https://github.com/facebookresearch/atlas-lean/pull/24719)
+- ✅ [5-core analog partition identities and congruences](https://github.com/facebookresearch/atlas-lean/pull/24581)
+- ✅ [Flat POP generating functions for king permutations](https://github.com/facebookresearch/atlas-lean/pull/24739)
+- ✅ [Euler-type colored partition theorems](https://github.com/facebookresearch/atlas-lean/pull/24583)
+- ✅ [Lucas weighted power sum theorems](https://github.com/facebookresearch/atlas-lean/pull/24742)
+- ✅ [Extended Carlitz q-Bernoulli numbers, q-Stirling expansions, and Bernoulli limits](https://github.com/facebookresearch/atlas-lean/pull/24642)
+- ✅ [4-repetition Frobenius partition congruences and dissection](https://github.com/facebookresearch/atlas-lean/pull/24584)
+- ✅ [Rook decomposition partition theorems](https://github.com/facebookresearch/atlas-lean/pull/24582)
+- ✅ [Cyclotomic trace metric theorems](https://github.com/facebookresearch/atlas-lean/pull/24882)
+- ✅ [Euler polynomial formulas](https://github.com/facebookresearch/atlas-lean/pull/24884)
+- ✅ [Gijswijt sequence block and first-occurrence theorems](https://github.com/facebookresearch/atlas-lean/pull/24580)
+- ✅ [Permutation Wordle theorems](https://github.com/facebookresearch/atlas-lean/pull/20147)
+- ✅ [Remaining paperfolding reduced complexity theorems (Campbell-Currie-Rampersad 2026)](https://github.com/facebookresearch/atlas-lean/pull/20145)
+- ✅ [Keyword substitution class count and singleton characterizations](https://github.com/facebookresearch/atlas-lean/pull/20149)
+- ✅ [Remaining Fibonacci function identities (Adegoke 2024)](https://github.com/facebookresearch/atlas-lean/pull/20080)
+- ✅ [Remaining integer complexity bounds](https://github.com/facebookresearch/atlas-lean/pull/20082)
+- ✅ [Remaining identity-product necklace and finite-field theorems (Grinberg-Mao 2026)](https://github.com/facebookresearch/atlas-lean/pull/20081)
+- ✅ [Remaining binomial product asymptotics](https://github.com/facebookresearch/atlas-lean/pull/20083)
+- ✅ [Unanimous arc retention in parent-child consensus trees](https://github.com/facebookresearch/atlas-lean/pull/19248)
 - ✅ [Convolution of consecutive Fibonacci step numbers with powers of two](https://github.com/facebookresearch/atlas-lean/pull/14429)
 - ✅ [Exact mean and variance of overlapping pattern counts](https://github.com/facebookresearch/atlas-lean/pull/18987)
 - ✅ [Infinitude of {−1, m}-perfect numbers and even {−1, 1}-perfect characterization](https://github.com/facebookresearch/atlas-lean/pull/19247)
