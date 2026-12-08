@@ -198,6 +198,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 
 ## 🛠 Also building
+- 🔭 [astro-hunter](https://github.com/raidwaleed/astro-hunter): an open pipeline that searches public sky survey data for white dwarf debris disks, Einstein ring lens candidates and hypervelocity stars, with every candidate checked against the SIMBAD star catalogue. Candidates only, not confirmed discoveries.
 - [lean-proofs](https://github.com/raidwaleed/lean-proofs), [daidalus-lean](https://github.com/raidwaleed/daidalus-lean), and [wowii-310](https://github.com/raidwaleed/wowii-310) — standalone Lean 4 math & formal verification repos
 - [resortlife-mcp](https://github.com/raidwaleed/resortlife-mcp) and [n8n-nodes-resortlife](https://github.com/raidwaleed/n8n-nodes-resortlife) — tools for travel agents and AI assistants
 
