@@ -197,8 +197,14 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 
+## 🌌 Citizen science
+
+- 12 uncatalogued Einstein ring candidates posted for review on [Space Warps](https://www.zooniverse.org/projects/aprajita/space-warps-esa-euclid/talk/6672/4198437) (Zooniverse)
+- 5 white dwarf infrared excess candidates posted on [Disk Detective](https://www.zooniverse.org/projects/ssilverberg/disk-detective/talk/3328/4198439) (NASA / Zooniverse)
+- Eclipsing binary TIC 419729543 submitted to the [AAVSO variable star index](https://vsx.aavso.org/) (in moderator review)
+
 ## 🛠 Also building
-- 🔭 [astro-hunter](https://github.com/raidwaleed/astro-hunter): an open pipeline that searches public sky survey data for white dwarf debris disks, Einstein ring lens candidates and hypervelocity stars, with every candidate checked against the SIMBAD star catalogue. Candidates only, not confirmed discoveries.
+- 🔭 [astro-hunter](https://github.com/raidwaleed/astro-hunter): an open, tested pipeline that searches public sky survey data (Legacy Survey, WISE, Gaia, TESS) for Einstein ring lens candidates, white dwarf debris disks, brown dwarfs and variable stars, with every candidate cross-checked against the SIMBAD star catalogue. Candidates only, not confirmed discoveries.
 - [lean-proofs](https://github.com/raidwaleed/lean-proofs), [daidalus-lean](https://github.com/raidwaleed/daidalus-lean), and [wowii-310](https://github.com/raidwaleed/wowii-310) — standalone Lean 4 math & formal verification repos
 - [resortlife-mcp](https://github.com/raidwaleed/resortlife-mcp) and [n8n-nodes-resortlife](https://github.com/raidwaleed/n8n-nodes-resortlife) — tools for travel agents and AI assistants
 
