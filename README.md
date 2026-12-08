@@ -86,7 +86,6 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [Positivity at zero for the hypergeometric distribution](https://github.com/facebookresearch/atlas-lean/pull/16574)
 - ✅ [Two Mantel–Haenszel summary-statistic identities](https://github.com/facebookresearch/atlas-lean/pull/16217)
 - ✅ [Clarify the source for alternating geometric sums of prime-power length](https://github.com/facebookresearch/atlas-lean/pull/16185) *(source-note correction)*
-- ✅ [Sunflower bounds of Rao and of Bell, Chueluecha and Warnke](https://github.com/facebookresearch/atlas-lean/pull/15180)
 - ✅ [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)
 - ✅ [Spread families contain many pairwise disjoint members](https://github.com/facebookresearch/atlas-lean/pull/15168)
 - ✅ [Lemke–Kleitman theorem](https://github.com/facebookresearch/atlas-lean/pull/15091)
@@ -137,8 +136,9 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 </details>
 
 <details>
-<summary><b>40 formal statements</b> (physics and astrophysics)</summary>
+<summary><b>41 formal statements</b> (physics, astrophysics and combinatorics)</summary>
 
+- ✅ [Sunflower bounds of Rao and of Bell, Chueluecha and Warnke](https://github.com/facebookresearch/atlas-lean/pull/15180)
 - ✅ [Field of charged sheets and parallel-plate capacitance](https://github.com/facebookresearch/atlas-lean/pull/14658)
 - ✅ [Electric field of a uniformly charged ball](https://github.com/facebookresearch/atlas-lean/pull/14655)
 - ✅ [Potential and field of an electric dipole](https://github.com/facebookresearch/atlas-lean/pull/14654)
