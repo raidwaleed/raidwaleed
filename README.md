@@ -4,14 +4,15 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-218-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-11_approved-4285f4?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-220-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-4_merged-4285f4?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
+- 🧮 **[An 80-state Turing machine for the Riemann Hypothesis](https://github.com/google-deepmind/cryptids/pull/87)** — a 2-symbol Turing machine that halts from the blank tape if and only if the Riemann Hypothesis is false, with the equivalence machine-checked in Lean 4. It lowers the verified record in Google DeepMind's `cryptids` from 95 to 80 states. Merged.
 - 📄 **[Gcd of sums of consecutive Fibonacci and Lucas powers](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)** — original result answering Question 6.1 of Mbirika & Spilker (*Fibonacci Quarterly*, 2022): unconditional formula for **all odd powers $p \ge 3$** (plus 4th & 6th powers) fully machine-checked in Lean 4 (`OddPowersGcd.lean`), along with the exact first Binet-cancellation counterexample at $p = 189, q = 911$
 - 🌻 **[Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)** (with [spread families](https://github.com/facebookresearch/atlas-lean/pull/15168) and [Rao / Bell–Chueluecha–Warnke bounds](https://github.com/facebookresearch/atlas-lean/pull/15180)) — merged into Meta FAIR's ATLAS
 - ✈️ **[NASA DAIDALUS well-clear lattice & verified `ℚ` evaluator in Lean 4](https://github.com/raidwaleed/daidalus-lean)** — independent Lean 4 port of 91 mapped NASA PVS results across all four WellClear detectors (`WCV_tau ⊆ WCV_tcpa ⊆ WCV_taumod ⊆ WCV_tep`, RTCA DO-365 alerting), plus a zero-Mathlib executable exact `ℚ` detector proved equivalent to the `ℝ` spec and differentially tested across 2,000 encounters against NASA C++ DAIDALUS v2.0.4
-- 🧠 **[Proof & sharpness of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)** ([standalone repo](https://github.com/raidwaleed/wowii-310)) — approved at Google DeepMind `formal-conjectures`
+- 🧠 **[Proof & sharpness of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)** ([standalone repo](https://github.com/raidwaleed/wowii-310)) — merged into Google DeepMind `formal-conjectures`
 - 🖥 **[Post's simple set exists](https://github.com/facebookresearch/atlas-lean/pull/14777)** & **[Infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939)** — merged into Meta FAIR's ATLAS
 - 🔢 **[Steuerwald's theorem on odd perfect numbers](https://github.com/facebookresearch/atlas-lean/pull/14930)** & **[Lemke–Kleitman theorem](https://github.com/facebookresearch/atlas-lean/pull/15091)** — merged into Meta FAIR's ATLAS
 - ⚛️ **[Amplitude bound and turning points for the nonlinear pendulum](https://github.com/leanprover-community/physlib/pull/2258)** — merged into the Lean community's Physlib
@@ -182,24 +183,37 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 
 </details>
 
-## 🧠 Google DeepMind formal-conjectures (11 approved, awaiting merge)
+## 🤖 Google DeepMind (4 merged)
+
+**`cryptids`: Turing machines equivalent to open problems, verified in Lean 4 (3 merged)**
+
+- ✅ [80-state Riemann Hypothesis machine (95 → 80 states)](https://github.com/google-deepmind/cryptids/pull/87)
+- ✅ [18-state Catalan–Mersenne conjecture machine](https://github.com/google-deepmind/cryptids/pull/88)
+- ✅ [26-state Brocard's problem machine (27 → 26 states)](https://github.com/google-deepmind/cryptids/pull/67)
+
+**`formal-conjectures` (1 merged, 10 open)**
+
+- ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793) *(merged)*
 
 <details>
-<summary>Show all 11 approved PRs</summary>
+<summary>10 open PRs, each with one approving review</summary>
 
-- ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793)
-- ✅ [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
-- ✅ [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
-- ✅ [Erdős Problem 457: upper bound `q(n, log n) ≤ (1 + o(1))(log n)²`](https://github.com/google-deepmind/formal-conjectures/pull/8901)
-- ✅ [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
-- ✅ [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
-- ✅ [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
-- ✅ [Two prime-factor cases of Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
-- ✅ [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
-- ✅ [Written on the Wall II conjectures 232, 235, 247 and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
-- ✅ [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823)
+- [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
+- [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
+- [Erdős Problem 457: upper bound `q(n, log n) ≤ (1 + o(1))(log n)²`](https://github.com/google-deepmind/formal-conjectures/pull/8901)
+- [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
+- [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
+- [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
+- [Two prime-factor cases of Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
+- [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
+- [Written on the Wall II conjectures 232, 235, 247 and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
+- [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823)
 
 </details>
+
+## 📐 Lean community: Riemann Hypothesis formalization project (28 merged)
+
+28 merged refactors in [`leanprover-community/riemann-hypothesis`](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged), the Lean community's Riemann Hypothesis formalization project. Each one extracts a reusable lemma (areas include automorphic forms, Shimura varieties, Siegel–Weil and Hecke L-functions).
 
 ## 🧮 More merged Lean 4 work (11)
 
