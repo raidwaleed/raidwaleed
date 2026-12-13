@@ -4,7 +4,7 @@
 
 Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://resortlife.travel), based in Bali. I build AI travel products (like the [Esoru AI concierge](https://resortlife.travel/concierge)) and work on Lean 4 proofs and formal verification on the side.
 
-![merged](https://img.shields.io/badge/merged-220-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-4_merged-4285f4?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-221-2ea44f?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-5_merged-4285f4?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 ## ⭐ Featured
 
@@ -183,7 +183,7 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 
 </details>
 
-## 🤖 Google DeepMind (4 merged)
+## 🤖 Google DeepMind (5 merged)
 
 **`cryptids`: Turing machines equivalent to open problems, verified in Lean 4 (3 merged)**
 
@@ -191,12 +191,13 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - ✅ [18-state Catalan–Mersenne conjecture machine](https://github.com/google-deepmind/cryptids/pull/88)
 - ✅ [26-state Brocard's problem machine (27 → 26 states)](https://github.com/google-deepmind/cryptids/pull/67)
 
-**`formal-conjectures` (1 merged, 10 open)**
+**`formal-conjectures` (2 merged)**
 
 - ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793) *(merged)*
+- ✅ [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823) *(merged)*
 
 <details>
-<summary>10 open PRs, each with one approving review</summary>
+<summary>9 more open PRs, each with one approving review</summary>
 
 - [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
 - [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
@@ -207,7 +208,6 @@ Head of B2B Partnerships / AI & Platform Development at [Resort Life](https://re
 - [Two prime-factor cases of Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
 - [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
 - [Written on the Wall II conjectures 232, 235, 247 and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
-- [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823)
 
 </details>
 
