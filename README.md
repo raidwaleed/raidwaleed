@@ -523,6 +523,7 @@ An independent Lean 4 port of 91 NASA PVS results for aircraft "well-clear" dete
 - Eclipsing binary TIC 419729543 submitted to the [AAVSO variable star index](https://vsx.aavso.org/) (in moderator review)
 
 ## 🛠 Also building
+- 🧬 [cellgemma-thyroid](https://github.com/raidwaleed/cellgemma-thyroid): a pre-registered benchmark of Google DeepMind's CellGemma model on drug sensitivity in 13 unseen thyroid cancer cell lines × 142 drugs (GDSC2). The pre-registered result is a clean null (mean Spearman −0.013), with follow-ups on Tahoe-100M explaining why. Computational biology only, not clinical.
 - 🔭 [astro-hunter](https://github.com/raidwaleed/astro-hunter): an open, tested pipeline that searches public sky survey data (Legacy Survey, WISE, Gaia, TESS) for Einstein ring lens candidates, white dwarf debris disks, brown dwarfs and variable stars, with every candidate cross-checked against the SIMBAD star catalogue. Candidates only, not confirmed discoveries.
 - [lean-proofs](https://github.com/raidwaleed/lean-proofs), [daidalus-lean](https://github.com/raidwaleed/daidalus-lean), and [wowii-310](https://github.com/raidwaleed/wowii-310) — standalone Lean 4 math & formal verification repos
 - [formal-conjectures-proofs-rw](https://github.com/raidwaleed/formal-conjectures-proofs-rw): 8 proofs of formal-conjectures statements (Erdős 214, 762, 860, 1100, 1127; WOWII 255, 401a), submitted to the Palomar registry
