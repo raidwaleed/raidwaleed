@@ -1,34 +1,92 @@
+<div align="center">
+
 # Raidh Shaaz Waleed
 
-**Machine-checked mathematics, built with AI.** I use AI models to find proofs and constructions, then verify every result in Lean 4, so nothing rests on trust.
+### AI finds it. Lean proves it.
 
-By day I lead B2B partnerships and AI & platform development at [Resort Life](https://resortlife.travel) in Bali, where I build AI travel products like the [Esoru AI concierge](https://resortlife.travel/concierge).
+**Machine-checked mathematics, built with AI.**<br>
+I use AI models to find proofs and constructions, then verify every result in Lean 4, so nothing rests on trust.
+
+<br>
+
+[![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
+[![Paper](https://img.shields.io/badge/PAPER-DOI_10.5281%2Fzenodo.24974561-1682d4?style=for-the-badge)](https://doi.org/10.5281/zenodo.24974561)
+[![Merged](https://img.shields.io/badge/MERGED-222_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
 ![merged](https://img.shields.io/badge/merged-222-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
+[Paper](https://doi.org/10.5281/zenodo.24974561) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
+
+</div>
+
+By day I lead B2B partnerships and AI & platform development at [Resort Life](https://resortlife.travel) in Bali, where I build AI travel products like the [Esoru AI concierge](https://resortlife.travel/concierge).
+
 ---
 
-## Highlights
+## 🏆 The record
 
-### 🧮 A record: the smallest verified Riemann Hypothesis Turing machine
-An **80-state** Turing machine that halts if and only if the Riemann Hypothesis is false, with the equivalence proved in Lean 4. It cut the verified record in Google DeepMind's [`cryptids`](https://github.com/google-deepmind/cryptids) from 95 to 80 states. It is still the record.
-→ [google-deepmind/cryptids#87](https://github.com/google-deepmind/cryptids/pull/87) · also [Catalan–Mersenne (18 states)](https://github.com/google-deepmind/cryptids/pull/88) and [Brocard (26 states)](https://github.com/google-deepmind/cryptids/pull/67)
+**The smallest Turing machine known to be equivalent to the Riemann Hypothesis has 80 states. I built it.**
 
-### 📄 New result: gcds of sums of consecutive Fibonacci and Lucas powers
+It is a tiny program that halts if and only if the Riemann Hypothesis is false. The equivalence is proved in Lean 4 and was reviewed and merged into Google DeepMind's [`cryptids`](https://github.com/google-deepmind/cryptids).
+
+```text
+Verified Riemann Hypothesis machines in google-deepmind/cryptids, by number of states
+
+   120  ───▶  104  ───▶  95  ───▶  80
+                                   ▲
+                                   mine: the current record (merged 9 Dec 2026)
+```
+
+→ [google-deepmind/cryptids#87](https://github.com/google-deepmind/cryptids/pull/87) · I also contributed machines for the [Catalan–Mersenne conjecture (18 states)](https://github.com/google-deepmind/cryptids/pull/88) and [Brocard's problem (26 states)](https://github.com/google-deepmind/cryptids/pull/67), both since improved on by others.
+
+---
+
+## ✨ Highlights
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 A new result in number theory
+
+**Gcds of sums of consecutive Fibonacci and Lucas powers.**
+
 This answers Question 6.1 of Mbirika & Spilker (*Fibonacci Quarterly*, 2022): an unconditional formula for all odd powers p ≥ 3, plus the 4th and 6th powers, fully machine-checked in Lean 4.
-→ [Paper (Zenodo, DOI 10.5281/zenodo.24974561)](https://doi.org/10.5281/zenodo.24974561) · [Lean code](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)
 
-### 🧠 Proofs of open conjectures in Google DeepMind's `formal-conjectures`
+→ [Paper (Zenodo, DOI 10.5281/zenodo.24974561)](https://doi.org/10.5281/zenodo.24974561)<br>
+→ [Lean code](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Open conjectures, proved at Google DeepMind
+
+In [`formal-conjectures`](https://github.com/google-deepmind/formal-conjectures):
+
 - [Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793): proof plus a sharpness result
 - [Conjecture 255, fixed total domination variant](https://github.com/google-deepmind/formal-conjectures/pull/10134)
 - Eight more proofs (Erdős problems 214, 762, 860, 1100 and 1127, and two graph conjectures), bundled for the [Palomar registry](https://github.com/raidwaleed/formal-conjectures-proofs-rw)
 
-### ✈️ NASA DAIDALUS in Lean 4
-An independent Lean 4 port of 91 NASA PVS results for aircraft "well-clear" detection (RTCA DO-365), plus an exact-arithmetic executable detector. The detector is proved equivalent to the spec and tested against NASA's C++ implementation on 2,000 encounters.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✈️ NASA's aircraft-separation logic, in Lean 4
+
+An independent Lean 4 port of 91 NASA PVS results for aircraft "well-clear" detection (DAIDALUS, RTCA DO-365), plus an exact-arithmetic executable detector.
+
+The detector is proved equivalent to the spec and tested against NASA's C++ implementation on 2,000 encounters.
+
 → [daidalus-lean](https://github.com/raidwaleed/daidalus-lean)
 
+</td>
+<td width="50%" valign="top">
+
 ### 🌻 Landmark theorems in Meta FAIR's ATLAS
+
 151 merged contributions (516 commits), making me the [9th-largest of 36 contributors](https://github.com/facebookresearch/atlas-lean/graphs/contributors) to the project. They include:
+
 - the [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)
 - the [infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939)
 - [Post's simple set](https://github.com/facebookresearch/atlas-lean/pull/14777)
@@ -37,20 +95,56 @@ An independent Lean 4 port of 91 NASA PVS results for aircraft "well-clear" dete
 
 → [All merged ATLAS PRs](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged)
 
+</td>
+</tr>
+</table>
+
 ---
 
-## Where my work has landed
+## ⚙️ How a result gets here
+
+```mermaid
+flowchart LR
+    A["🤖 AI search<br/>Claude · Codex · Gemini"] --> B["✅ Lean 4 kernel<br/>checks every step"]
+    B --> C["👀 Maintainer review<br/>DeepMind · Meta FAIR · Lean community"]
+    C --> D["🎉 Merged"]
+```
+
+Nothing is submitted until the Lean kernel accepts it, and I disclose the AI help in every pull request.
+
+---
+
+## 📊 Where my work has landed
+
+<table>
+<tr>
+<td valign="top">
 
 | Project | Merged | What |
 |---|---|---|
 | [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 151 (9th of 36 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
 | [Lean Riemann Hypothesis project](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 28 | reusable lemmas extracted from the formalization |
-| [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 6 | `cryptids` records and `formal-conjectures` proofs |
-| [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
 | [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 24 | Lean proofs for OEIS, MathOverflow and Erdős problem entries |
+| [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
+| [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 6 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 2 | classical mechanics |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
 | PySCF, OpenFold-3, QuTiP, Hermes Agent | 4 | fixes and plugins in open-source software |
+
+</td>
+</tr>
+</table>
+
+```mermaid
+pie showData
+    title 222 merged pull requests, by project
+    "Meta FAIR ATLAS" : 151
+    "Lean Riemann Hypothesis project" : 28
+    "Left to Solve" : 24
+    "Unsolved Science" : 7
+    "Google DeepMind" : 6
+    "Physlib, PySCF, OpenFold-3, QuTiP, Hermes" : 6
+```
 
 ---
 
