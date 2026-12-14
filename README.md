@@ -1,27 +1,34 @@
+<div align="center">
+
 # Raidh Shaaz Waleed
 
 ### AI finds it. Lean proves it.
 
-I use AI to explore proofs and constructions, then use Lean 4 to check the proof against the formal statement. I also lead B2B partnerships and AI & platform development at [Resort Life](https://resortlife.travel).
+I use AI to explore ideas and Lean 4 to check the proofs. At [Resort Life](https://resortlife.travel), I lead B2B partnerships and AI & platform development.
 
-[Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full contribution record](CONTRIBUTIONS.md) · [ORCID](https://orcid.org/0009-0003-8360-7835) · [X](https://x.com/raidhwaleed)
+[![Lean 4](https://img.shields.io/badge/LEAN_4-Proof_checked-263655?style=flat-square)](https://github.com/raidwaleed/lean-proofs)
+[![Upstream work](https://img.shields.io/badge/OPEN_SOURCE-Contribution_record-263655?style=flat-square)](CONTRIBUTIONS.md)
+[![Esoru](https://img.shields.io/badge/ESORU-Travel_MCP-263655?style=flat-square)](https://github.com/raidwaleed/resortlife-mcp)
 
-## Selected work
+</div>
 
-### 80-state Riemann Hypothesis machine
-I reduced the smallest verified construction in Google DeepMind's `cryptids` collection from **95 states to 80**. The machine halts if and only if the Riemann Hypothesis is false. Lean checks that equivalence; this does not prove or disprove the hypothesis. [Merged pull request](https://github.com/google-deepmind/cryptids/pull/87)
+[![The 80-state machine: 120 → 104 → 95 → 80 verified states in cryptids](assets/80-state-machine.svg)](https://github.com/google-deepmind/cryptids/pull/87)
 
-### GCDs of sums of consecutive Fibonacci and Lucas powers
-A Lean-checked result addressing Question 6.1 of Mbirika and Spilker (*Fibonacci Quarterly*, 2022), covering all odd powers from 3 onward, as well as the fourth and sixth powers. [Preprint](https://doi.org/10.5281/zenodo.24974561) · [Lean code](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)
+I took the previous verified construction in `cryptids` from **95 states to 80**. The machine halts if and only if the Riemann Hypothesis is false. Lean checks that equivalence; the hypothesis itself is still open. **[Read the merged PR →](https://github.com/google-deepmind/cryptids/pull/87)**
 
-### Esoru: travel tools for AI assistants
-A read-only Maldives travel connector from Resort Life. [MCP repository](https://github.com/raidwaleed/resortlife-mcp) · [Merged Hermes Agent listing](https://github.com/NousResearch/hermes-agent/pull/155758)
+---
 
-## More work
+## Three projects to start with
 
-- **Lean 4 proofs merged into Google DeepMind's `formal-conjectures`:** [Written on the Wall II, conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793) and [a fixed-total-domination variant of conjecture 255](https://github.com/google-deepmind/formal-conjectures/pull/10134).
-- **Meta FAIR ATLAS:** Contributions include the [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169) and the [infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939).
-- **DAIDALUS:** An [independent, experimental Lean 4 port](https://github.com/raidwaleed/daidalus-lean) of aircraft well-clear logic, with an exact-arithmetic evaluator.
-- **Other research:** [Astronomy candidate search](https://github.com/raidwaleed/astro-hunter) and a [pre-registered CellGemma benchmark](https://github.com/raidwaleed/cellgemma-thyroid).
+| | Project | What to open |
+| :-- | :-- | :-- |
+| **01 · Prove** | **Fibonacci & Lucas powers.** A Lean-checked gcd result addressing a published question, covering odd powers from 3 onward as well as the fourth and sixth powers. | [Preprint](https://doi.org/10.5281/zenodo.24974561) · [Lean code](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd) |
+| **02 · Verify** | **DAIDALUS.** An independent Lean 4 port of aircraft-separation logic, with an exact-arithmetic evaluator. | [Explore the repo →](https://github.com/raidwaleed/daidalus-lean) |
+| **03 · Ship** | **Esoru.** A read-only Maldives travel connector built at Resort Life, with a listing in Hermes Agent. | [MCP repo](https://github.com/raidwaleed/resortlife-mcp) · [Hermes PR](https://github.com/NousResearch/hermes-agent/pull/155758) |
 
-See the [full contribution record](CONTRIBUTIONS.md) for the merged work, open submissions, science libraries, and citizen-science projects.
+### Elsewhere in open source
+
+[ATLAS sunflower-bound proof](https://github.com/facebookresearch/atlas-lean/pull/15169) · [Conjecture 310, merged into `formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pull/8793) · [Astronomy candidate search](https://github.com/raidwaleed/astro-hunter) · [CellGemma benchmark](https://github.com/raidwaleed/cellgemma-thyroid)
+
+**[See the full contribution record →](CONTRIBUTIONS.md)**  
+[ORCID](https://orcid.org/0009-0003-8360-7835) · [X](https://x.com/raidhwaleed)
