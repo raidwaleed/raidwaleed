@@ -28,7 +28,7 @@ An independent Lean 4 port of 91 NASA PVS results for aircraft "well-clear" dete
 → [daidalus-lean](https://github.com/raidwaleed/daidalus-lean)
 
 ### 🌻 Landmark theorems in Meta FAIR's ATLAS
-151 merged contributions, including:
+151 merged contributions (516 commits), making me the [9th-largest of 36 contributors](https://github.com/facebookresearch/atlas-lean/graphs/contributors) to the project. They include:
 - the [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)
 - the [infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939)
 - [Post's simple set](https://github.com/facebookresearch/atlas-lean/pull/14777)
@@ -43,7 +43,7 @@ An independent Lean 4 port of 91 NASA PVS results for aircraft "well-clear" dete
 
 | Project | Merged | What |
 |---|---|---|
-| [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 151 | theorems from combinatorics, number theory, computability, physics, biology |
+| [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 151 (9th of 36 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
 | [Lean Riemann Hypothesis project](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 28 | reusable lemmas extracted from the formalization |
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 6 | `cryptids` records and `formal-conjectures` proofs |
 | [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
