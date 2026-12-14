@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-labelledby="t d">
+  <title id="t">The 80-state machine</title>
+  <desc id="d">Verified Riemann Hypothesis machine sizes in Google DeepMind’s cryptids collection: 120, 104, 95, then 80 states.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#47587b" stroke-opacity=".2"/></pattern>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#182445"/><stop offset="1" stop-color="#10172a"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="338" rx="25" fill="url(#bg)" stroke="#354564" stroke-width="2"/>
+  <rect x="2" y="2" width="876" height="336" rx="24" fill="url(#grid)"/>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="36" y="54" fill="#f2c974" font-size="16" font-weight="700" letter-spacing="2.3">LEAN 4 / VERIFIED CONSTRUCTION</text>
+    <text x="36" y="115" fill="#f7f9ff" font-size="47" font-weight="750">The 80-state machine</text>
+    <text x="36" y="150" fill="#bdc9e1" font-size="20">Riemann Hypothesis · Google DeepMind’s cryptids</text>
+    <path d="M129 239H742" stroke="#637596" stroke-width="2" stroke-dasharray="5 6"/>
+    <g fill="#202d48" stroke="#526586">
+      <rect x="36" y="198" width="154" height="82" rx="13"/>
+      <rect x="236" y="198" width="154" height="82" rx="13"/>
+      <rect x="436" y="198" width="154" height="82" rx="13"/>
+    </g>
+    <g fill="#dbe4f7" font-size="35" font-weight="650" text-anchor="middle">
+      <text x="113" y="252">120</text><text x="313" y="252">104</text><text x="513" y="252">95</text>
+    </g>
+    <rect x="636" y="189" width="208" height="100" rx="14" fill="#f2c974"/>
+    <text x="656" y="255" fill="#16203a" font-size="49" font-weight="800">80</text>
+    <text x="731" y="236" fill="#16203a" font-size="16" font-weight="750">STATES</text>
+    <text x="731" y="258" fill="#263651" font-size="13" font-weight="650">PR #87 · MERGED</text>
+    <text x="36" y="316" fill="#bdc9e1" font-size="16" letter-spacing=".4">Verified machine sizes in the cryptids project</text>
+  </g>
+</svg>
