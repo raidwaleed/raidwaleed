@@ -2,24 +2,46 @@
 
 # Raidh Shaaz Waleed
 
-### AI finds it. Lean proves it.
+### Independent researcher in number theory and formal verification
 
-**Machine-checked mathematics, built with AI.**<br>
-I use AI to explore proofs and constructions. I indicate which results have been checked in Lean 4 and which have written proofs.
+I choose the questions, direct the experiments and decide which claims to pursue. I use AI to explore proofs and Lean 4 to check formal arguments.
 
 <br>
 
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
-[![Paper](https://img.shields.io/badge/PAPER-DOI_10.5281%2Fzenodo.24974561-1682d4?style=for-the-badge)](https://doi.org/10.5281/zenodo.24974561)
+[![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
 [![Merged](https://img.shields.io/badge/MERGED-222_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
 ![merged](https://img.shields.io/badge/merged-222-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
-[Fibonacci and Lucas powers](https://doi.org/10.5281/zenodo.24974561) · [Recurrence periods](https://doi.org/10.5281/zenodo.25228205) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
+[Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
 </div>
 
 By day I lead B2B partnerships and AI & platform development at [Resort Life](https://resortlife.travel) in Bali, where I build AI travel products like the [Esoru AI concierge](https://resortlife.travel/concierge).
+
+---
+
+## Original research
+
+### [Recovering relative prime sizes from the periods of recurrence sums](https://doi.org/10.5281/zenodo.25228205)
+
+I started with a question about Fibonacci sums. Then I turned it around. **If you only know how often a pattern repeats, how much can you learn about the prime factors of a number built from the starting pair?**
+
+For a recurrence with coefficient `a` and starting pair `(x, y)`, the number is `|y² − axy − x²|`. The preprint estimates the relative logarithmic sizes of its prime factors from several periods. For a growing family of recurrences, it gives a sharp asymptotic for the mean error. The fixed Fibonacci case still depends on a condition on multiplicative orders.
+
+**Proof status** · Lean 4 checks the local identities at regular primes. The reconstruction bounds have written proofs.
+
+[Preprint](https://doi.org/10.5281/zenodo.25228205) · [Reproduce the results](https://github.com/raidwaleed/lean-proofs/tree/main/recurrence-periods) · [Archived software](https://doi.org/10.5281/zenodo.25228819)
+
+### [Gcds of sums of consecutive Fibonacci and Lucas powers](https://doi.org/10.5281/zenodo.24974561)
+
+I took up [Question 6.1 of Mbirika and Spilker](https://arxiv.org/abs/2204.12626). Pick a length, slide a window along the sequence and add the powers inside it. Which numbers divide every sum?
+
+**Proof status** · Lean checks all odd Fibonacci powers from 3 onward and both sequences for powers 3 through 7. The general odd-power Lucas argument has one remaining case in this repository.
+
+[Paper](https://doi.org/10.5281/zenodo.24974561) · [Proofs and remaining cases](https://github.com/raidwaleed/lean-proofs#fibonacci-and-lucas-power-sums)
 
 ---
 
@@ -45,26 +67,9 @@ Verified Riemann Hypothesis machines in google-deepmind/cryptids, by number of s
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 📄 Number theory
-
-**Recovering relative prime sizes from the periods of recurrence sums**
-
-How much can the periods of ratios of window gcds tell us about the sizes of prime factors? The preprint gives reconstruction bounds. Lean checks local results at regular primes.
-
-[Preprint](https://doi.org/10.5281/zenodo.25228205) · [Lean and Python](https://github.com/raidwaleed/lean-proofs/tree/main/recurrence-periods) · [Software DOI](https://doi.org/10.5281/zenodo.25228819)
-
-**Gcds of sums of consecutive Fibonacci and Lucas powers**
-
-This work addresses cases of [Mbirika and Spilker’s Question 6.1](https://arxiv.org/abs/2204.12626). Lean checks the Fibonacci formula for all odd powers ≥ 3 and both sequences for powers 3 through 7. The general odd-power Lucas proof has one remaining case.
-
-[Paper](https://doi.org/10.5281/zenodo.24974561) · [Lean code and scope](https://github.com/raidwaleed/lean-proofs#fibonacci-and-lucas-power-sums)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Open conjectures, proved at Google DeepMind
+### 🧠 My contributions to Google DeepMind’s formal-conjectures
 
 In [`formal-conjectures`](https://github.com/google-deepmind/formal-conjectures):
 
@@ -106,16 +111,13 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 
 ---
 
-## ⚙️ How a result gets here
+## How I work
 
-```mermaid
-flowchart LR
-    A["🤖 AI search<br/>Claude · Codex · Gemini"] --> B["✅ Lean 4 kernel<br/>checks every step"]
-    B --> C["👀 Maintainer review<br/>DeepMind · Meta FAIR · Lean community"]
-    C --> D["🎉 Merged"]
-```
+I decide which problems to pursue and what evidence would convince me. In the Fibonacci project, I started with cubes, pushed the question to higher powers and then asked what the periods themselves could reveal.
 
-Nothing is submitted until the Lean kernel accepts it, and I disclose the AI help in every pull request.
+I direct the computational work, ask for counterexamples and follow up on gaps. Claude, Codex and Gemini have contributed substantially, including finding arguments, writing code and drafting proofs. I decide what to submit, respond to reviewers and take responsibility for the claims I publish.
+
+I distinguish written arguments, numerical evidence and proofs checked by Lean. For contributions to other projects, maintainers decide what to merge.
 
 ---
 
@@ -631,8 +633,8 @@ pie showData
 - [kriesell-minimally-tough-lean](https://github.com/raidwaleed/kriesell-minimally-tough-lean): Lean 4 proofs of two statements on minimally tough graphs (MathOverflow 210811)
 - [resortlife-mcp](https://github.com/raidwaleed/resortlife-mcp), [resortlife-docs](https://github.com/raidwaleed/resortlife-docs) and [n8n-nodes-resortlife](https://github.com/raidwaleed/n8n-nodes-resortlife) — tools for travel agents and AI assistants; the Resort Life plugin is [listed in Nous Research's Hermes Agent catalog](https://github.com/NousResearch/hermes-agent/pull/155758) *(merged)*
 
-## How I work
+## Research links
 
-Results are found with AI assistance (Claude, OpenAI Codex, Gemini) and checked in Lean 4 before I submit them. I say so in every PR. The kernel is the referee.
+[ORCID](https://orcid.org/0009-0003-8360-7835) · [Publications](#original-research) · [Code and formal proofs](https://github.com/raidwaleed/lean-proofs)
 
 📫 [X @raidhwaleed](https://x.com/raidhwaleed)
