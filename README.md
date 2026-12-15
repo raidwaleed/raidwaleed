@@ -2,9 +2,10 @@
 
 # Raidh Shaaz Waleed
 
-### Independent researcher in number theory and formal verification
+### I’m drawn to the moment a pattern becomes a question.
 
-I choose the questions, direct the experiments and decide which claims to pursue. I use AI to explore proofs and Lean 4 to check formal arguments.
+Sometimes it’s a dip in the light of a distant star. Sometimes it’s a rhythm in a string of numbers.<br>
+I follow those clues through mathematics, astronomy and computational biology, and I build tools for people who travel.
 
 <br>
 
@@ -15,7 +16,7 @@ I choose the questions, direct the experiments and decide which claims to pursue
 
 ![merged](https://img.shields.io/badge/merged-222-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
-[Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
+[Research website](https://raidh-waleed-research.raid.chatgpt.site) · [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
 </div>
 
