@@ -5,7 +5,7 @@
 ### AI finds it. Lean proves it.
 
 **Machine-checked mathematics, built with AI.**<br>
-I use AI models to find proofs and constructions, then verify every result in Lean 4, so nothing rests on trust.
+I use AI to explore proofs and constructions. I indicate which results have been checked in Lean 4 and which have written proofs.
 
 <br>
 
@@ -15,7 +15,7 @@ I use AI models to find proofs and constructions, then verify every result in Le
 
 ![merged](https://img.shields.io/badge/merged-222-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
-[Paper](https://doi.org/10.5281/zenodo.24974561) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
+[Fibonacci and Lucas powers](https://doi.org/10.5281/zenodo.24974561) · [Recurrence periods](https://doi.org/10.5281/zenodo.25228205) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
 </div>
 
@@ -47,14 +47,19 @@ Verified Riemann Hypothesis machines in google-deepmind/cryptids, by number of s
 <tr>
 <td width="50%" valign="top">
 
-### 📄 A new result in number theory
+### 📄 Number theory
 
-**Gcds of sums of consecutive Fibonacci and Lucas powers.**
+**Recovering relative prime sizes from the periods of recurrence sums**
 
-This answers Question 6.1 of Mbirika & Spilker (*Fibonacci Quarterly*, 2022): an unconditional formula for all odd powers p ≥ 3, plus the 4th and 6th powers, fully machine-checked in Lean 4.
+How much can the periods of ratios of window gcds tell us about the sizes of prime factors? The preprint gives reconstruction bounds. Lean checks local results at regular primes.
 
-→ [Paper (Zenodo, DOI 10.5281/zenodo.24974561)](https://doi.org/10.5281/zenodo.24974561)<br>
-→ [Lean code](https://github.com/raidwaleed/lean-proofs/tree/main/fibonacci-power-gcd)
+[Preprint](https://doi.org/10.5281/zenodo.25228205) · [Lean and Python](https://github.com/raidwaleed/lean-proofs/tree/main/recurrence-periods) · [Software DOI](https://doi.org/10.5281/zenodo.25228819)
+
+**Gcds of sums of consecutive Fibonacci and Lucas powers**
+
+This work addresses cases of [Mbirika and Spilker’s Question 6.1](https://arxiv.org/abs/2204.12626). Lean checks the Fibonacci formula for all odd powers ≥ 3 and both sequences for powers 3 through 7. The general odd-power Lucas proof has one remaining case.
+
+[Paper](https://doi.org/10.5281/zenodo.24974561) · [Lean code and scope](https://github.com/raidwaleed/lean-proofs#fibonacci-and-lucas-power-sums)
 
 </td>
 <td width="50%" valign="top">
