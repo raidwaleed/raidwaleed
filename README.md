@@ -26,6 +26,16 @@ By day I lead B2B partnerships and AI & platform development at [Resort Life](ht
 
 ## Original research
 
+### 🔭 [Investigating rapid variability in white dwarfs](https://github.com/raidwaleed/astro-hunter/blob/982f24ec3de2ddcf630b26df4885a100744b613b/swarm_variables/reviews/gaia_visit_screen/target/README.md)
+
+During one Gaia visit, WDJ030929.20−690428.13 appeared to fade. **Did the star dim, or could the way Gaia measured its light explain the dip?**
+
+To look for similar changes, I used AI-assisted analysis to screen **188,087 Gaia DR4 visits** to **4,293 other white dwarf candidates**.
+
+**Observation status** · The size of the dip depends on how the light is measured in the same images. I’m looking for independent observations to confirm whether the star really dimmed.
+
+[Methods and code](https://github.com/raidwaleed/astro-hunter/blob/982f24ec3de2ddcf630b26df4885a100744b613b/swarm_variables/reviews/gaia_visit_screen/README.md) · [Matched comparison](https://github.com/raidwaleed/astro-hunter/blob/982f24ec3de2ddcf630b26df4885a100744b613b/swarm_variables/reviews/gaia_visit_screen/pilot/README.md) · [Verify the independent timestamp](https://github.com/raidwaleed/astro-hunter/blob/982f24ec3de2ddcf630b26df4885a100744b613b/swarm_variables/reviews/gaia_visit_screen/pilot/TIMESTAMP.md)
+
 ### [Recovering relative prime sizes from the periods of recurrence sums](https://doi.org/10.5281/zenodo.25228205)
 
 I started with a question about Fibonacci sums. Then I turned it around. **If you only know how often a pattern repeats, how much can you learn about the prime factors of a number built from the starting pair?**
