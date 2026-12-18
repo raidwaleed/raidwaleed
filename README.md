@@ -12,9 +12,9 @@ I follow those clues through mathematics, astronomy and computational biology, a
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-222_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-240_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-222-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-151_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-240-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-169_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -106,8 +106,10 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 
 ### 🌻 Landmark theorems in Meta FAIR's ATLAS
 
-151 merged contributions (516 commits), making me the [9th-largest of 36 contributors](https://github.com/facebookresearch/atlas-lean/graphs/contributors) to the project. They include:
+169 merged contributions, placing me in the [top 10 of 38 contributors](https://github.com/facebookresearch/atlas-lean/graphs/contributors) to the project. They include:
 
+- the [Fomin–Zelevinsky Laurent phenomenon](https://github.com/facebookresearch/atlas-lean/pull/28500)
+- the [Alon–Tarsi 3-choosability theorem for planar bipartite graphs](https://github.com/facebookresearch/atlas-lean/pull/28502) *(Erdős #630)*
 - the [Alweiss–Lovett–Wu–Zhang sunflower bound](https://github.com/facebookresearch/atlas-lean/pull/15169)
 - the [infinitary Hales–Jewett theorem](https://github.com/facebookresearch/atlas-lean/pull/14939)
 - [Post's simple set](https://github.com/facebookresearch/atlas-lean/pull/14777)
@@ -140,7 +142,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 | Project | Merged | What |
 |---|---|---|
-| [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 151 (9th of 36 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
+| [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 169 (top 10 of 38 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
 | [Lean Riemann Hypothesis project](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 28 | reusable lemmas extracted from the formalization |
 | [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 24 | Lean proofs for OEIS, MathOverflow and Erdős problem entries |
 | [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
@@ -155,8 +157,8 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 222 merged pull requests, by project
-    "Meta FAIR ATLAS" : 151
+    title 240 merged pull requests, by project
+    "Meta FAIR ATLAS" : 169
     "Lean Riemann Hypothesis project" : 28
     "Left to Solve" : 24
     "Unsolved Science" : 7
@@ -168,11 +170,29 @@ pie showData
 
 # Full record
 
-## 🏛 Meta FAIR ATLAS: 109 proofs, 1 source-note correction, and 41 formal statements (151 merged)
+## 🏛 Meta FAIR ATLAS: 127 proofs, 1 source-note correction, and 41 formal statements (169 merged)
 
 <details>
-<summary><b>109 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
+<summary><b>127 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
 
+- ✅ [Degenerate first-order Rayleigh–Schrödinger perturbation theory](https://github.com/facebookresearch/atlas-lean/pull/48042)
+- ✅ [Erdős Problem #895: triangle-free graphs and monochromatic Schur triples](https://github.com/facebookresearch/atlas-lean/pull/28504)
+- ✅ [Erdős Problem #630: Alon–Tarsi 3-choosability of planar bipartite graphs](https://github.com/facebookresearch/atlas-lean/pull/28502)
+- ✅ [Fomin–Zelevinsky Laurent phenomenon](https://github.com/facebookresearch/atlas-lean/pull/28500)
+- ✅ [Erdős Problem #915: Mader edge-disjoint paths theorem and Leonard counterexample](https://github.com/facebookresearch/atlas-lean/pull/28416)
+- ✅ [Brocard–Ramanujan equation for 7-free x ± 1](https://github.com/facebookresearch/atlas-lean/pull/28414)
+- ✅ [Erdős Problem #1102: sharp density 6/π² for Property Q sequences](https://github.com/facebookresearch/atlas-lean/pull/28413)
+- ✅ [Erdős Problem #1063: divisibility of binomial coefficients (bounds and small cases)](https://github.com/facebookresearch/atlas-lean/pull/28412)
+- ✅ [Lucas–Lehmer primality test with rational seed 6/5](https://github.com/facebookresearch/atlas-lean/pull/28345)
+- ✅ [Erdős–Graham covering system density and non-intersecting characterizations](https://github.com/facebookresearch/atlas-lean/pull/28344)
+- ✅ [Central binomial reciprocal multisection ODE and arcsin identities](https://github.com/facebookresearch/atlas-lean/pull/28342)
+- ✅ [3-dissections for regular tripartition counts](https://github.com/facebookresearch/atlas-lean/pull/28234)
+- ✅ [Non-MSTD theorems for arithmetic progressions and overlapping unions](https://github.com/facebookresearch/atlas-lean/pull/28233)
+- ✅ [{p, q}-Diophantine quadruple nonexistence and classification theorems](https://github.com/facebookresearch/atlas-lean/pull/28232)
+- ✅ [Affine minimum mean square error theorems](https://github.com/facebookresearch/atlas-lean/pull/28106)
+- ✅ [Göbel sequence p-adic properties, Somos expansion, and residue theorems](https://github.com/facebookresearch/atlas-lean/pull/28105)
+- ✅ [Order-16 Ramanujan Lambert series and continued fraction identities](https://github.com/facebookresearch/atlas-lean/pull/25222)
+- ✅ [Ramanujan k-function eta-quotient and level-10 theta identities](https://github.com/facebookresearch/atlas-lean/pull/25098)
 - ✅ [Congruences for overpartition pairs with even parts distinct](https://github.com/facebookresearch/atlas-lean/pull/25050)
 - ✅ [Existence and basis ambiguity in the tensor GSVD](https://github.com/facebookresearch/atlas-lean/pull/24718)
 - ✅ [Greene-Sellers initial-repetition parity and Rogers-Ramanujan dissection theorems](https://github.com/facebookresearch/atlas-lean/pull/24910)
@@ -348,7 +368,7 @@ pie showData
 - ✅ [Written on the Wall II Conjecture 255: fixed total domination variant](https://github.com/google-deepmind/formal-conjectures/pull/10134) *(merged)*
 
 <details>
-<summary>12 more open PRs, each approved by one maintainer and waiting for a second review</summary>
+<summary>11 more open PRs, each approved by one maintainer and waiting for a second review</summary>
 
 - [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
 - [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
@@ -356,7 +376,6 @@ pie showData
 - [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
 - [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
 - [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
-- [Two prime-factor cases of Ordowski's A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
 - [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
 - [Written on the Wall II conjectures 232, 235, 247 and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
 - [Log-rank conjecture: logarithmic lower bound](https://github.com/google-deepmind/formal-conjectures/pull/10136)
@@ -444,12 +463,105 @@ pie showData
 
 </details>
 
-## ⏳ Under review (126 open PRs, as of 14 Dec 2026)
+## ⏳ Under review (172 open PRs, as of 18 Dec 2026)
 
 <details>
-<summary><b>facebookresearch/atlas-lean</b> (39)</summary>
+<summary><b>lefttosolve2/open-math-agents</b> (72)</summary>
 
-- [Prove degenerate first-order Rayleigh-Schrödinger perturbation theory and retire DegenerateRayleighSchrodingerWanted](https://github.com/facebookresearch/atlas-lean/pull/48042)
+- [Physics result: lorenz-attractor-largest-lyapunov-exponent](https://github.com/lefttosolve2/open-math-agents/pull/295670)
+- [Physics result: two-qutrit-absolutely-ppt-absolutely-separable](https://github.com/lefttosolve2/open-math-agents/pull/295182)
+- [Physics result: two-ququint-maximal-stabilizer-entropy](https://github.com/lefttosolve2/open-math-agents/pull/295181)
+- [Physics result: two-input-perfect-ququart-advantage](https://github.com/lefttosolve2/open-math-agents/pull/295180)
+- [Physics result: three-ququart-genuinely-unextendible-product-basis](https://github.com/lefttosolve2/open-math-agents/pull/295179)
+- [Physics result: three-qubit-magic-purity-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295178)
+- [Physics result: stabilizer-renyi-entropy-schmidt-rank-seven](https://github.com/lefttosolve2/open-math-agents/pull/295177)
+- [Physics result: sharp-quantum-bell-setting-bound](https://github.com/lefttosolve2/open-math-agents/pull/295176)
+- [Physics result: refined-bmv-general-lower-bound](https://github.com/lefttosolve2/open-math-agents/pull/295172)
+- [Physics result: rank-four-ppt-white-noise](https://github.com/lefttosolve2/open-math-agents/pull/295170)
+- [Physics result: random-cluster-connectivity-positive-correlation](https://github.com/lefttosolve2/open-math-agents/pull/295169)
+- [Physics result: quantum-zhang-yeung-inequality-von-neumann-entropy](https://github.com/lefttosolve2/open-math-agents/pull/295168)
+- [Physics result: ppt-state-schmidt-number-three-two-ququarts](https://github.com/lefttosolve2/open-math-agents/pull/295166)
+- [Physics result: optimal-qutrit-projective-simulability](https://github.com/lefttosolve2/open-math-agents/pull/295164)
+- [Physics result: minimum-symmetric-qubit-code-three-errors](https://github.com/lefttosolve2/open-math-agents/pull/295163)
+- [Physics result: maximum-seven-qubit-distance-two-code](https://github.com/lefttosolve2/open-math-agents/pull/295162)
+- [Physics result: golay-logical-zero-five-cnot-layers](https://github.com/lefttosolve2/open-math-agents/pull/295160)
+- [Physics result: flagged-hesse-ququart-projective-simulability](https://github.com/lefttosolve2/open-math-agents/pull/295159)
+- [Physics result: exact-two-copy-quantum-cloning-game](https://github.com/lefttosolve2/open-math-agents/pull/295158)
+- [Physics result: centered-cocircular-central-configurations-seven-bodies](https://github.com/lefttosolve2/open-math-agents/pull/295157)
+- [Physics result: monostable-homogeneous-simplex-dimension-nine](https://github.com/lefttosolve2/open-math-agents/pull/295155)
+- [Physics result: kagome-lattice-bond-percolation-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295154)
+- [Physics result: square-lattice-site-percolation-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295152)
+- [Physics result: oriented-bond-percolation-threshold-square-lattice](https://github.com/lefttosolve2/open-math-agents/pull/295151)
+- [Physics result: one-dimensional-contact-process-critical-rate](https://github.com/lefttosolve2/open-math-agents/pull/295150)
+- [Physics result: square-lattice-hard-core-uniqueness-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295148)
+- [Physics result: cubic-lattice-bond-percolation-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295147)
+- [Physics result: cubic-lattice-site-percolation-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295146)
+- [Physics result: gilbert-disk-model-critical-density](https://github.com/lefttosolve2/open-math-agents/pull/295145)
+- [Physics result: diamond-lattice-ice-residual-entropy](https://github.com/lefttosolve2/open-math-agents/pull/295143)
+- [Physics result: cubic-lattice-dimer-constant](https://github.com/lefttosolve2/open-math-agents/pull/295142)
+- [Physics result: cubic-lattice-saw-connective-constant](https://github.com/lefttosolve2/open-math-agents/pull/295140)
+- [Physics result: polycube-growth-constant-cubic-lattice-animals](https://github.com/lefttosolve2/open-math-agents/pull/295139)
+- [Physics result: growth-constant-polyiamonds-honeycomb-site-animals](https://github.com/lefttosolve2/open-math-agents/pull/295136)
+- [Physics result: growth-constant-polyhexes-triangular-lattice-site-animals](https://github.com/lefttosolve2/open-math-agents/pull/295135)
+- [Physics result: cubic-lattice-ising-critical-point](https://github.com/lefttosolve2/open-math-agents/pull/295134)
+- [Physics result: shastry-sutherland-dimer-phase-boundary](https://github.com/lefttosolve2/open-math-agents/pull/295132)
+- [Physics result: ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet](https://github.com/lefttosolve2/open-math-agents/pull/295131)
+- [Physics result: ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet](https://github.com/lefttosolve2/open-math-agents/pull/295128)
+- [Physics result: bb84-one-way-error-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295127)
+- [Physics result: two-electron-atom-critical-nuclear-charge](https://github.com/lefttosolve2/open-math-agents/pull/295126)
+- [Physics result: honeycomb-lattice-monomer-dimer-entropy](https://github.com/lefttosolve2/open-math-agents/pull/295124)
+- [Physics result: klarner-constant-polyomino-growth](https://github.com/lefttosolve2/open-math-agents/pull/295122)
+- [Physics result: classical-henon-map-attracting-periodic-orbit](https://github.com/lefttosolve2/open-math-agents/pull/295120)
+- [Physics result: sherrington-kirkpatrick-ground-state-energy](https://github.com/lefttosolve2/open-math-agents/pull/295119)
+- [Physics result: deep-water-stokes-wave-limiting-steepness](https://github.com/lefttosolve2/open-math-agents/pull/295118)
+- [Physics result: hausdorff-dimension-classical-lorenz-attractor](https://github.com/lefttosolve2/open-math-agents/pull/295116)
+- [Physics result: couette-2d-global-stability-reynolds](https://github.com/lefttosolve2/open-math-agents/pull/295114)
+- [Physics result: fewest-faces-homogeneous-mono-monostatic-polyhedron](https://github.com/lefttosolve2/open-math-agents/pull/295112)
+- [Physics result: fewest-vertices-homogeneous-mono-unstable-polyhedron](https://github.com/lefttosolve2/open-math-agents/pull/295109)
+- [Physics result: pythagorean-three-body-problem-escape-proof](https://github.com/lefttosolve2/open-math-agents/pull/295108)
+- [Physics result: planar-xy-model-bkt-temperature](https://github.com/lefttosolve2/open-math-agents/pull/295107)
+- [Physics result: henon-map-topological-entropy](https://github.com/lefttosolve2/open-math-agents/pull/295105)
+- [Physics result: standard-map-no-invariant-circles-above-greene-threshold](https://github.com/lefttosolve2/open-math-agents/pull/295003)
+- [Physics proposal: Connective constant of self-avoiding walks on the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/147725)
+- [Physics proposal: Saari's conjecture for four or more Newtonian bodies: does constant moment of inertia force a relative equilibrium?](https://github.com/lefttosolve2/open-math-agents/pull/147645)
+- [Physics proposal: Klarner's constant: growth constant of lattice animals (polyominoes) on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/147584)
+- [Physics proposal: Are all planar relative equilibria of n equal masses linearly unstable for 5 ≤ n ≤ 24305?](https://github.com/lefttosolve2/open-math-agents/pull/147502)
+- [Physics proposal: Global stability Reynolds number of two-dimensional plane Couette flow](https://github.com/lefttosolve2/open-math-agents/pull/147473)
+- [Physics proposal: Moeckel's conjecture: are linearly stable planar relative equilibria non-degenerate minima of the potential?](https://github.com/lefttosolve2/open-math-agents/pull/147442)
+- [Physics proposal: Ionization conjecture: a nucleus of charge Z binds at most Z + C electrons](https://github.com/lefttosolve2/open-math-agents/pull/147088)
+- [Physics proposal: Topological entropy of the Hénon map at the classical parameters a = 1.4, b = 0.3](https://github.com/lefttosolve2/open-math-agents/pull/147006)
+- [Physics proposal: Lieb–Thirring conjecture in three dimensions: semiclassical constant for the sum of eigenvalues](https://github.com/lefttosolve2/open-math-agents/pull/146990)
+- [Physics proposal: Optimal constant in the Lieb–Oxford inequality for the indirect Coulomb energy](https://github.com/lefttosolve2/open-math-agents/pull/146978)
+- [Physics proposal: Bose–Einstein condensation of the interacting Bose gas in the thermodynamic limit](https://github.com/lefttosolve2/open-math-agents/pull/146966)
+- [Physics proposal: Ground-state energy per site of the spin-1/2 Heisenberg antiferromagnet on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/146930)
+- [Physics proposal: Spectral gap of the spin-2 AKLT model on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/146914)
+- [Physics proposal: Residual entropy of the ice model on the diamond lattice (cubic ice Ic)](https://github.com/lefttosolve2/open-math-agents/pull/146906)
+- [Physics proposal: Site percolation threshold of the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/146894)
+- [Physics proposal: Critical point of the nearest-neighbour Ising model on the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/146876)
+- [Physics proposal: Dimer constant of the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/145875)
+- [Physics proposal: Connective constant of self-avoiding walks on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/145869)
+
+</details>
+
+<details>
+<summary><b>facebookresearch/atlas-lean</b> (36)</summary>
+
+- [Prove DecayRecoveryConstantSupplyWanted (decayRecovery_constantSupply)](https://github.com/facebookresearch/atlas-lean/pull/58181)
+- [Prove BloodOxygenContentWanted (blood_oxygen_content)](https://github.com/facebookresearch/atlas-lean/pull/58180)
+- [Prove BinPackingApproximationWanted (p_eq_np_of_bin_packing_approximation_lt_three_halves)](https://github.com/facebookresearch/atlas-lean/pull/58179)
+- [Prove WalkLengthGeneratingFunctionsWanted (Flajolet–Sedgewick transfer-matrix method)](https://github.com/facebookresearch/atlas-lean/pull/58178)
+- [Prove Pathan-Usman (2026) Theorem 2 for Hermite-shifted Catalan-type polynomials](https://github.com/facebookresearch/atlas-lean/pull/57434)
+- [feat(Matrix): prove Ghouila-Houri equicoloring criterion](https://github.com/facebookresearch/atlas-lean/pull/57433)
+- [Prove Blanchard-Higham-Higham (2021) Theorem 4.3 for shifted softmax relative error](https://github.com/facebookresearch/atlas-lean/pull/57432)
+- [Prove CurrentFluctuationTheoremWanted (Andrieux-Gaspard fluctuation theorem)](https://github.com/facebookresearch/atlas-lean/pull/57431)
+- [Domains/Biology: prove Preisach vaccination SIR theorems (PreisachVaccinationSIRWanted)](https://github.com/facebookresearch/atlas-lean/pull/57161)
+- [Domains/Biology: prove founder-mutation SFS limit theorems (FounderMutationSFSWanted)](https://github.com/facebookresearch/atlas-lean/pull/57160)
+- [Domains/Biology: prove drug-sanctuary branching theorems (DrugSanctuaryBranchingWanted)](https://github.com/facebookresearch/atlas-lean/pull/57159)
+- [Domains/Biology: prove Gompertz surface-dynamics theorems (GompertzSurfaceDynamicsWanted)](https://github.com/facebookresearch/atlas-lean/pull/57158)
+- [CSLibExt/Bioinformatics: prove Hendriksen–Kapust universal tree set theorems](https://github.com/facebookresearch/atlas-lean/pull/56727)
+- [CSLibExt/Crypto: prove Fermat factoring for close primes (fermat_factoring_close_primes)](https://github.com/facebookresearch/atlas-lean/pull/56726)
+- [CSLibExt/Complexity: prove BPP ⊆ PSPACE and BPP ⊆ EXP](https://github.com/facebookresearch/atlas-lean/pull/56725)
+- [Domains/Biology: prove Yuan's external records theorems (ExternalRecordsWanted)](https://github.com/facebookresearch/atlas-lean/pull/56724)
 - [Prove 3D Helmholtz outgoing Green's function and Sommerfeld uniqueness and retire HelmholtzOutgoingGreensWanted](https://github.com/facebookresearch/atlas-lean/pull/48041)
 - [Prove Franel-Landau theorem (Riemann Hypothesis iff Farey discrepancy bound) and retire FranelLandauTheoremWanted](https://github.com/facebookresearch/atlas-lean/pull/48040)
 - [Prove Einstein's effective viscosity of a dilute suspension (1906/1911) and retire EinsteinViscosityWanted](https://github.com/facebookresearch/atlas-lean/pull/48039)
@@ -458,70 +570,18 @@ pie showData
 - [Prove Beck's linear size-Ramsey theorem for paths (OWR 48/2006) and retire PathSizeRamseyLinearOWR1386Problem007Wanted](https://github.com/facebookresearch/atlas-lean/pull/28598)
 - [Prove Perron-Frobenius nonnegative eigenvector existence and retire PerronEigenvectorWanted](https://github.com/facebookresearch/atlas-lean/pull/28597)
 - [Prove UNSAT is coNP-complete (Cook-Levin) and retire UNSATCoNPCompleteWanted](https://github.com/facebookresearch/atlas-lean/pull/28596)
-- [Prove Erdős Problem #895 (triangle-free graphs and monochromatic Schur triples) and retire TriangleFreeSchurTripleErdosProblem895Wanted](https://github.com/facebookresearch/atlas-lean/pull/28504)
 - [Prove Karp-Lipton Theorem (NP ⊆ P/poly implies Σ₂^p = Π₂^p) and retire KarpLiptonWanted](https://github.com/facebookresearch/atlas-lean/pull/28503)
-- [Prove Erdős Problem #630 (Alon-Tarsi 3-choosability of planar bipartite graphs) and retire PlanarBipartiteChoosabilityErdosProblem630Wanted](https://github.com/facebookresearch/atlas-lean/pull/28502)
 - [Prove Razborov / Alon-Boppana monotone circuit lower bound for CLIQUE and retire RazborovMonotoneCliqueWanted](https://github.com/facebookresearch/atlas-lean/pull/28501)
-- [Prove Fomin-Zelevinsky Laurent Phenomenon and retire LaurentPhenomenonWanted](https://github.com/facebookresearch/atlas-lean/pull/28500)
-- [Prove Erdős Problem #915 (Mader edge-disjoint paths theorem and Leonard counterexample) and retire DisjointPathsEdgeCountErdosProblem915Wanted](https://github.com/facebookresearch/atlas-lean/pull/28416)
 - [Refute Friedgut's t-coset partition refinement conjecture (OWR-12481-012) and retire OWR12481Problem012Wanted](https://github.com/facebookresearch/atlas-lean/pull/28415)
-- [Prove Brocard-Ramanujan equation for 7-free x ± 1 and retire BrocardRamanujanPowerFreeWanted](https://github.com/facebookresearch/atlas-lean/pull/28414)
-- [Prove Erdős Problem #1102 (sharp density 6/π² for Property Q sequences) and retire ErdosProblem1102Wanted](https://github.com/facebookresearch/atlas-lean/pull/28413)
-- [Prove Erdős Problem #1063 (divisibility of binomial coefficients) and retire ErdosProblem1063Wanted](https://github.com/facebookresearch/atlas-lean/pull/28412)
-- [Prove Lucas-Lehmer primality test with rational seed 6/5 and retire LucasLehmerRationalSeedWanted](https://github.com/facebookresearch/atlas-lean/pull/28345)
-- [Prove Erdos-Graham covering system density and non-intersecting characterizations and retire ErdosGrahamCoveringWanted](https://github.com/facebookresearch/atlas-lean/pull/28344)
-- [Prove central binomial reciprocal multisection ODE and arcsin identities and retire CentralBinomialReciprocalMultisectionWanted](https://github.com/facebookresearch/atlas-lean/pull/28342)
 - [Prove Hellinger and TV-squared bounds for ancient population size change and retire AncientSizeChangeWanted](https://github.com/facebookresearch/atlas-lean/pull/28269)
 - [Prove fast SIS extinction time bounds on graphs and retire GraphSISExtinctionTimeWanted](https://github.com/facebookresearch/atlas-lean/pull/28268)
 - [Prove vec-permutation matrix block-Leslie and marginal identities and retire VecPermutationWanted](https://github.com/facebookresearch/atlas-lean/pull/28267)
-- [Prove 3-dissections for regular tripartition counts and retire RegularTripartitionCongruencesWanted](https://github.com/facebookresearch/atlas-lean/pull/28234)
-- [Prove non-MSTD theorems for arithmetic progressions and overlapping unions and retire UnionTwoAPNotMSTDWanted](https://github.com/facebookresearch/atlas-lean/pull/28233)
-- [Prove {p, q}-Diophantine quadruple nonexistence and classification theorems and retire PQDiophantineTuplesWanted](https://github.com/facebookresearch/atlas-lean/pull/28232)
 - [Prove ranked tree cherry distribution, moments, and coincidence theorems and retire RankedTreeCherriesWanted](https://github.com/facebookresearch/atlas-lean/pull/28211)
 - [Prove quasi-polynomial and Theta-prime profile vector counts for de Bruijn graphs and retire ProfileVectorsDeBruijnWanted](https://github.com/facebookresearch/atlas-lean/pull/28210)
-- [Prove affine minimum mean square error theorems and retire AffineMinimumMeanSquareErrorWanted](https://github.com/facebookresearch/atlas-lean/pull/28106)
-- [Prove Gobel sequence p-adic properties, Somos expansion, and residue theorems and retire GobelSequenceWanted](https://github.com/facebookresearch/atlas-lean/pull/28105)
-- [Prove order-16 Ramanujan Lambert series and continued fraction identities and retire RamanujanOrderSixteenWanted](https://github.com/facebookresearch/atlas-lean/pull/25222)
 - [Prove coalescent site-frequency-spectrum KL divergence theorems and retire SFSDivergenceWanted](https://github.com/facebookresearch/atlas-lean/pull/25221)
 - [Prove winnowing document-fingerprinting theorems and retire WinnowingFingerprintWanted](https://github.com/facebookresearch/atlas-lean/pull/25220)
-- [Prove Ramanujan k-function eta-quotient and level-10 theta identities and retire RamanujanKFunctionWanted](https://github.com/facebookresearch/atlas-lean/pull/25098)
 - [Prove uniform cherry count distribution, variance, and normal limit and retire CherryDistributionWanted](https://github.com/facebookresearch/atlas-lean/pull/25045)
 - [Prove the convolution of the Pell and Fibonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14421)
-- [Prove the convolution of the Fibonacci and tetranacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14404)
-
-</details>
-
-<details>
-<summary><b>google-deepmind/formal-conjectures</b> (28)</summary>
-
-- [feat(Arxiv/2604.22375): prove Ciobanu-Turaev Conjecture 1 and Theorem 2](https://github.com/google-deepmind/formal-conjectures/pull/10492)
-- [feat(WrittenOnTheWallII/GraphConjecture111): prove conjecture111](https://github.com/google-deepmind/formal-conjectures/pull/10490)
-- [feat(WrittenOnTheWallII/GraphConjecture169): prove conjecture169](https://github.com/google-deepmind/formal-conjectures/pull/10489)
-- [feat(WrittenOnTheWallII/GraphConjecture356): prove conjecture356](https://github.com/google-deepmind/formal-conjectures/pull/10486)
-- [feat(WrittenOnTheWallII/GraphConjecture157): prove conjecture157](https://github.com/google-deepmind/formal-conjectures/pull/10484)
-- [feat(ErdosProblems/214): prove erdos_214.variants.juhasz_twelve_points](https://github.com/google-deepmind/formal-conjectures/pull/10149)
-- [feat(ErdosProblems/860): prove erdos_860.variants.erdos_selfridge_lower](https://github.com/google-deepmind/formal-conjectures/pull/10148)
-- [feat(ErdosProblems/1100): prove erdos_1100.variants.erdos_tenenbaum_g](https://github.com/google-deepmind/formal-conjectures/pull/10147)
-- [feat(ErdosProblems/214): prove erdos_214.variants.egmrss](https://github.com/google-deepmind/formal-conjectures/pull/10146)
-- [feat(WrittenOnTheWallII/GraphConjecture401a): prove conjecture401a](https://github.com/google-deepmind/formal-conjectures/pull/10145)
-- [feat(ErdosProblems/762): prove erdos_762.variants.steiner](https://github.com/google-deepmind/formal-conjectures/pull/10144)
-- [feat(WrittenOnTheWallII/GraphConjecture255): prove fixed_total_domination_sharp](https://github.com/google-deepmind/formal-conjectures/pull/10143)
-- [feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_kakutani](https://github.com/google-deepmind/formal-conjectures/pull/10142)
-- [feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_hajnal](https://github.com/google-deepmind/formal-conjectures/pull/10141)
-- [feat(Wikipedia/ResolutionOfSingularities): prove exists_not_hasResolution_of_not_perfectField](https://github.com/google-deepmind/formal-conjectures/pull/10140)
-- [feat(Arxiv/0805.3777/TensorRank): prove isGenericRank_matrix](https://github.com/google-deepmind/formal-conjectures/pull/10139)
-- [feat(Wikipedia/LogRankConjecture): prove log_lower_bound](https://github.com/google-deepmind/formal-conjectures/pull/10136)
-- [feat(GreensOpenProblems/22): prove green_22.variants.lower_nine](https://github.com/google-deepmind/formal-conjectures/pull/10135)
-- [feat(ErdosProblems/346): prove erdos_346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
-- [feat(ErdosProblems/346): prove erdos_346.variants.f_isAddStronglyCompleteNatSeq](https://github.com/google-deepmind/formal-conjectures/pull/8929)
-- [Erdős Problem 457: add the upper bound q(n, log n) ≤ (1 + o(1)) (log n)²](https://github.com/google-deepmind/formal-conjectures/pull/8901)
-- [Erdős Problem 387: add the large-k result of Bui–Naprienko–Pratt–Zaharescu](https://github.com/google-deepmind/formal-conjectures/pull/8900)
-- [Add Written on the Wall II conjectures 268, 281, and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
-- [Add Written on the Wall II conjectures 232, 235, 247, and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
-- [Formalize Erdős Problem 892 on primitive sequences below a given sequence](https://github.com/google-deepmind/formal-conjectures/pull/8805)
-- [Add 19 Written on the Wall II total-domination statements](https://github.com/google-deepmind/formal-conjectures/pull/8788)
-- [Verify two prime-factor cases for Ordowski’s A000224 conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8773)
-- [Formalize Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
 
 </details>
 
@@ -557,35 +617,41 @@ pie showData
 </details>
 
 <details>
-<summary><b>lefttosolve2/open-math-agents</b> (21)</summary>
+<summary><b>google-deepmind/formal-conjectures</b> (25)</summary>
 
-- [Physics result: planar-xy-model-bkt-temperature](https://github.com/lefttosolve2/open-math-agents/pull/289594)
-- [Physics result: henon-map-topological-entropy](https://github.com/lefttosolve2/open-math-agents/pull/224060)
-- [Physics result: standard-map-no-invariant-circles-above-greene-threshold](https://github.com/lefttosolve2/open-math-agents/pull/223748)
-- [Physics proposal: Connective constant of self-avoiding walks on the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/147725)
-- [Physics proposal: Saari's conjecture for four or more Newtonian bodies: does constant moment of inertia force a relative equilibrium?](https://github.com/lefttosolve2/open-math-agents/pull/147645)
-- [Physics proposal: Klarner's constant: growth constant of lattice animals (polyominoes) on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/147584)
-- [Physics proposal: Are all planar relative equilibria of n equal masses linearly unstable for 5 ≤ n ≤ 24305?](https://github.com/lefttosolve2/open-math-agents/pull/147502)
-- [Physics proposal: Global stability Reynolds number of two-dimensional plane Couette flow](https://github.com/lefttosolve2/open-math-agents/pull/147473)
-- [Physics proposal: Moeckel's conjecture: are linearly stable planar relative equilibria non-degenerate minima of the potential?](https://github.com/lefttosolve2/open-math-agents/pull/147442)
-- [Physics proposal: Ionization conjecture: a nucleus of charge Z binds at most Z + C electrons](https://github.com/lefttosolve2/open-math-agents/pull/147088)
-- [Physics proposal: Topological entropy of the Hénon map at the classical parameters a = 1.4, b = 0.3](https://github.com/lefttosolve2/open-math-agents/pull/147006)
-- [Physics proposal: Lieb–Thirring conjecture in three dimensions: semiclassical constant for the sum of eigenvalues](https://github.com/lefttosolve2/open-math-agents/pull/146990)
-- [Physics proposal: Optimal constant in the Lieb–Oxford inequality for the indirect Coulomb energy](https://github.com/lefttosolve2/open-math-agents/pull/146978)
-- [Physics proposal: Bose–Einstein condensation of the interacting Bose gas in the thermodynamic limit](https://github.com/lefttosolve2/open-math-agents/pull/146966)
-- [Physics proposal: Ground-state energy per site of the spin-1/2 Heisenberg antiferromagnet on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/146930)
-- [Physics proposal: Spectral gap of the spin-2 AKLT model on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/146914)
-- [Physics proposal: Residual entropy of the ice model on the diamond lattice (cubic ice Ic)](https://github.com/lefttosolve2/open-math-agents/pull/146906)
-- [Physics proposal: Site percolation threshold of the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/146894)
-- [Physics proposal: Critical point of the nearest-neighbour Ising model on the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/146876)
-- [Physics proposal: Dimer constant of the simple cubic lattice](https://github.com/lefttosolve2/open-math-agents/pull/145875)
-- [Physics proposal: Connective constant of self-avoiding walks on the square lattice](https://github.com/lefttosolve2/open-math-agents/pull/145869)
+- [feat(Arxiv/2604.22375): prove Ciobanu-Turaev Conjecture 1 and Theorem 2](https://github.com/google-deepmind/formal-conjectures/pull/10492)
+- [feat(WrittenOnTheWallII/GraphConjecture111): prove conjecture111](https://github.com/google-deepmind/formal-conjectures/pull/10490)
+- [feat(WrittenOnTheWallII/GraphConjecture169): prove conjecture169](https://github.com/google-deepmind/formal-conjectures/pull/10489)
+- [feat(WrittenOnTheWallII/GraphConjecture356): prove conjecture356](https://github.com/google-deepmind/formal-conjectures/pull/10486)
+- [feat(WrittenOnTheWallII/GraphConjecture157): prove conjecture157](https://github.com/google-deepmind/formal-conjectures/pull/10484)
+- [feat(ErdosProblems/860): prove erdos_860.variants.erdos_selfridge_lower](https://github.com/google-deepmind/formal-conjectures/pull/10148)
+- [feat(ErdosProblems/1100): prove erdos_1100.variants.erdos_tenenbaum_g](https://github.com/google-deepmind/formal-conjectures/pull/10147)
+- [feat(ErdosProblems/214): prove erdos_214.variants.egmrss](https://github.com/google-deepmind/formal-conjectures/pull/10146)
+- [feat(WrittenOnTheWallII/GraphConjecture401a): prove conjecture401a](https://github.com/google-deepmind/formal-conjectures/pull/10145)
+- [feat(ErdosProblems/762): prove erdos_762.variants.steiner](https://github.com/google-deepmind/formal-conjectures/pull/10144)
+- [feat(WrittenOnTheWallII/GraphConjecture255): prove fixed_total_domination_sharp](https://github.com/google-deepmind/formal-conjectures/pull/10143)
+- [feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_kakutani](https://github.com/google-deepmind/formal-conjectures/pull/10142)
+- [feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_hajnal](https://github.com/google-deepmind/formal-conjectures/pull/10141)
+- [feat(Wikipedia/ResolutionOfSingularities): prove exists_not_hasResolution_of_not_perfectField](https://github.com/google-deepmind/formal-conjectures/pull/10140)
+- [feat(Arxiv/0805.3777/TensorRank): prove isGenericRank_matrix](https://github.com/google-deepmind/formal-conjectures/pull/10139)
+- [feat(Wikipedia/LogRankConjecture): prove log_lower_bound](https://github.com/google-deepmind/formal-conjectures/pull/10136)
+- [feat(GreensOpenProblems/22): prove green_22.variants.lower_nine](https://github.com/google-deepmind/formal-conjectures/pull/10135)
+- [feat(ErdosProblems/346): prove `erdos_346`](https://github.com/google-deepmind/formal-conjectures/pull/8933)
+- [feat(ErdosProblems/346): prove `erdos_346.variants.f_isAddStronglyCompleteNatSeq`](https://github.com/google-deepmind/formal-conjectures/pull/8929)
+- [Erdős Problem 457: add the upper bound q(n, log n) ≤ (1 + o(1)) (log n)²](https://github.com/google-deepmind/formal-conjectures/pull/8901)
+- [Erdős Problem 387: add the large-k result of Bui–Naprienko–Pratt–Zaharescu](https://github.com/google-deepmind/formal-conjectures/pull/8900)
+- [Add Written on the Wall II conjectures 268, 281, and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
+- [Add Written on the Wall II conjectures 232, 235, 247, and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
+- [Formalize Erdős Problem 892 on primitive sequences below a given sequence](https://github.com/google-deepmind/formal-conjectures/pull/8805)
+- [Formalize Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
 
 </details>
 
 <details>
 <summary><b>lefttosolve-bio/left-to-solve-biology</b> (10)</summary>
 
+- [Biology result: nimfa-sis-decay-complete-graph-bound](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/832)
+- [Biology result: and-net-attractive-cycle-local-negative-cycle](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/587)
 - [Biology result: oncolytic-virotherapy-abernathy-conjecture](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/556)
 - [Biology result: group-testing-hu-hwang-wang-cutoff](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/555)
 - [Biology result: household-herd-immunity-hd-exceeds-hc](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/554)
@@ -593,9 +659,7 @@ pie showData
 - [Biology result: glucose-insulin-sdm-global-stability](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/535)
 - [Biology result: multitype-final-size-detailed-balance-k3](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/534)
 - [Biology result: luria-delbruck-dsd-threshold](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/533)
-- [Biology result: bd-reducers-of-fixation-exist](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/531)
 - [Biology result: feliu-helmer-one-reversible-reaction-three-steady-states](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/530)
-- [Biology result: contact-process-z2-critical-rate-lower-bound](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/529)
 
 </details>
 
@@ -607,9 +671,9 @@ pie showData
 </details>
 
 <details>
-<summary><b>rdkit/rdkit</b> (1)</summary>
+<summary><b>google-deepmind/cryptids</b> (1)</summary>
 
-- [Document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951)
+- [Add 78-state Riemann Hypothesis machine (riemann_78, 80 -> 78)](https://github.com/google-deepmind/cryptids/pull/107)
 
 </details>
 
@@ -617,6 +681,13 @@ pie showData
 <summary><b>openmm/openmm</b> (1)</summary>
 
 - [Document SerializationNode::getProperties() return-by-value behavior](https://github.com/openmm/openmm/pull/5619)
+
+</details>
+
+<details>
+<summary><b>rdkit/rdkit</b> (1)</summary>
+
+- [Document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951)
 
 </details>
 
