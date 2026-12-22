@@ -12,9 +12,9 @@ I follow those clues through mathematics, astronomy and computational biology, a
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-243_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-247_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-243-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-172_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-247-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -106,8 +106,9 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 
 ### 🌻 Landmark theorems in Meta FAIR's ATLAS
 
-172 merged contributions (562 commits), making me [11th of 44 contributors](https://github.com/facebookresearch/atlas-lean/graphs/contributors) to the project. They include:
+175 merged contributions (575 commits), making me [12th of 47 contributors](https://github.com/facebookresearch/atlas-lean/graphs/contributors) to the project. They include:
 
+- the [3D Helmholtz outgoing Green's function and Sommerfeld uniqueness](https://github.com/facebookresearch/atlas-lean/pull/48041)
 - the [Ghouila–Houri equicoloring criterion](https://github.com/facebookresearch/atlas-lean/pull/57433) for totally unimodular matrices
 - the [Fomin–Zelevinsky Laurent phenomenon](https://github.com/facebookresearch/atlas-lean/pull/28500)
 - the [Alon–Tarsi 3-choosability theorem for planar bipartite graphs](https://github.com/facebookresearch/atlas-lean/pull/28502) *(Erdős #630)*
@@ -143,14 +144,14 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 | Project | Merged | What |
 |---|---|---|
-| [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 172 (11th of 44 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
+| [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 175 (12th of 47 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
 | [Lean Riemann Hypothesis project](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 28 | reusable lemmas extracted from the formalization |
 | [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 24 | Lean proofs for OEIS, MathOverflow and Erdős problem entries |
 | [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 6 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 2 | classical mechanics |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| PySCF, OpenFold-3, QuTiP, Hermes Agent | 4 | fixes and plugins in open-source software |
+| NASA PolyCARP, PySCF, OpenFold-3, QuTiP, Hermes Agent | 5 | fixes and plugins in open-source software |
 
 </td>
 </tr>
@@ -158,24 +159,27 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 243 merged pull requests, by project
-    "Meta FAIR ATLAS" : 172
+    title 247 merged pull requests, by project
+    "Meta FAIR ATLAS" : 175
     "Lean Riemann Hypothesis project" : 28
     "Left to Solve" : 24
     "Unsolved Science" : 7
     "Google DeepMind" : 6
-    "Physlib, PySCF, OpenFold-3, QuTiP, Hermes" : 6
+    "Physlib, NASA PolyCARP, PySCF, OpenFold-3, QuTiP, Hermes" : 7
 ```
 
 ---
 
 # Full record
 
-## 🏛 Meta FAIR ATLAS: 130 proofs, 1 source-note correction, and 41 formal statements (172 merged)
+## 🏛 Meta FAIR ATLAS: 133 proofs, 1 source-note correction, and 41 formal statements (175 merged)
 
 <details>
-<summary><b>130 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
+<summary><b>133 proofs and 1 source-note correction</b> (combinatorics, number theory, Ramsey theory, computability, statistics, Fibonacci and Lucas identities, biology and ecology, physics)</summary>
 
+- ✅ [Bin-packing < 3/2 approximation implies P = NP](https://github.com/facebookresearch/atlas-lean/pull/58179)
+- ✅ [Fermat factoring for close primes](https://github.com/facebookresearch/atlas-lean/pull/56726)
+- ✅ [3D Helmholtz outgoing Green's function and Sommerfeld uniqueness](https://github.com/facebookresearch/atlas-lean/pull/48041)
 - ✅ [Walk-length generating functions (Flajolet–Sedgewick transfer-matrix method)](https://github.com/facebookresearch/atlas-lean/pull/58178)
 - ✅ [Pathan–Usman (2026) Theorem 2 for Hermite-shifted Catalan-type polynomials](https://github.com/facebookresearch/atlas-lean/pull/57434)
 - ✅ [Ghouila–Houri equicoloring criterion for totally unimodular matrices](https://github.com/facebookresearch/atlas-lean/pull/57433)
@@ -467,7 +471,7 @@ pie showData
 
 </details>
 
-## ⏳ Under review (175 open PRs, as of 21 Dec 2026)
+## ⏳ Under review (173 open PRs, as of 22 Dec 2026)
 
 <details>
 <summary><b>lefttosolve2/open-math-agents</b> (72)</summary>
@@ -548,7 +552,7 @@ pie showData
 </details>
 
 <details>
-<summary><b>facebookresearch/atlas-lean</b> (42)</summary>
+<summary><b>facebookresearch/atlas-lean</b> (39)</summary>
 
 - [Prove generalized Grönwall inequality for continuous functions](https://github.com/facebookresearch/atlas-lean/pull/60057)
 - [Prove global solution of finite-type branching Riccati ODE](https://github.com/facebookresearch/atlas-lean/pull/60056)
@@ -561,7 +565,6 @@ pie showData
 - [Prove KelvinPlanckClausiusWanted (kelvinPlanck_iff_clausius)](https://github.com/facebookresearch/atlas-lean/pull/58539)
 - [Prove DecayRecoveryConstantSupplyWanted (decayRecovery_constantSupply)](https://github.com/facebookresearch/atlas-lean/pull/58181)
 - [Prove BloodOxygenContentWanted (blood_oxygen_content)](https://github.com/facebookresearch/atlas-lean/pull/58180)
-- [Prove BinPackingApproximationWanted (p_eq_np_of_bin_packing_approximation_lt_three_halves)](https://github.com/facebookresearch/atlas-lean/pull/58179)
 - [Prove Blanchard-Higham-Higham (2021) Theorem 4.3 for shifted softmax relative error](https://github.com/facebookresearch/atlas-lean/pull/57432)
 - [Prove CurrentFluctuationTheoremWanted (Andrieux-Gaspard fluctuation theorem)](https://github.com/facebookresearch/atlas-lean/pull/57431)
 - [Domains/Biology: prove Preisach vaccination SIR theorems (PreisachVaccinationSIRWanted)](https://github.com/facebookresearch/atlas-lean/pull/57161)
@@ -569,10 +572,8 @@ pie showData
 - [Domains/Biology: prove drug-sanctuary branching theorems (DrugSanctuaryBranchingWanted)](https://github.com/facebookresearch/atlas-lean/pull/57159)
 - [Domains/Biology: prove Gompertz surface-dynamics theorems (GompertzSurfaceDynamicsWanted)](https://github.com/facebookresearch/atlas-lean/pull/57158)
 - [CSLibExt/Bioinformatics: prove Hendriksen–Kapust universal tree set theorems](https://github.com/facebookresearch/atlas-lean/pull/56727)
-- [CSLibExt/Crypto: prove Fermat factoring for close primes (fermat_factoring_close_primes)](https://github.com/facebookresearch/atlas-lean/pull/56726)
 - [CSLibExt/Complexity: prove BPP ⊆ PSPACE and BPP ⊆ EXP](https://github.com/facebookresearch/atlas-lean/pull/56725)
 - [Domains/Biology: prove Yuan's external records theorems (ExternalRecordsWanted)](https://github.com/facebookresearch/atlas-lean/pull/56724)
-- [Prove 3D Helmholtz outgoing Green's function and Sommerfeld uniqueness and retire HelmholtzOutgoingGreensWanted](https://github.com/facebookresearch/atlas-lean/pull/48041)
 - [Prove Franel-Landau theorem (Riemann Hypothesis iff Farey discrepancy bound) and retire FranelLandauTheoremWanted](https://github.com/facebookresearch/atlas-lean/pull/48040)
 - [Prove Einstein's effective viscosity of a dilute suspension (1906/1911) and retire EinsteinViscosityWanted](https://github.com/facebookresearch/atlas-lean/pull/48039)
 - [Prove spin-1/2 SU(2) rotation operators and retire SpinHalfRotationOperatorsWanted](https://github.com/facebookresearch/atlas-lean/pull/28600)
@@ -671,6 +672,13 @@ pie showData
 </details>
 
 <details>
+<summary><b>geospace-code/pymap3d</b> (1)</summary>
+
+- [loxodrome_inverse: take the shorter way around across the 180° meridian](https://github.com/geospace-code/pymap3d/pull/114)
+
+</details>
+
+<details>
 <summary><b>cedar-policy/cedar-spec</b> (1)</summary>
 
 - [Add typed symbolic compilation with empty-set support](https://github.com/cedar-policy/cedar-spec/pull/1108)
@@ -700,6 +708,7 @@ pie showData
 
 ## 🔬 Science libraries
 
+- 🛰️ NASA PolyCARP: [keep the minus sign of angles between -1 and 0 degrees (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6) *(merged)*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
 - 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
