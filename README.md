@@ -12,9 +12,9 @@ I follow those clues through mathematics, astronomy and computational biology, a
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-247_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-254_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-247-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-6_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-254-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -146,12 +146,12 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 |---|---|---|
 | [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 175 (12th of 47 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
 | [Lean Riemann Hypothesis project](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 28 | reusable lemmas extracted from the formalization |
-| [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 24 | Lean proofs for OEIS, MathOverflow and Erdős problem entries |
+| [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 29 | Lean proofs and formal statements for OEIS, MathOverflow, Erdős and physics entries |
 | [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
-| [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 6 | `cryptids` records and `formal-conjectures` proofs |
+| [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 7 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 2 | classical mechanics |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, PySCF, OpenFold-3, QuTiP, Hermes Agent | 5 | fixes and plugins in open-source software |
+| NASA PolyCARP, MIT Meep, PySCF, OpenFold-3, QuTiP, Hermes Agent | 6 | fixes and plugins in open-source software |
 
 </td>
 </tr>
@@ -159,13 +159,13 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 247 merged pull requests, by project
+    title 254 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
+    "Left to Solve" : 29
     "Lean Riemann Hypothesis project" : 28
-    "Left to Solve" : 24
     "Unsolved Science" : 7
-    "Google DeepMind" : 6
-    "Physlib, NASA PolyCARP, PySCF, OpenFold-3, QuTiP, Hermes" : 7
+    "Google DeepMind" : 7
+    "Physlib, NASA PolyCARP, MIT Meep, PySCF, OpenFold-3, QuTiP, Hermes" : 8
 ```
 
 ---
@@ -361,7 +361,7 @@ pie showData
 
 </details>
 
-## 🤖 Google DeepMind (6 merged)
+## 🤖 Google DeepMind (7 merged)
 
 **`cryptids`: Turing machines equivalent to open problems, verified in Lean 4 (3 merged)**
 
@@ -369,21 +369,21 @@ pie showData
 - ✅ [18-state Catalan–Mersenne conjecture machine](https://github.com/google-deepmind/cryptids/pull/88)
 - ✅ [26-state Brocard's problem machine (27 → 26 states)](https://github.com/google-deepmind/cryptids/pull/67)
 
-**`formal-conjectures` (3 merged)**
+**`formal-conjectures` (4 merged)**
 
+- ✅ [Formalize Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739) *(merged)*
 - ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793) *(merged)*
 - ✅ [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823) *(merged)*
 - ✅ [Written on the Wall II Conjecture 255: fixed total domination variant](https://github.com/google-deepmind/formal-conjectures/pull/10134) *(merged)*
 
 <details>
-<summary>11 more open PRs, each approved by one maintainer and waiting for a second review</summary>
+<summary>10 more open PRs, each approved by one maintainer and waiting for a second review</summary>
 
 - [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
 - [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
 - [Erdős Problem 457: upper bound `q(n, log n) ≤ (1 + o(1))(log n)²`](https://github.com/google-deepmind/formal-conjectures/pull/8901)
 - [Erdős Problem 387: the large-k result](https://github.com/google-deepmind/formal-conjectures/pull/8900)
 - [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
-- [Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
 - [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
 - [Written on the Wall II conjectures 232, 235, 247 and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
 - [Log-rank conjecture: logarithmic lower bound](https://github.com/google-deepmind/formal-conjectures/pull/10136)
@@ -430,10 +430,10 @@ pie showData
 
 </details>
 
-## 🧮 More merged Lean 4 work (33)
+## 🧮 More merged Lean 4 work (38)
 
 <details>
-<summary>TauCeti (2), Unsolved Science (7) and Left to Solve (24): OEIS, MathOverflow and Erdős problem entries</summary>
+<summary>TauCeti (2), Unsolved Science (7) and Left to Solve (29): OEIS, MathOverflow, Erdős and physics entries</summary>
 
 - ✅ [Generalize the step bound for graph walks](https://github.com/TauCetiProject/TauCeti/pull/50148), TauCeti *(merged by Bors)*
 - ✅ [Generalize edge counts under subgraph maps](https://github.com/TauCetiProject/TauCeti/pull/50124), TauCeti *(merged by Bors)*
@@ -444,6 +444,11 @@ pie showData
 - ✅ [Problem 2.5: sphere-to-ellipsoid reduction](https://github.com/Okidoki9903/unsolved-science/pull/1489), Unsolved Science
 - ✅ [Problem 2.3: circle-to-ellipse concurrence reduction](https://github.com/Okidoki9903/unsolved-science/pull/715), Unsolved Science
 - ✅ [Problem 8: ellipse vector-sum inequality](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
+- ✅ [Six bodies with five equal masses rotating rigidly in planar central configurations](https://github.com/lefttosolve2/open-math-agents/pull/347857), Left to Solve *(formal statement)*
+- ✅ [Spin-1/2 kagome Heisenberg antiferromagnet spectral gap](https://github.com/lefttosolve2/open-math-agents/pull/347860), Left to Solve *(formal statement)*
+- ✅ [Many-outcome quantum device hiding nonlinearity](https://github.com/lefttosolve2/open-math-agents/pull/347864), Left to Solve *(formal statement)*
+- ✅ [Block-stacking overhang problem](https://github.com/lefttosolve2/open-math-agents/pull/347853), Left to Solve *(formal statement)*
+- ✅ [Existence of a strict anomalous transport exponent](https://github.com/lefttosolve2/open-math-agents/pull/347862), Left to Solve *(formal statement)*
 - ✅ [OEIS A110312](https://github.com/lefttosolve2/open-math-agents/pull/111422), Left to Solve
 - ✅ [Fundamental units in ℤ[√d] with d ≡ 1 mod 4](https://github.com/lefttosolve2/open-math-agents/pull/139932), Left to Solve
 - ✅ [OEIS A325524](https://github.com/lefttosolve2/open-math-agents/pull/136588), Left to Solve
@@ -471,11 +476,16 @@ pie showData
 
 </details>
 
-## ⏳ Under review (173 open PRs, as of 22 Dec 2026)
+## ⏳ Under review (182 open PRs, as of 25 Dec 2026)
 
 <details>
-<summary><b>lefttosolve2/open-math-agents</b> (72)</summary>
+<summary><b>lefttosolve2/open-math-agents</b> (77)</summary>
 
+- [Physics result: ground-state-energy-of-the-8x8-hubbard-model-at-u-t-8-with-2-p-0122](https://github.com/lefttosolve2/open-math-agents/pull/349888)
+- [Physics result: certified-enclosure-of-the-staggered-magnetization-of-the-sp-p-0048](https://github.com/lefttosolve2/open-math-agents/pull/348712)
+- [Physics result: free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130](https://github.com/lefttosolve2/open-math-agents/pull/348123)
+- [Physics result: ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124](https://github.com/lefttosolve2/open-math-agents/pull/348088)
+- [Physics result: regular-tetrahedra-packing-density-upper-bound](https://github.com/lefttosolve2/open-math-agents/pull/336565)
 - [Physics result: lorenz-attractor-largest-lyapunov-exponent](https://github.com/lefttosolve2/open-math-agents/pull/295670)
 - [Physics result: two-qutrit-absolutely-ppt-absolutely-separable](https://github.com/lefttosolve2/open-math-agents/pull/295182)
 - [Physics result: two-ququint-maximal-stabilizer-entropy](https://github.com/lefttosolve2/open-math-agents/pull/295181)
@@ -628,12 +638,10 @@ pie showData
 </details>
 
 <details>
-<summary><b>google-deepmind/formal-conjectures</b> (22)</summary>
+<summary><b>google-deepmind/formal-conjectures</b> (19)</summary>
 
 - [feat(Arxiv/2604.22375): prove Ciobanu-Turaev Conjecture 1 and Theorem 2](https://github.com/google-deepmind/formal-conjectures/pull/10492)
 - [feat(WrittenOnTheWallII/GraphConjecture111): prove conjecture111](https://github.com/google-deepmind/formal-conjectures/pull/10490)
-- [feat(WrittenOnTheWallII/GraphConjecture169): prove conjecture169](https://github.com/google-deepmind/formal-conjectures/pull/10489)
-- [feat(WrittenOnTheWallII/GraphConjecture356): prove conjecture356](https://github.com/google-deepmind/formal-conjectures/pull/10486)
 - [feat(WrittenOnTheWallII/GraphConjecture157): prove conjecture157](https://github.com/google-deepmind/formal-conjectures/pull/10484)
 - [feat(WrittenOnTheWallII/GraphConjecture401a): prove conjecture401a](https://github.com/google-deepmind/formal-conjectures/pull/10145)
 - [feat(ErdosProblems/762): prove erdos_762.variants.steiner](https://github.com/google-deepmind/formal-conjectures/pull/10144)
@@ -651,7 +659,6 @@ pie showData
 - [Add Written on the Wall II conjectures 268, 281, and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
 - [Add Written on the Wall II conjectures 232, 235, 247, and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
 - [Formalize Erdős Problem 892 on primitive sequences below a given sequence](https://github.com/google-deepmind/formal-conjectures/pull/8805)
-- [Formalize Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739)
 
 </details>
 
@@ -672,9 +679,30 @@ pie showData
 </details>
 
 <details>
-<summary><b>geospace-code/pymap3d</b> (1)</summary>
+<summary><b>ArduPilot/ardupilot</b> (1)</summary>
 
-- [loxodrome_inverse: take the shorter way around across the 180° meridian](https://github.com/geospace-code/pymap3d/pull/114)
+- [AP_Frsky_Telem: fix nav altitude frame and negative altitudes](https://github.com/ArduPilot/ardupilot/pull/35794)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/garak</b> (1)</summary>
+
+- [fix(detectors): ignore contraction apostrophes in SQLiEcho](https://github.com/NVIDIA/garak/pull/2755)
+
+</details>
+
+<details>
+<summary><b>NanoComp/meep</b> (1)</summary>
+
+- [Fix truncated adjoint filter kernels for narrow design regions](https://github.com/NanoComp/meep/pull/3420)
+
+</details>
+
+<details>
+<summary><b>PX4/PX4-Autopilot</b> (1)</summary>
+
+- [fix(battery): use the measured current for DroneCAN remaining flight time](https://github.com/PX4/PX4-Autopilot/pull/30545)
 
 </details>
 
@@ -686,9 +714,30 @@ pie showData
 </details>
 
 <details>
+<summary><b>geospace-code/pymap3d</b> (1)</summary>
+
+- [loxodrome_inverse: take the shorter way around across the 180° meridian](https://github.com/geospace-code/pymap3d/pull/114)
+
+</details>
+
+<details>
 <summary><b>google-deepmind/cryptids</b> (1)</summary>
 
 - [Add 78-state Riemann Hypothesis machine (riemann_78, 80 -> 78)](https://github.com/google-deepmind/cryptids/pull/107)
+
+</details>
+
+<details>
+<summary><b>nasa/Plot3D_utilities</b> (1)</summary>
+
+- [fix(split_blocks): keep the shared plane when splitting in j](https://github.com/nasa/Plot3D_utilities/pull/62)
+
+</details>
+
+<details>
+<summary><b>nasa/turbo-design</b> (1)</summary>
+
+- [Passage.get_xr_slice: use normalized arc length, so row.m is right for any passage length](https://github.com/nasa/turbo-design/pull/42)
 
 </details>
 
@@ -706,9 +755,17 @@ pie showData
 
 </details>
 
+<details>
+<summary><b>su2code/SU2</b> (1)</summary>
+
+- [Add missing polynomial constraints to the RBF/TPS matrices of the Python FSI interface](https://github.com/su2code/SU2/pull/3133)
+
+</details>
+
 ## 🔬 Science libraries
 
 - 🛰️ NASA PolyCARP: [keep the minus sign of angles between -1 and 0 degrees (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6) *(merged)*
+- 📡 MIT Meep: [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
 - 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
