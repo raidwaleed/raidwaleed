@@ -12,9 +12,9 @@ I follow those clues through mathematics, astronomy and computational biology, a
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-254_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-259_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-254-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![MIT_Meep](https://img.shields.io/badge/MIT_Meep-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-259-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![MIT_Meep](https://img.shields.io/badge/MIT_Meep-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -130,7 +130,7 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 - 🛰️ **NASA PolyCARP:** [keep the minus sign of angles between −1° and 0° (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6)
 - 📡 **MIT Meep:** [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421)
 - ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
-- 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) · 🧪 **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118)
+- 🧪 **RDKit:** [document cartridge SMARTS substructure counts](https://github.com/rdkit/rdkit/pull/9951) · **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118) · 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
 
 </td>
 </tr>
@@ -158,12 +158,12 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 |---|---|---|
 | [Meta FAIR ATLAS](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 175 (12th of 47 contributors) | theorems from combinatorics, number theory, computability, physics, biology |
 | [Lean Riemann Hypothesis project](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 28 | reusable lemmas extracted from the formalization |
-| [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 29 | Lean proofs and formal statements for OEIS, MathOverflow, Erdős and physics entries |
+| [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 33 | Lean proofs and formal statements for OEIS, MathOverflow, Erdős and physics entries |
 | [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 7 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 2 | classical mechanics |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, MIT Meep, PySCF, OpenFold-3, QuTiP, Hermes Agent | 6 | fixes and plugins in open-source software |
+| NASA PolyCARP, MIT Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 7 | fixes, docs and plugins in open-source software |
 
 </td>
 </tr>
@@ -171,13 +171,13 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 254 merged pull requests, by project
+    title 259 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
-    "Left to Solve" : 29
+    "Left to Solve" : 33
     "Lean Riemann Hypothesis project" : 28
+    "Physlib, NASA PolyCARP, MIT Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 9
     "Unsolved Science" : 7
     "Google DeepMind" : 7
-    "Physlib, NASA PolyCARP, MIT Meep, PySCF, OpenFold-3, QuTiP, Hermes" : 8
 ```
 
 ---
@@ -442,10 +442,10 @@ pie showData
 
 </details>
 
-## 🧮 More merged Lean 4 work (38)
+## 🧮 More merged Lean 4 work (42)
 
 <details>
-<summary>TauCeti (2), Unsolved Science (7) and Left to Solve (29): OEIS, MathOverflow, Erdős and physics entries</summary>
+<summary>TauCeti (2), Unsolved Science (7) and Left to Solve (33): OEIS, MathOverflow, Erdős and physics entries</summary>
 
 - ✅ [Generalize the step bound for graph walks](https://github.com/TauCetiProject/TauCeti/pull/50148), TauCeti *(merged by Bors)*
 - ✅ [Generalize edge counts under subgraph maps](https://github.com/TauCetiProject/TauCeti/pull/50124), TauCeti *(merged by Bors)*
@@ -456,6 +456,10 @@ pie showData
 - ✅ [Problem 2.5: sphere-to-ellipsoid reduction](https://github.com/Okidoki9903/unsolved-science/pull/1489), Unsolved Science
 - ✅ [Problem 2.3: circle-to-ellipse concurrence reduction](https://github.com/Okidoki9903/unsolved-science/pull/715), Unsolved Science
 - ✅ [Problem 8: ellipse vector-sum inequality](https://github.com/Okidoki9903/unsolved-science/pull/705), Unsolved Science
+- ✅ [Two-input perfect ququart advantage](https://github.com/lefttosolve2/open-math-agents/pull/359904), Left to Solve *(formal statement)*
+- ✅ [Stabilizer Rényi entropy and Schmidt rank seven](https://github.com/lefttosolve2/open-math-agents/pull/359903), Left to Solve *(formal statement)*
+- ✅ [Sharp quantum Bell setting bound](https://github.com/lefttosolve2/open-math-agents/pull/359902), Left to Solve *(formal statement)*
+- ✅ [Centered cocircular central configurations of seven bodies](https://github.com/lefttosolve2/open-math-agents/pull/359900), Left to Solve *(formal statement)*
 - ✅ [Six bodies with five equal masses rotating rigidly in planar central configurations](https://github.com/lefttosolve2/open-math-agents/pull/347857), Left to Solve *(formal statement)*
 - ✅ [Spin-1/2 kagome Heisenberg antiferromagnet spectral gap](https://github.com/lefttosolve2/open-math-agents/pull/347860), Left to Solve *(formal statement)*
 - ✅ [Many-outcome quantum device hiding nonlinearity](https://github.com/lefttosolve2/open-math-agents/pull/347864), Left to Solve *(formal statement)*
@@ -492,13 +496,14 @@ pie showData
 
 - 🛰️ NASA PolyCARP: [keep the minus sign of angles between -1 and 0 degrees (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6) *(merged)*
 - 📡 MIT Meep: [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
+- 🧪 RDKit: [document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951) *(merged)*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
 - 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (182 open PRs, as of 25 Dec 2026)
+## ⏳ Under review (183 open PRs, as of 25 Dec 2026)
 
 <details>
 <summary><b>lefttosolve2/open-math-agents</b> (77)</summary>
@@ -586,10 +591,10 @@ pie showData
 <details>
 <summary><b>facebookresearch/atlas-lean</b> (39)</summary>
 
+- [Complete boundary-representation planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61656)
 - [Prove generalized Grönwall inequality for continuous functions](https://github.com/facebookresearch/atlas-lean/pull/60057)
 - [Prove global solution of finite-type branching Riccati ODE](https://github.com/facebookresearch/atlas-lean/pull/60056)
 - [Prove existence of coset discovery tree with generator positions](https://github.com/facebookresearch/atlas-lean/pull/60055)
-- [Prove pure Nash equilibria equal coordinatewise maxima in potential games](https://github.com/facebookresearch/atlas-lean/pull/60053)
 - [Prove centralizer characterization in the alternating group](https://github.com/facebookresearch/atlas-lean/pull/60052)
 - [Prove VerticalTransmissionLeakyVaccinationWanted (dfe_globallyStable, endemic_globallyStable)](https://github.com/facebookresearch/atlas-lean/pull/58546)
 - [Prove LatticeFoldingWitnessNormWanted (foldingWitnessNormBounds)](https://github.com/facebookresearch/atlas-lean/pull/58542)
@@ -729,6 +734,13 @@ pie showData
 </details>
 
 <details>
+<summary><b>RobotLocomotion/drake</b> (1)</summary>
+
+- [[pydrake] Fix corrupt fix_inertia output for nested SDFormat models](https://github.com/RobotLocomotion/drake/pull/25477)
+
+</details>
+
+<details>
 <summary><b>cedar-policy/cedar-spec</b> (1)</summary>
 
 - [Add typed symbolic compilation with empty-set support](https://github.com/cedar-policy/cedar-spec/pull/1108)
@@ -757,6 +769,13 @@ pie showData
 </details>
 
 <details>
+<summary><b>nasa/PolyCARP</b> (1)</summary>
+
+- [Make the C++ parse_double agree with Java](https://github.com/nasa/PolyCARP/pull/7)
+
+</details>
+
+<details>
 <summary><b>nasa/turbo-design</b> (1)</summary>
 
 - [Passage.get_xr_slice: use normalized arc length, so row.m is right for any passage length](https://github.com/nasa/turbo-design/pull/42)
@@ -767,13 +786,6 @@ pie showData
 <summary><b>openmm/openmm</b> (1)</summary>
 
 - [Document SerializationNode::getProperties() return-by-value behavior](https://github.com/openmm/openmm/pull/5619)
-
-</details>
-
-<details>
-<summary><b>rdkit/rdkit</b> (1)</summary>
-
-- [Document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951)
 
 </details>
 
