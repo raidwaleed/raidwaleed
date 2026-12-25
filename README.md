@@ -12,9 +12,9 @@ I follow those clues through mathematics, astronomy and computational biology, a
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-259_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-260_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-259-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![MIT_Meep](https://img.shields.io/badge/MIT_Meep-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-260-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![MIT_Meep](https://img.shields.io/badge/MIT_Meep-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -128,6 +128,7 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 ### 🔬 Merged contributions in open-source science & aerospace
 
 - 🛰️ **NASA PolyCARP:** [keep the minus sign of angles between −1° and 0° (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6)
+- 💨 **SU2 (computational fluid dynamics):** [add missing polynomial constraints to the fluid–structure interpolation matrices](https://github.com/su2code/SU2/pull/3133)
 - 📡 **MIT Meep:** [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421)
 - ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
 - 🧪 **RDKit:** [document cartridge SMARTS substructure counts](https://github.com/rdkit/rdkit/pull/9951) · **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118) · 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
@@ -163,7 +164,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 7 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 2 | classical mechanics |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, MIT Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 7 | fixes, docs and plugins in open-source software |
+| NASA PolyCARP, SU2, MIT Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 8 | fixes, docs and plugins in open-source software |
 
 </td>
 </tr>
@@ -171,11 +172,11 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 259 merged pull requests, by project
+    title 260 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
     "Left to Solve" : 33
     "Lean Riemann Hypothesis project" : 28
-    "Physlib, NASA PolyCARP, MIT Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 9
+    "Physlib, NASA PolyCARP, SU2, MIT Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 10
     "Unsolved Science" : 7
     "Google DeepMind" : 7
 ```
@@ -495,6 +496,7 @@ pie showData
 ## 🔬 Science libraries
 
 - 🛰️ NASA PolyCARP: [keep the minus sign of angles between -1 and 0 degrees (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6) *(merged)*
+- 💨 SU2: [add missing polynomial constraints to the RBF/TPS matrices of the Python FSI interface](https://github.com/su2code/SU2/pull/3133) *(merged)*
 - 📡 MIT Meep: [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
 - 🧪 RDKit: [document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951) *(merged)*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
@@ -503,7 +505,7 @@ pie showData
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (183 open PRs, as of 25 Dec 2026)
+## ⏳ Under review (204 open PRs, as of 25 Dec 2026)
 
 <details>
 <summary><b>lefttosolve2/open-math-agents</b> (77)</summary>
@@ -589,10 +591,11 @@ pie showData
 </details>
 
 <details>
-<summary><b>facebookresearch/atlas-lean</b> (39)</summary>
+<summary><b>facebookresearch/atlas-lean</b> (35)</summary>
 
+- [Complete homotopy-equivalence-homology-isomorphism planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61658)
+- [Complete h0-path-connected planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61657)
 - [Complete boundary-representation planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61656)
-- [Prove generalized Grönwall inequality for continuous functions](https://github.com/facebookresearch/atlas-lean/pull/60057)
 - [Prove global solution of finite-type branching Riccati ODE](https://github.com/facebookresearch/atlas-lean/pull/60056)
 - [Prove existence of coset discovery tree with generator positions](https://github.com/facebookresearch/atlas-lean/pull/60055)
 - [Prove centralizer characterization in the alternating group](https://github.com/facebookresearch/atlas-lean/pull/60052)
@@ -603,20 +606,16 @@ pie showData
 - [Prove DecayRecoveryConstantSupplyWanted (decayRecovery_constantSupply)](https://github.com/facebookresearch/atlas-lean/pull/58181)
 - [Prove BloodOxygenContentWanted (blood_oxygen_content)](https://github.com/facebookresearch/atlas-lean/pull/58180)
 - [Prove Blanchard-Higham-Higham (2021) Theorem 4.3 for shifted softmax relative error](https://github.com/facebookresearch/atlas-lean/pull/57432)
-- [Prove CurrentFluctuationTheoremWanted (Andrieux-Gaspard fluctuation theorem)](https://github.com/facebookresearch/atlas-lean/pull/57431)
 - [Domains/Biology: prove Preisach vaccination SIR theorems (PreisachVaccinationSIRWanted)](https://github.com/facebookresearch/atlas-lean/pull/57161)
 - [Domains/Biology: prove founder-mutation SFS limit theorems (FounderMutationSFSWanted)](https://github.com/facebookresearch/atlas-lean/pull/57160)
 - [Domains/Biology: prove drug-sanctuary branching theorems (DrugSanctuaryBranchingWanted)](https://github.com/facebookresearch/atlas-lean/pull/57159)
 - [Domains/Biology: prove Gompertz surface-dynamics theorems (GompertzSurfaceDynamicsWanted)](https://github.com/facebookresearch/atlas-lean/pull/57158)
-- [CSLibExt/Bioinformatics: prove Hendriksen–Kapust universal tree set theorems](https://github.com/facebookresearch/atlas-lean/pull/56727)
 - [CSLibExt/Complexity: prove BPP ⊆ PSPACE and BPP ⊆ EXP](https://github.com/facebookresearch/atlas-lean/pull/56725)
 - [Domains/Biology: prove Yuan's external records theorems (ExternalRecordsWanted)](https://github.com/facebookresearch/atlas-lean/pull/56724)
 - [Prove Franel-Landau theorem (Riemann Hypothesis iff Farey discrepancy bound) and retire FranelLandauTheoremWanted](https://github.com/facebookresearch/atlas-lean/pull/48040)
 - [Prove Einstein's effective viscosity of a dilute suspension (1906/1911) and retire EinsteinViscosityWanted](https://github.com/facebookresearch/atlas-lean/pull/48039)
 - [Prove spin-1/2 SU(2) rotation operators and retire SpinHalfRotationOperatorsWanted](https://github.com/facebookresearch/atlas-lean/pull/28600)
-- [Prove discrete-time Dynkin martingale formula and retire MarkovChainDynkinWanted](https://github.com/facebookresearch/atlas-lean/pull/28599)
 - [Prove Beck's linear size-Ramsey theorem for paths (OWR 48/2006) and retire PathSizeRamseyLinearOWR1386Problem007Wanted](https://github.com/facebookresearch/atlas-lean/pull/28598)
-- [Prove Perron-Frobenius nonnegative eigenvector existence and retire PerronEigenvectorWanted](https://github.com/facebookresearch/atlas-lean/pull/28597)
 - [Prove UNSAT is coNP-complete (Cook-Levin) and retire UNSATCoNPCompleteWanted](https://github.com/facebookresearch/atlas-lean/pull/28596)
 - [Prove Karp-Lipton Theorem (NP ⊆ P/poly implies Σ₂^p = Π₂^p) and retire KarpLiptonWanted](https://github.com/facebookresearch/atlas-lean/pull/28503)
 - [Prove Razborov / Alon-Boppana monotone circuit lower bound for CLIQUE and retire RazborovMonotoneCliqueWanted](https://github.com/facebookresearch/atlas-lean/pull/28501)
@@ -628,7 +627,6 @@ pie showData
 - [Prove quasi-polynomial and Theta-prime profile vector counts for de Bruijn graphs and retire ProfileVectorsDeBruijnWanted](https://github.com/facebookresearch/atlas-lean/pull/28210)
 - [Prove coalescent site-frequency-spectrum KL divergence theorems and retire SFSDivergenceWanted](https://github.com/facebookresearch/atlas-lean/pull/25221)
 - [Prove winnowing document-fingerprinting theorems and retire WinnowingFingerprintWanted](https://github.com/facebookresearch/atlas-lean/pull/25220)
-- [Prove uniform cherry count distribution, variance, and normal limit and retire CherryDistributionWanted](https://github.com/facebookresearch/atlas-lean/pull/25045)
 - [Prove the convolution of the Pell and Fibonacci numbers](https://github.com/facebookresearch/atlas-lean/pull/14421)
 
 </details>
@@ -665,8 +663,9 @@ pie showData
 </details>
 
 <details>
-<summary><b>google-deepmind/formal-conjectures</b> (19)</summary>
+<summary><b>google-deepmind/formal-conjectures</b> (20)</summary>
 
+- [feat(OpenQuantumProblems/9): formalize reduction criterion implies majorization](https://github.com/google-deepmind/formal-conjectures/pull/11874)
 - [feat(Arxiv/2604.22375): prove Ciobanu-Turaev Conjecture 1 and Theorem 2](https://github.com/google-deepmind/formal-conjectures/pull/10492)
 - [feat(WrittenOnTheWallII/GraphConjecture111): prove conjecture111](https://github.com/google-deepmind/formal-conjectures/pull/10490)
 - [feat(WrittenOnTheWallII/GraphConjecture157): prove conjecture157](https://github.com/google-deepmind/formal-conjectures/pull/10484)
@@ -706,6 +705,41 @@ pie showData
 </details>
 
 <details>
+<summary><b>nasa/MM</b> (4)</summary>
+
+- [Fix #129, Clear last action telemetry in EDS builds](https://github.com/nasa/MM/pull/132)
+- [Fix #128, Report the actual status in error events](https://github.com/nasa/MM/pull/131)
+- [Fix #127, Use current macro names in mm_verify.h](https://github.com/nasa/MM/pull/130)
+- [Fix #125, Count failed fills as command errors](https://github.com/nasa/MM/pull/126)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/cccl</b> (3)</summary>
+
+- [[libcu++] Support move-only projection results in indirect callable concepts (P2609R3)](https://github.com/NVIDIA/cccl/pull/13533)
+- [[libcu++] Implement ranges::starts_with and ranges::ends_with (P1659R3)](https://github.com/NVIDIA/cccl/pull/13532)
+- [[libcu++] Make multi-parameter view constructors explicit (P2711R1)](https://github.com/NVIDIA/cccl/pull/13531)
+
+</details>
+
+<details>
+<summary><b>leanprover-community/physlib</b> (2)</summary>
+
+- [feat(PhyslibAlpha/Thermodynamics): formalize Carnot's theorem for heat engines, refrigerators, and heat pumps](https://github.com/leanprover-community/physlib/pull/2513)
+- [chore(lint): add ERR_COP_DUP linter for multiple copyright lines](https://github.com/leanprover-community/physlib/pull/2512)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/cudaq-pulse</b> (2)</summary>
+
+- [Name unexpected keywords in calls to operations and nested kernels](https://github.com/NVIDIA/cudaq-pulse/pull/1337)
+- [Let doctor --system check registered quantum systems by name](https://github.com/NVIDIA/cudaq-pulse/pull/1335)
+
+</details>
+
+<details>
 <summary><b>ArduPilot/ardupilot</b> (1)</summary>
 
 - [AP_Frsky_Telem: fix nav altitude frame and negative altitudes](https://github.com/ArduPilot/ardupilot/pull/35794)
@@ -713,30 +747,9 @@ pie showData
 </details>
 
 <details>
-<summary><b>NVIDIA/garak</b> (1)</summary>
+<summary><b>biopython/biopython</b> (1)</summary>
 
-- [fix(detectors): ignore contraction apostrophes in SQLiEcho](https://github.com/NVIDIA/garak/pull/2755)
-
-</details>
-
-<details>
-<summary><b>NanoComp/meep</b> (1)</summary>
-
-- [Fix truncated adjoint filter kernels for narrow design regions](https://github.com/NanoComp/meep/pull/3420)
-
-</details>
-
-<details>
-<summary><b>PX4/PX4-Autopilot</b> (1)</summary>
-
-- [fix(battery): use the measured current for DroneCAN remaining flight time](https://github.com/PX4/PX4-Autopilot/pull/30545)
-
-</details>
-
-<details>
-<summary><b>RobotLocomotion/drake</b> (1)</summary>
-
-- [[pydrake] Fix corrupt fix_inertia output for nested SDFormat models](https://github.com/RobotLocomotion/drake/pull/25477)
+- [Fix DistanceCalculator identity model denominator when skip_letters is used](https://github.com/biopython/biopython/pull/5495)
 
 </details>
 
@@ -762,6 +775,34 @@ pie showData
 </details>
 
 <details>
+<summary><b>google-deepmind/formal-quantum-computation</b> (1)</summary>
+
+- [feat(ResourceCounting): add pointwise order on CostModel and expectedCost monotonicity](https://github.com/google-deepmind/formal-quantum-computation/pull/21)
+
+</details>
+
+<details>
+<summary><b>JSBSim-Team/jsbsim</b> (1)</summary>
+
+- [Clear the burn state of rocket engines on reset](https://github.com/JSBSim-Team/jsbsim/pull/1586)
+
+</details>
+
+<details>
+<summary><b>NanoComp/meep</b> (1)</summary>
+
+- [Fix truncated adjoint filter kernels for narrow design regions](https://github.com/NanoComp/meep/pull/3420)
+
+</details>
+
+<details>
+<summary><b>nasa/LC</b> (1)</summary>
+
+- [Fix #163, Correct the watchpoint comparison examples](https://github.com/nasa/LC/pull/173)
+
+</details>
+
+<details>
 <summary><b>nasa/Plot3D_utilities</b> (1)</summary>
 
 - [fix(split_blocks): keep the shared plane when splitting in j](https://github.com/nasa/Plot3D_utilities/pull/62)
@@ -783,6 +824,41 @@ pie showData
 </details>
 
 <details>
+<summary><b>NVIDIA-NeMo/Automodel</b> (1)</summary>
+
+- [refactor(datasets): type VLM sampler inputs and resize settings](https://github.com/NVIDIA-NeMo/Automodel/pull/5487)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/garak</b> (1)</summary>
+
+- [fix(detectors): ignore contraction apostrophes in SQLiEcho](https://github.com/NVIDIA/garak/pull/2755)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/NemoClaw</b> (1)</summary>
+
+- [fix(openshell): store policy snapshots within annotation limits](https://github.com/NVIDIA/NemoClaw/pull/15527)
+
+</details>
+
+<details>
+<summary><b>opencobra/cobrapy</b> (1)</summary>
+
+- [fix: preserve Gene identity when updating GPR on detached reactions](https://github.com/opencobra/cobrapy/pull/1522)
+
+</details>
+
+<details>
+<summary><b>OpenMDAO/OpenMDAO</b> (1)</summary>
+
+- [Fix set_val being ignored for inputs with src_indices when vectors are complex](https://github.com/OpenMDAO/OpenMDAO/pull/3907)
+
+</details>
+
+<details>
 <summary><b>openmm/openmm</b> (1)</summary>
 
 - [Document SerializationNode::getProperties() return-by-value behavior](https://github.com/openmm/openmm/pull/5619)
@@ -790,9 +866,58 @@ pie showData
 </details>
 
 <details>
-<summary><b>su2code/SU2</b> (1)</summary>
+<summary><b>openproblems-bio/task_ist_preprocessing</b> (1)</summary>
 
-- [Add missing polynomial constraints to the RBF/TPS matrices of the Python FSI interface](https://github.com/su2code/SU2/pull/3133)
+- [fix(split): overwrite counts assay with corrected_counts](https://github.com/openproblems-bio/task_ist_preprocessing/pull/230)
+
+</details>
+
+<details>
+<summary><b>PX4/PX4-Autopilot</b> (1)</summary>
+
+- [fix(battery): use the measured current for DroneCAN remaining flight time](https://github.com/PX4/PX4-Autopilot/pull/30545)
+
+</details>
+
+<details>
+<summary><b>RobotLocomotion/drake</b> (1)</summary>
+
+- [[pydrake] Fix corrupt fix_inertia output for nested SDFormat models](https://github.com/RobotLocomotion/drake/pull/25477)
+
+</details>
+
+<details>
+<summary><b>RocketPy-Team/RocketPy</b> (1)</summary>
+
+- [BUG: keep the coordinate system orientation in GenericMotor.from_dict](https://github.com/RocketPy-Team/RocketPy/pull/1338)
+
+</details>
+
+<details>
+<summary><b>spacetelescope/jdaviz</b> (1)</summary>
+
+- [Fix UnitsError when re-importing string-formatted RA/Dec catalog columns](https://github.com/spacetelescope/jdaviz/pull/4639)
+
+</details>
+
+<details>
+<summary><b>spacetelescope/jwst</b> (1)</summary>
+
+- [JP-4579: Use FITS-readable variance units for IFU spectra](https://github.com/spacetelescope/jwst/pull/11134)
+
+</details>
+
+<details>
+<summary><b>spacetelescope/stdatamodels</b> (1)</summary>
+
+- [Run custom validate() before building HDUs in DataModel.to_fits()](https://github.com/spacetelescope/stdatamodels/pull/880)
+
+</details>
+
+<details>
+<summary><b>spacetelescope/stpipe</b> (1)</summary>
+
+- [Keep previous runs out of the parameter log when reusing Step hooks](https://github.com/spacetelescope/stpipe/pull/402)
 
 </details>
 
