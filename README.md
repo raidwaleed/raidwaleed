@@ -4,11 +4,11 @@
 
 ### I’m drawn to the moment a pattern becomes a question.
 
-Sometimes it’s a dip in the light of a distant star. Sometimes it’s a rhythm in a string of numbers.<br>
-I follow those clues through mathematics, astronomy and computational biology, and I build tools for people who travel.
+Did that distant star really dim? What can a repeating rhythm of numbers reveal about the primes behind it?<br>
+I follow questions like these through mathematics, astronomy and computational biology, using AI to explore and computer-checked proofs to test what holds up.
 
-**I find and fix bugs in open-source science and aerospace software, and write mathematical proofs that a computer can check.**<br>
-My work has been accepted into projects from NASA, NVIDIA, Google DeepMind and Meta.
+**I also fix bugs in the software that scientists and engineers use.**<br>
+My work has been accepted into open-source projects from NASA, NVIDIA, Google DeepMind and Meta.
 
 <br>
 
