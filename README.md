@@ -14,7 +14,7 @@ I follow those clues through mathematics, astronomy and computational biology, a
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
 [![Merged](https://img.shields.io/badge/MERGED-254_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-254-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-254-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![MIT_Meep](https://img.shields.io/badge/MIT_Meep-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-2_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -119,6 +119,18 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 - the [Lemke–Kleitman theorem](https://github.com/facebookresearch/atlas-lean/pull/15091)
 
 → [All merged ATLAS PRs](https://github.com/facebookresearch/atlas-lean/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔬 Merged contributions in open-source science & aerospace
+
+- 🛰️ **NASA PolyCARP:** [keep the minus sign of angles between −1° and 0° (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6)
+- 📡 **MIT Meep:** [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421)
+- ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
+- 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) · 🧪 **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118)
 
 </td>
 </tr>
@@ -476,6 +488,16 @@ pie showData
 
 </details>
 
+## 🔬 Science libraries
+
+- 🛰️ NASA PolyCARP: [keep the minus sign of angles between -1 and 0 degrees (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6) *(merged)*
+- 📡 MIT Meep: [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
+- ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
+- ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
+- 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
+- 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
+- ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
+
 ## ⏳ Under review (182 open PRs, as of 25 Dec 2026)
 
 <details>
@@ -761,16 +783,6 @@ pie showData
 - [Add missing polynomial constraints to the RBF/TPS matrices of the Python FSI interface](https://github.com/su2code/SU2/pull/3133)
 
 </details>
-
-## 🔬 Science libraries
-
-- 🛰️ NASA PolyCARP: [keep the minus sign of angles between -1 and 0 degrees (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6) *(merged)*
-- 📡 MIT Meep: [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
-- ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
-- ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
-- 🧬 OpenFold-3: [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528) *(merged)*
-- 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
-- ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
 ## 🌌 Citizen science
 
