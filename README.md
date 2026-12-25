@@ -15,9 +15,9 @@ My work has been accepted into open-source projects from NASA, NVIDIA, Google De
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-262_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-263_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-262-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-1_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pull/1335) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-263-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-7_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-2_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -131,7 +131,7 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 ### 🔬 Merged contributions in open-source science & aerospace
 
 - 🛰️ **NASA flight-geometry software (PolyCARP):** [fixed small negative angles being turned into positive ones](https://github.com/nasa/PolyCARP/pull/6)
-- 🟢 **NVIDIA quantum-computer control software (cudaq-pulse):** [made its health check accept a quantum system by name](https://github.com/NVIDIA/cudaq-pulse/pull/1335)
+- 🟢 **NVIDIA quantum-computer control software (cudaq-pulse):** [made its health check accept a quantum system by name](https://github.com/NVIDIA/cudaq-pulse/pull/1335) and [named unexpected keywords in calls to operations and nested kernels](https://github.com/NVIDIA/cudaq-pulse/pull/1337)
 - 💨 **Aircraft and airflow simulation (SU2, began at Stanford):** [fixed how movement and forces pass between a flexible structure, such as a wing, and the air](https://github.com/su2code/SU2/pull/3133)
 - 📡 **Light simulation (Meep, began at MIT):** [fixed a crash in its design-optimisation tools](https://github.com/NanoComp/meep/pull/3421)
 - ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
@@ -168,7 +168,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 7 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 3 | classical mechanics and a code-checking tool |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 9 | fixes, docs and plugins in open-source software |
+| NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 10 | fixes, docs and plugins in open-source software |
 
 </td>
 </tr>
@@ -176,11 +176,11 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 262 merged pull requests, by project
+    title 263 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
     "Left to Solve" : 33
     "Lean Riemann Hypothesis project" : 28
-    "Physlib, NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 12
+    "Physlib, NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 13
     "Unsolved Science" : 7
     "Google DeepMind" : 7
 ```
@@ -502,6 +502,7 @@ pie showData
 - 🛰️ NASA PolyCARP: [keep the minus sign of angles between -1 and 0 degrees (C++ and Java)](https://github.com/nasa/PolyCARP/pull/6) *(merged)*
 - 💨 SU2: [add missing polynomial constraints to the RBF/TPS matrices of the Python FSI interface](https://github.com/su2code/SU2/pull/3133) *(merged)*
 - 🟢 NVIDIA cudaq-pulse: [let `doctor --system` check registered quantum systems by name](https://github.com/NVIDIA/cudaq-pulse/pull/1335) *(merged)*
+- 🟢 NVIDIA cudaq-pulse: [name unexpected keywords in calls to operations and nested kernels](https://github.com/NVIDIA/cudaq-pulse/pull/1337) *(merged)*
 - 📡 Meep (began at MIT): [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
 - 🧪 RDKit: [document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951) *(merged)*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
@@ -511,7 +512,7 @@ pie showData
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (207 open PRs, as of 25 Dec 2026)
+## ⏳ Under review (211 open PRs, as of 26 Dec 2026)
 
 <details>
 <summary><b>lefttosolve2/open-math-agents</b> (78)</summary>
@@ -739,13 +740,6 @@ pie showData
 </details>
 
 <details>
-<summary><b>NVIDIA/cudaq-pulse</b> (1)</summary>
-
-- [Name unexpected keywords in calls to operations and nested kernels](https://github.com/NVIDIA/cudaq-pulse/pull/1337)
-
-</details>
-
-<details>
 <summary><b>ArduPilot/ardupilot</b> (1)</summary>
 
 - [AP_Frsky_Telem: fix nav altitude frame and negative altitudes](https://github.com/ArduPilot/ardupilot/pull/35794)
@@ -753,9 +747,23 @@ pie showData
 </details>
 
 <details>
+<summary><b>berkeley-abc/abc</b> (1)</summary>
+
+- [Traverse constant-driven cones in Abc_NtkDfsReverse](https://github.com/berkeley-abc/abc/pull/706)
+
+</details>
+
+<details>
 <summary><b>biopython/biopython</b> (1)</summary>
 
 - [Fix DistanceCalculator identity model denominator with skip_letters](https://github.com/biopython/biopython/pull/5496)
+
+</details>
+
+<details>
+<summary><b>broadinstitute/CellBender</b> (1)</summary>
+
+- [Write integer matrix/data as int32 in write_matrix_to_cellranger_h5](https://github.com/broadinstitute/CellBender/pull/490)
 
 </details>
 
@@ -784,6 +792,21 @@ pie showData
 <summary><b>google-deepmind/formal-quantum-computation</b> (1)</summary>
 
 - [feat(ResourceCounting): add pointwise order on CostModel and expectedCost monotonicity](https://github.com/google-deepmind/formal-quantum-computation/pull/21)
+
+</details>
+
+<details>
+<summary><b>IQSS/dataverse-client-javascript</b> (2)</summary>
+
+- [fix: add p-limit to runtime dependencies](https://github.com/IQSS/dataverse-client-javascript/pull/547)
+- [fix: preserve undefined releaseTime in DatasetVersionInfo](https://github.com/IQSS/dataverse-client-javascript/pull/548)
+
+</details>
+
+<details>
+<summary><b>IQSS/dataverse-frontend</b> (1)</summary>
+
+- [Format single-valued compound fields with joinSubFields](https://github.com/IQSS/dataverse-frontend/pull/1189)
 
 </details>
 
