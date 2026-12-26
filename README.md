@@ -16,9 +16,9 @@ AI helps me explore further. Evidence, experiments and machine-checked proofs de
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-272_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-273_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-272-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-6_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-273-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-6_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-1_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pull/1050) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -136,6 +136,7 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 - 🟢 **NVIDIA quantum-computer control software (cudaq-pulse, 6 merged):** [system diagnostics](https://github.com/NVIDIA/cudaq-pulse/pull/1335) and [error reporting](https://github.com/NVIDIA/cudaq-pulse/pull/1337); a [regression test that catches disabled schedule flattening](https://github.com/NVIDIA/cudaq-pulse/pull/1368); runnable [frequency and phase](https://github.com/NVIDIA/cudaq-pulse/pull/1371) and [amplitude calibration](https://github.com/NVIDIA/cudaq-pulse/pull/1375) examples; and [coherence tutorials across transmon, cat-qubit and neutral-atom simulators](https://github.com/NVIDIA/cudaq-pulse/pull/1376).
 - 💨 **Aircraft and airflow simulation (SU2, began at Stanford):** [fixed how movement and forces pass between a flexible structure, such as a wing, and the air](https://github.com/su2code/SU2/pull/3133)
 - 📡 **Light simulation (Meep, began at MIT):** [fixed a crash in its design-optimisation tools](https://github.com/NanoComp/meep/pull/3421)
+- 🏥 **MIT Laboratory for Computational Physiology (wfdb-python):** [report why each segment from `split_segments` starts and the size of any preceding gap](https://github.com/MIT-LCP/wfdb-python/pull/1050)
 - ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
 - 🧪 **RDKit:** [document cartridge SMARTS substructure counts](https://github.com/rdkit/rdkit/pull/9951) · **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118) · 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
 
@@ -172,7 +173,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 12 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 3 | classical mechanics and a code-checking tool |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 14 | fixes, docs and plugins in open-source software |
+| NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, MIT WFDB, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 15 | fixes, docs and plugins in open-source software |
 
 </td>
 </tr>
@@ -180,11 +181,11 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 272 merged pull requests, by project
+    title 273 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
     "Left to Solve" : 33
     "Lean Riemann Hypothesis project" : 28
-    "Physlib, NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 17
+    "Physlib, NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, MIT WFDB, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 18
     "Unsolved Science" : 7
     "Google DeepMind" : 12
 ```
@@ -517,6 +518,7 @@ pie showData
 - 🟢 NVIDIA cudaq-pulse: [add runnable examples for amplitude calibration and search helpers](https://github.com/NVIDIA/cudaq-pulse/pull/1375) *(merged)*
 - 🟢 NVIDIA cudaq-pulse: [teach T1 and Ramsey measurements on cat qubits and neutral atoms](https://github.com/NVIDIA/cudaq-pulse/pull/1376) *(merged)*
 - 📡 Meep (began at MIT): [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
+- 🏥 MIT LCP (wfdb-python): [say why each segment from `split_segments` starts](https://github.com/MIT-LCP/wfdb-python/pull/1050) *(merged)*
 - 🧪 RDKit: [document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951) *(merged)*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
@@ -525,7 +527,7 @@ pie showData
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (264 open PRs, as of 26 Dec 2026)
+## ⏳ Under review (267 open PRs, as of 27 Dec 2026)
 
 <details>
 <summary><b>lefttosolve2/open-math-agents</b> (78)</summary>
@@ -799,8 +801,9 @@ pie showData
 </details>
 
 <details>
-<summary><b>berkeley-abc/abc</b> (1)</summary>
+<summary><b>berkeley-abc/abc</b> (2)</summary>
 
+- [Fix register count and message in ind -x counterexample](https://github.com/berkeley-abc/abc/pull/707)
 - [Traverse constant-driven cones in Abc_NtkDfsReverse](https://github.com/berkeley-abc/abc/pull/706)
 
 </details>
@@ -848,16 +851,18 @@ pie showData
 </details>
 
 <details>
-<summary><b>IQSS/dataverse-client-javascript</b> (2)</summary>
+<summary><b>IQSS/dataverse-client-javascript</b> (3)</summary>
 
+- [feat: expose optional statusCode on RepositoryError](https://github.com/IQSS/dataverse-client-javascript/pull/549)
 - [fix: add p-limit to runtime dependencies](https://github.com/IQSS/dataverse-client-javascript/pull/547)
 - [fix: preserve undefined releaseTime in DatasetVersionInfo](https://github.com/IQSS/dataverse-client-javascript/pull/548)
 
 </details>
 
 <details>
-<summary><b>IQSS/dataverse-frontend</b> (2)</summary>
+<summary><b>IQSS/dataverse-frontend</b> (3)</summary>
 
+- [fix: wait for quick-copy citation button to enable in test](https://github.com/IQSS/dataverse-frontend/pull/1191)
 - [Format single-valued compound fields with joinSubFields](https://github.com/IQSS/dataverse-frontend/pull/1189)
 - [Allow headings inside list items in RichTextEditor](https://github.com/IQSS/dataverse-frontend/pull/1190)
 
@@ -871,10 +876,9 @@ pie showData
 </details>
 
 <details>
-<summary><b>MIT-LCP/wfdb-python</b> (2)</summary>
+<summary><b>MIT-LCP/wfdb-python</b> (1)</summary>
 
 - [Let callers mark where split_segments must start a new segment](https://github.com/MIT-LCP/wfdb-python/pull/1051)
-- [Say why each segment from split_segments starts](https://github.com/MIT-LCP/wfdb-python/pull/1050)
 
 </details>
 
@@ -1016,6 +1020,13 @@ pie showData
 <summary><b>spacetelescope/stpipe</b> (1)</summary>
 
 - [Keep previous runs out of the parameter log when reusing Step hooks](https://github.com/spacetelescope/stpipe/pull/402)
+
+</details>
+
+<details>
+<summary><b>uwdata/flechette</b> (1)</summary>
+
+- [feat: export IPC decode helpers and MessageHeader](https://github.com/uwdata/flechette/pull/95)
 
 </details>
 
