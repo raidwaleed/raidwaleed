@@ -2,13 +2,14 @@
 
 # Raidh Shaaz Waleed
 
-### I’m drawn to the moment a pattern becomes a question.
+### Curiosity is my discipline.
 
-Did that distant star really dim? What can a repeating rhythm of numbers reveal about the primes behind it?<br>
-I follow questions like these through mathematics, astronomy and computational biology, using AI to explore and computer-checked proofs to test what holds up.
+I build to discover what I don't yet know enough to be fascinated by.<br>
+Some questions lead me into mathematics, others into the night sky, the machinery of life, or the possibilities of artificial intelligence.
 
-**I also fix bugs in the software that scientists and engineers use.**<br>
-My work has been accepted into open-source projects from NASA, NVIDIA, Google DeepMind and Meta.
+AI helps me explore further. Evidence, experiments and machine-checked proofs determine what holds up.
+
+**My open-source contributions have been accepted by Google DeepMind, NASA, NVIDIA and Meta FAIR.**
 
 <br>
 
