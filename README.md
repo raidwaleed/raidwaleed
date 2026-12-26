@@ -20,11 +20,26 @@ AI helps me explore further. Evidence, experiments and machine-checked proofs de
 
 ![merged](https://img.shields.io/badge/merged-273-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-6_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-1_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pull/1050) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
-[Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
+[Research citations](#research-citations--recognition) · [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
 </div>
 
 By day I lead B2B partnerships and AI & platform development at [Resort Life](https://resortlife.travel) in Bali, where I build AI travel products like the [Esoru AI concierge](https://resortlife.travel/concierge).
+
+---
+
+## Research citations & recognition
+
+Beyond merged contributions, some of my AI-assisted mathematical work has been cited, formally registered, discussed and extended by others.
+
+| Source | Recognition |
+|---|---|
+| **[Wolfram MathWorld](https://mathworld.wolfram.com/TotalDominationNumber.html)** | Cites my proof of Written on the Wall II Conjecture 310, a sharp distance-sum bound for total domination, including its equality cases. |
+| **[Palomar Registry](https://data.palomar-registry.org/entries/PALOMAR-2026-12-08-000060-v1.json)** | Registers the Lean-checked total domination result with archived source and verification records. [Further registered proofs](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1) cover six statements in graph theory and formal languages. |
+| **[Google DeepMind · Cryptids](https://google-deepmind.github.io/cryptids/Cryptids/Brocard26/)** | Credits my 26-state Brocard machine reduction in its technical documentation. Another contributor later [built on my 18-state Catalan–Mersenne machine](https://github.com/google-deepmind/cryptids/pull/102) to reach 16 states. |
+| **[AI Proof Watch](https://aiproofwatch.com/updates/a-sharp-distance-sum-bound-for-total-domination-125e7d45)** | Discusses the total domination proof and its sharpness, with notes on formal verification and the remaining opportunity for a human-readable explanation. |
+
+These are public citations, formal verification records and documented reuse, not claims of journal peer review or institutional affiliation.
 
 ---
 
@@ -158,7 +173,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ## 📊 Where my work has landed
 
-**272 pull requests merged on GitHub**, plus 2 accepted through TauCeti's Bors merge bot. The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 26 Dec 2026.
+**273 pull requests merged on GitHub**, plus 2 accepted through TauCeti's Bors merge bot. The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 26 Dec 2026.
 
 <table>
 <tr>
