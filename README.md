@@ -89,7 +89,7 @@ In [`formal-conjectures`](https://github.com/google-deepmind/formal-conjectures)
 
 - [Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793): proof plus a sharpness result
 - [Conjecture 255, fixed total domination variant](https://github.com/google-deepmind/formal-conjectures/pull/10134) and [sharpness result](https://github.com/google-deepmind/formal-conjectures/pull/10143)
-- [Erdős Problem 1127](https://github.com/google-deepmind/formal-conjectures/pull/10141) ([Kakutani variant](https://github.com/google-deepmind/formal-conjectures/pull/10142)), [Erdős Problem 762 (Steiner variant)](https://github.com/google-deepmind/formal-conjectures/pull/10144), and [Written on the Wall II Conjecture 401a](https://github.com/google-deepmind/formal-conjectures/pull/10145)
+- [Erdős Problem 1127 (Hajnal variant)](https://github.com/google-deepmind/formal-conjectures/pull/10141) ([Kakutani variant](https://github.com/google-deepmind/formal-conjectures/pull/10142)), [Erdős Problem 762 (Steiner variant)](https://github.com/google-deepmind/formal-conjectures/pull/10144), and [Written on the Wall II Conjecture 401a](https://github.com/google-deepmind/formal-conjectures/pull/10145)
 - Three more proofs from the [Palomar registry bundle](https://github.com/raidwaleed/formal-conjectures-proofs-rw) (Erdős problems 214, 860 and 1100)
 
 </td>
@@ -132,7 +132,7 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 ### 🔬 Merged contributions in open-source science & aerospace
 
 - 🛰️ **NASA flight-geometry software (PolyCARP):** [fixed small negative angles being turned into positive ones](https://github.com/nasa/PolyCARP/pull/6)
-- 🟢 **NVIDIA quantum-computer control software (cudaq-pulse, 6 merged):** bug fixes ([accept system by name in `doctor`](https://github.com/NVIDIA/cudaq-pulse/pull/1335), [name unexpected keywords](https://github.com/NVIDIA/cudaq-pulse/pull/1337)), plus 4 calibration, measurement and schedule-flattening examples ([#1368](https://github.com/NVIDIA/cudaq-pulse/pull/1368), [#1371](https://github.com/NVIDIA/cudaq-pulse/pull/1371), [#1375](https://github.com/NVIDIA/cudaq-pulse/pull/1375), [#1376](https://github.com/NVIDIA/cudaq-pulse/pull/1376))
+- 🟢 **NVIDIA quantum-computer control software (cudaq-pulse, 6 merged):** [system diagnostics](https://github.com/NVIDIA/cudaq-pulse/pull/1335) and [error reporting](https://github.com/NVIDIA/cudaq-pulse/pull/1337); a [regression test that catches disabled schedule flattening](https://github.com/NVIDIA/cudaq-pulse/pull/1368); runnable [frequency and phase](https://github.com/NVIDIA/cudaq-pulse/pull/1371) and [amplitude calibration](https://github.com/NVIDIA/cudaq-pulse/pull/1375) examples; and [coherence tutorials across transmon, cat-qubit and neutral-atom simulators](https://github.com/NVIDIA/cudaq-pulse/pull/1376).
 - 💨 **Aircraft and airflow simulation (SU2, began at Stanford):** [fixed how movement and forces pass between a flexible structure, such as a wing, and the air](https://github.com/su2code/SU2/pull/3133)
 - 📡 **Light simulation (Meep, began at MIT):** [fixed a crash in its design-optimisation tools](https://github.com/NanoComp/meep/pull/3421)
 - ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
@@ -155,6 +155,8 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 ---
 
 ## 📊 Where my work has landed
+
+**272 pull requests merged on GitHub**, plus 2 accepted through TauCeti's Bors merge bot. The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 26 Dec 2026.
 
 <table>
 <tr>
@@ -389,7 +391,7 @@ pie showData
 
 **`formal-conjectures` (9 merged)**
 
-- ✅ [Formalize Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739) *(merged)*
+- ✅ [Formalize the lower-bound variant of Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739) *(merged)*
 - ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793) *(merged)*
 - ✅ [Graph neighborhood, degree-class and set-distance definitions](https://github.com/google-deepmind/formal-conjectures/pull/8823) *(merged)*
 - ✅ [Written on the Wall II Conjecture 255: fixed total domination variant](https://github.com/google-deepmind/formal-conjectures/pull/10134) *(merged)*
@@ -522,7 +524,7 @@ pie showData
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (207 open PRs, as of 26 Dec 2026)
+## ⏳ Under review (264 open PRs, as of 26 Dec 2026)
 
 <details>
 <summary><b>lefttosolve2/open-math-agents</b> (78)</summary>
@@ -609,8 +611,44 @@ pie showData
 </details>
 
 <details>
-<summary><b>facebookresearch/atlas-lean</b> (35)</summary>
+<summary><b>facebookresearch/atlas-lean</b> (71)</summary>
 
+- [Expand Collins–Kimball rate constant node](https://github.com/facebookresearch/atlas-lean/pull/61682)
+- [Prove Coulson–Rushbrooke pairing theorem for alternant hydrocarbons](https://github.com/facebookresearch/atlas-lean/pull/61697)
+- [Combinatorics: prove Taylor majorant on a cone](https://github.com/facebookresearch/atlas-lean/pull/61696)
+- [Prove that products of Lorentzian polynomials are Lorentzian](https://github.com/facebookresearch/atlas-lean/pull/61693)
+- [Expand global dynamics of nonisothermal stirred tanks](https://github.com/facebookresearch/atlas-lean/pull/61695)
+- [Prove Dugundji–Ugi chemical distance metric theorem](https://github.com/facebookresearch/atlas-lean/pull/61694)
+- [Prove Entringer–Jackson–Snyder extremal Wiener index theorem for trees](https://github.com/facebookresearch/atlas-lean/pull/61692)
+- [Prove Klavžar–Rajapakse–Gutman Szeged–Wiener theorem](https://github.com/facebookresearch/atlas-lean/pull/61691)
+- [Information flow: define qualified robustness for endorsement](https://github.com/facebookresearch/atlas-lean/pull/61690)
+- [Prove left-basic inverse and regularity preservation for bottom-up semi-Thue systems](https://github.com/facebookresearch/atlas-lean/pull/61689)
+- [Prove Hosoya Z-index tree extremality theorem](https://github.com/facebookresearch/atlas-lean/pull/61688)
+- [Prove Bohr set volume and doubling bounds](https://github.com/facebookresearch/atlas-lean/pull/61687)
+- [Prove Bollobás–Erdős extremal Randić connectivity index theorem](https://github.com/facebookresearch/atlas-lean/pull/61686)
+- [Prove Gutman–Mohar Kirchhoff index spectral theorem](https://github.com/facebookresearch/atlas-lean/pull/61685)
+- [Prove sharp lower bound on maximal distinct sum-free sets](https://github.com/facebookresearch/atlas-lean/pull/61684)
+- [Complete generated-cstar-subalgebra planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61666)
+- [Prove Hansen–Vukičević Zagreb index inequality](https://github.com/facebookresearch/atlas-lean/pull/61683)
+- [Prove Lovász–Pelikán spectral radius bounds for trees](https://github.com/facebookresearch/atlas-lean/pull/61681)
+- [Prove uniqueness of runs for deterministic parallel register automata](https://github.com/facebookresearch/atlas-lean/pull/61680)
+- [Define coboundary and cosystolic expansion and state Linial-Meshulam and Gromov overlap](https://github.com/facebookresearch/atlas-lean/pull/61678)
+- [Prove binary Fano inequality](https://github.com/facebookresearch/atlas-lean/pull/61679)
+- [Prove Deng's extremal Estrada index theorem for trees](https://github.com/facebookresearch/atlas-lean/pull/61677)
+- [Prove NP-hardness of unit-label restricted string-to-graph matching](https://github.com/facebookresearch/atlas-lean/pull/61676)
+- [Prove left convergence iff cut-distance convergence for graphons](https://github.com/facebookresearch/atlas-lean/pull/61674)
+- [Prove maximal-effort vaccination optimality theorems](https://github.com/facebookresearch/atlas-lean/pull/61671)
+- [Prove Vélez's theorem on uniform distribution of recurrences](https://github.com/facebookresearch/atlas-lean/pull/61668)
+- [Complete homology-les-pair-coefficients planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61667)
+- [Domains(Biology): enumerate symmetric noncrossing arc diagrams](https://github.com/facebookresearch/atlas-lean/pull/61707)
+- [MathlibExt(Combinatorics): prove continuation radius equals Taylor radius](https://github.com/facebookresearch/atlas-lean/pull/61705)
+- [Domains(Chemistry): prove Fujita unit-subduced-cycle-index theorem](https://github.com/facebookresearch/atlas-lean/pull/61704)
+- [Combinatorics: prove variable splitting preserves M-convex support](https://github.com/facebookresearch/atlas-lean/pull/61703)
+- [Domains(Chemistry): prove Longuet-Higgins NBMO bound and tree nullity theorem](https://github.com/facebookresearch/atlas-lean/pull/61701)
+- [Combinatorics: prove symmetric exchange for M-convex sets](https://github.com/facebookresearch/atlas-lean/pull/61702)
+- [Prove Hall's alternant bond-order matrix theorem](https://github.com/facebookresearch/atlas-lean/pull/61698)
+- [Combinatorics: prove partial derivatives preserve M-convexity](https://github.com/facebookresearch/atlas-lean/pull/61700)
+- [Prove Ruch–Hässelbarth–Richter double coset theorem](https://github.com/facebookresearch/atlas-lean/pull/61699)
 - [Complete homotopy-equivalence-homology-isomorphism planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61658)
 - [Complete h0-path-connected planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61657)
 - [Complete boundary-representation planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61656)
@@ -729,8 +767,16 @@ pie showData
 </details>
 
 <details>
-<summary><b>NVIDIA/cccl</b> (3)</summary>
+<summary><b>NVIDIA/cccl</b> (11)</summary>
 
+- [\[libcu++\] Deprecate is_trivial and is_trivial_v in C++26 (P3247R2)](https://github.com/NVIDIA/cccl/pull/13542)
+- [\[libcu++\] Deprecate aligned_storage and aligned_union in C++23 (P1413R3)](https://github.com/NVIDIA/cccl/pull/13541)
+- [\[libcu++\] Implement views::slice (P3216R6)](https://github.com/NVIDIA/cccl/pull/13540)
+- [\[libcu++\] Complete constexpr support for variant (P2231R1)](https://github.com/NVIDIA/cccl/pull/13539)
+- [\[libcu++\] Support compile-time callables in bind_front, bind_back and not_fn (P2714R1)](https://github.com/NVIDIA/cccl/pull/13537)
+- [\[libcu++\] Give `cuda::std::optional` range support (P3168R2)](https://github.com/NVIDIA/cccl/pull/13538)
+- [\[libcu++\] Implement C++26 `views::cache_latest` (P3138R5)](https://github.com/NVIDIA/cccl/pull/13536)
+- [\[libcu++\] Implement views::chunk_by (P2443R1)](https://github.com/NVIDIA/cccl/pull/13535)
 - [[libcu++] Support move-only projection results in indirect callable concepts (P2609R3)](https://github.com/NVIDIA/cccl/pull/13533)
 - [[libcu++] Implement ranges::starts_with and ranges::ends_with (P1659R3)](https://github.com/NVIDIA/cccl/pull/13532)
 - [[libcu++] Make multi-parameter view constructors explicit (P2711R1)](https://github.com/NVIDIA/cccl/pull/13531)
@@ -874,8 +920,9 @@ pie showData
 </details>
 
 <details>
-<summary><b>NVIDIA-NeMo/Automodel</b> (1)</summary>
+<summary><b>NVIDIA-NeMo/Automodel</b> (2)</summary>
 
+- [refactor(datasets): type BAGEL multimodal helpers](https://github.com/NVIDIA-NeMo/Automodel/pull/5488)
 - [refactor(datasets): type VLM sampler inputs and resize settings](https://github.com/NVIDIA-NeMo/Automodel/pull/5487)
 
 </details>
@@ -968,6 +1015,54 @@ pie showData
 <summary><b>spacetelescope/stpipe</b> (1)</summary>
 
 - [Keep previous runs out of the parameter log when reusing Step hooks](https://github.com/spacetelescope/stpipe/pull/402)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/cudf-spark-tools</b> (5)</summary>
+
+- [Recognize both cuDF Spark plugin JAR names](https://github.com/NVIDIA/cudf-spark-tools/pull/2262)
+- [Report IgnoreNoPerf for removed operators in the Qualification execs table](https://github.com/NVIDIA/cudf-spark-tools/pull/2264)
+- [Recognize Spark noop V2 writes in Qualification](https://github.com/NVIDIA/cudf-spark-tools/pull/2263)
+- [Cover qualification prediction and statistics failures](https://github.com/NVIDIA/cudf-spark-tools/pull/2261)
+- [Share profiler fixtures across Spark Connect API tests](https://github.com/NVIDIA/cudf-spark-tools/pull/2260)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/cuvs</b> (1)</summary>
+
+- [\[REVIEW\] Document when the C API can replace the device memory resource](https://github.com/NVIDIA/cuvs/pull/3273)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/cudf-spark</b> (3)</summary>
+
+- [Exhaust CachedGpuBatchIterator on close](https://github.com/NVIDIA/cudf-spark/pull/17677)
+- [Show readable GPU write formats in Spark query plans \[databricks\]](https://github.com/NVIDIA/cudf-spark/pull/17676)
+- [Use LazyList for the safeMap failure test on Scala 2.13](https://github.com/NVIDIA/cudf-spark/pull/17675)
+
+</details>
+
+<details>
+<summary><b>PrimeIntellect-ai/verifiers</b> (1)</summary>
+
+- [fix(proposer_solver): grade the complete final integer](https://github.com/PrimeIntellect-ai/verifiers/pull/3595)
+
+</details>
+
+<details>
+<summary><b>NVIDIA-NeMo/Lens</b> (1)</summary>
+
+- [test(logging): verify trace correlation through the real OpenTelemetry bridge](https://github.com/NVIDIA-NeMo/Lens/pull/119)
+
+</details>
+
+<details>
+<summary><b>huggingface/transformers.js</b> (1)</summary>
+
+- [Add granite speech5 ctc](https://github.com/huggingface/transformers.js/pull/2025)
 
 </details>
 
