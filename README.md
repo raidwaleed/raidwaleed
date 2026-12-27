@@ -9,16 +9,16 @@ Some questions lead me into mathematics, others into the night sky, the machiner
 
 AI helps me explore further. Evidence, experiments and machine-checked proofs determine what holds up.
 
-**My open-source contributions have been accepted by Google DeepMind, NASA, NVIDIA and Meta FAIR.**
+**My open-source contributions have been merged into projects from Google DeepMind, NASA, NVIDIA, Meta FAIR, MIT's Laboratory for Computational Physiology and UC Berkeley.**
 
 <br>
 
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-273_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-276_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-273-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-6_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-1_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pull/1050) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_merged-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-276-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-6_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-2_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![Berkeley_ABC](https://img.shields.io/badge/Berkeley_ABC-2_merged-003262?style=flat-square)](https://github.com/berkeley-abc/abc/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) ![TauCeti](https://img.shields.io/badge/TauCeti-2_Bors_accepted-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Research citations](#research-citations--recognition) · [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -34,10 +34,10 @@ Beyond merged contributions, some of my AI-assisted mathematical work has been c
 
 | Source | Recognition |
 |---|---|
-| **[Wolfram MathWorld](https://mathworld.wolfram.com/TotalDominationNumber.html)** | Cites my proof of Written on the Wall II Conjecture 310, a sharp distance-sum bound for total domination, including its equality cases. |
+| **[Wolfram MathWorld](https://mathworld.wolfram.com/TotalDominationNumber.html)** | Cites my proof of Written on the Wall II Conjecture 310, a sharp distance-sum bound for total domination. |
 | **[Palomar Registry](https://data.palomar-registry.org/entries/PALOMAR-2026-12-08-000060-v1.json)** | Registers the Lean-checked total domination result with archived source and verification records. [Further registered proofs](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1) cover six statements in graph theory and formal languages. |
 | **[Google DeepMind · Cryptids](https://google-deepmind.github.io/cryptids/Cryptids/Brocard26/)** | Credits my 26-state Brocard machine reduction in its technical documentation. Another contributor later [built on my 18-state Catalan–Mersenne machine](https://github.com/google-deepmind/cryptids/pull/102) to reach 16 states. |
-| **[AI Proof Watch](https://aiproofwatch.com/updates/a-sharp-distance-sum-bound-for-total-domination-125e7d45)** | Discusses the total domination proof and its sharpness, with notes on formal verification and the remaining opportunity for a human-readable explanation. |
+| **[AI Proof Watch](https://aiproofwatch.com/updates/a-sharp-distance-sum-bound-for-total-domination-125e7d45)** | Discusses the total domination proof and its sharpness, with notes on formal verification and the remaining opportunity for a human-readable explanation. Also [credits my Lean proof of WOWII Conjecture 111](https://aiproofwatch.com/problems/wowii-111-neighborhood-independence), with a named citation and BibTeX record. |
 
 These are public citations, formal verification records and documented reuse, not claims of journal peer review or institutional affiliation.
 
@@ -151,7 +151,8 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 - 🟢 **NVIDIA quantum-computer control software (cudaq-pulse, 6 merged):** [system diagnostics](https://github.com/NVIDIA/cudaq-pulse/pull/1335) and [error reporting](https://github.com/NVIDIA/cudaq-pulse/pull/1337); a [regression test that catches disabled schedule flattening](https://github.com/NVIDIA/cudaq-pulse/pull/1368); runnable [frequency and phase](https://github.com/NVIDIA/cudaq-pulse/pull/1371) and [amplitude calibration](https://github.com/NVIDIA/cudaq-pulse/pull/1375) examples; and [coherence tutorials across transmon, cat-qubit and neutral-atom simulators](https://github.com/NVIDIA/cudaq-pulse/pull/1376).
 - 💨 **Aircraft and airflow simulation (SU2, began at Stanford):** [fixed how movement and forces pass between a flexible structure, such as a wing, and the air](https://github.com/su2code/SU2/pull/3133)
 - 📡 **Light simulation (Meep, began at MIT):** [fixed a crash in its design-optimisation tools](https://github.com/NanoComp/meep/pull/3421)
-- 🏥 **MIT Laboratory for Computational Physiology (wfdb-python):** [report why each segment from `split_segments` starts and the size of any preceding gap](https://github.com/MIT-LCP/wfdb-python/pull/1050)
+- 🏥 **MIT Laboratory for Computational Physiology (wfdb-python, 2 merged):** [report why each waveform segment starts and the size of any preceding gap](https://github.com/MIT-LCP/wfdb-python/pull/1050), and [respect externally marked segment boundaries](https://github.com/MIT-LCP/wfdb-python/pull/1051).
+- 🧩 **UC Berkeley's ABC logic synthesis and verification framework (2 merged):** [fixed traversal of constant-driven logic to prevent an optimization crash](https://github.com/berkeley-abc/abc/pull/706) and [corrected register accounting in formal verification counterexamples](https://github.com/berkeley-abc/abc/pull/707).
 - ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
 - 🧪 **RDKit:** [document cartridge SMARTS substructure counts](https://github.com/rdkit/rdkit/pull/9951) · **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118) · 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
 
@@ -173,7 +174,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ## 📊 Where my work has landed
 
-**273 pull requests merged on GitHub**, plus 2 accepted through TauCeti's Bors merge bot. The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 26 Dec 2026.
+**276 pull requests merged on GitHub across 18 upstream repositories**, plus 2 accepted through TauCeti's Bors merge bot (**278 accepted contributions in total**). The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 28 Dec 2026.
 
 <table>
 <tr>
@@ -188,7 +189,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 12 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 3 | classical mechanics and a code-checking tool |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, MIT WFDB, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 15 | fixes, docs and plugins in open-source software |
+| NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, MIT WFDB, Berkeley ABC, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 18 | fixes, docs and plugins in open-source software |
 
 </td>
 </tr>
@@ -196,11 +197,11 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 273 merged pull requests, by project
+    title 276 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
     "Left to Solve" : 33
     "Lean Riemann Hypothesis project" : 28
-    "Physlib, NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, MIT WFDB, RDKit, PySCF, OpenFold-3, QuTiP, Hermes" : 18
+    "Other scientific and engineering projects" : 21
     "Unsolved Science" : 7
     "Google DeepMind" : 12
 ```
@@ -419,7 +420,7 @@ pie showData
 - ✅ [Written on the Wall II Conjecture 401a](https://github.com/google-deepmind/formal-conjectures/pull/10145) *(merged)*
 
 <details>
-<summary>10 more open PRs, each approved by one maintainer and waiting for a second review</summary>
+<summary>10 selected open PRs (review and merge status may change)</summary>
 
 - [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
 - [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
@@ -534,6 +535,9 @@ pie showData
 - 🟢 NVIDIA cudaq-pulse: [teach T1 and Ramsey measurements on cat qubits and neutral atoms](https://github.com/NVIDIA/cudaq-pulse/pull/1376) *(merged)*
 - 📡 Meep (began at MIT): [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
 - 🏥 MIT LCP (wfdb-python): [say why each segment from `split_segments` starts](https://github.com/MIT-LCP/wfdb-python/pull/1050) *(merged)*
+- 🏥 MIT LCP (wfdb-python): [allow caller-provided waveform segment boundaries](https://github.com/MIT-LCP/wfdb-python/pull/1051) *(merged)*
+- 🧩 UC Berkeley ABC: [traverse constant-driven logic cones correctly](https://github.com/berkeley-abc/abc/pull/706) *(merged)*
+- 🧩 UC Berkeley ABC: [fix register count and message in induction counterexamples](https://github.com/berkeley-abc/abc/pull/707) *(merged)*
 - 🧪 RDKit: [document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951) *(merged)*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
@@ -542,7 +546,9 @@ pie showData
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (267 open PRs, as of 27 Dec 2026)
+## ⏳ Under review (321 open PRs, as of 28 Dec 2026)
+
+[Live open contribution list](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Aopen+-user%3Araidwaleed). Open proposals are not counted as accepted contributions.
 
 <details>
 <summary><b>lefttosolve2/open-math-agents</b> (78)</summary>
@@ -629,14 +635,50 @@ pie showData
 </details>
 
 <details>
-<summary><b>facebookresearch/atlas-lean</b> (71)</summary>
+<summary><b>facebookresearch/atlas-lean</b> (99)</summary>
 
-- [Expand Collins–Kimball rate constant node](https://github.com/facebookresearch/atlas-lean/pull/61682)
+- [Physics: prove displacement_change_between_loadings](https://github.com/facebookresearch/atlas-lean/pull/61818)
+- [Prove one-step error identity for the logistic map fixed point](https://github.com/facebookresearch/atlas-lean/pull/61817)
+- [Physics: prove loading_record_prefix_invariant](https://github.com/facebookresearch/atlas-lean/pull/61816)
+- [Prove symmetric baseline parallax distance formula](https://github.com/facebookresearch/atlas-lean/pull/61815)
+- [Prove low-order Sachs characteristic polynomial coefficients](https://github.com/facebookresearch/atlas-lean/pull/61814)
+- [Prove EquiangularLines.common_angle_at_gerzon_bound](https://github.com/facebookresearch/atlas-lean/pull/61813)
+- [Prove that the product of two solvable normal subgroups is solvable](https://github.com/facebookresearch/atlas-lean/pull/61812)
+- [Prove that regular closed sets form a Boolean algebra](https://github.com/facebookresearch/atlas-lean/pull/61811)
+- [feat(MathlibExt): prove convexity of binary relative entropy in both arguments](https://github.com/facebookresearch/atlas-lean/pull/61810)
+- [Prove McClelland bounds on graph energy in MathlibExt and Domains bridge](https://github.com/facebookresearch/atlas-lean/pull/61809)
+- [Prove counting of a finite G-set by stabilizer indices](https://github.com/facebookresearch/atlas-lean/pull/61808)
+- [feat(MathlibExt): prove KL divergence between real Bernoulli laws equals binary relative entropy](https://github.com/facebookresearch/atlas-lean/pull/61807)
+- [Prove block-matrix decomposition of homomorphisms between finite direct sums](https://github.com/facebookresearch/atlas-lean/pull/61806)
+- [Prove that A_4 has no subgroup of order 6](https://github.com/facebookresearch/atlas-lean/pull/61805)
+- [Prove exists_cycle_edges_subset_of_nonbacktracking](https://github.com/facebookresearch/atlas-lean/pull/61804)
+- [Prove spectrum, determinant and norm of generalized Householder matrices](https://github.com/facebookresearch/atlas-lean/pull/61803)
+- [Prove existence of complement from an independent subfamily of simple submodules](https://github.com/facebookresearch/atlas-lean/pull/61802)
+- [Prove that the center of S_n is trivial for n ≥ 3](https://github.com/facebookresearch/atlas-lean/pull/61801)
+- [feat(MathlibExt): prove wave operator identity in characteristic coordinates](https://github.com/facebookresearch/atlas-lean/pull/61800)
+- [Prove CircularQueueCache.cacheMisses_amortized](https://github.com/facebookresearch/atlas-lean/pull/61799)
+- [Prove rank-constrained Gram-matrix realization in MathlibExt](https://github.com/facebookresearch/atlas-lean/pull/61798)
+- [Prove splitting of the symmetric group at a transposition](https://github.com/facebookresearch/atlas-lean/pull/61797)
+- [feat(MathlibExt): prove uncountably many linearly independent geometric sequences in l^1](https://github.com/facebookresearch/atlas-lean/pull/61796)
+- [Prove abs_lfp_eq_of_sound_complete](https://github.com/facebookresearch/atlas-lean/pull/61795)
+- [Add verified bibliography entries for Estrada index of trees](https://github.com/facebookresearch/atlas-lean/pull/61787)
+- [References: add coboundary and topological overlap bibliography entries](https://github.com/facebookresearch/atlas-lean/pull/61786)
+- [Add verified bibliography entry dondi2020complexityv1](https://github.com/facebookresearch/atlas-lean/pull/61778)
+- [Expand free-boundary freezing into Stefan threshold and Plank freezing bounds](https://github.com/facebookresearch/atlas-lean/pull/61708)
+- [Domains(Biology): enumerate symmetric noncrossing arc diagrams](https://github.com/facebookresearch/atlas-lean/pull/61707)
+- [MathlibExt(Combinatorics): prove continuation radius equals Taylor radius](https://github.com/facebookresearch/atlas-lean/pull/61705)
+- [Domains(Chemistry): prove Fujita unit-subduced-cycle-index theorem](https://github.com/facebookresearch/atlas-lean/pull/61704)
+- [Combinatorics: prove variable splitting preserves M-convex support](https://github.com/facebookresearch/atlas-lean/pull/61703)
+- [Combinatorics: prove symmetric exchange for M-convex sets](https://github.com/facebookresearch/atlas-lean/pull/61702)
+- [Domains(Chemistry): prove Longuet-Higgins NBMO bound and tree nullity theorem](https://github.com/facebookresearch/atlas-lean/pull/61701)
+- [Combinatorics: prove partial derivatives preserve M-convexity](https://github.com/facebookresearch/atlas-lean/pull/61700)
+- [Prove Ruch–Hässelbarth–Richter double coset theorem](https://github.com/facebookresearch/atlas-lean/pull/61699)
+- [Prove Hall's alternant bond-order matrix theorem](https://github.com/facebookresearch/atlas-lean/pull/61698)
 - [Prove Coulson–Rushbrooke pairing theorem for alternant hydrocarbons](https://github.com/facebookresearch/atlas-lean/pull/61697)
 - [Combinatorics: prove Taylor majorant on a cone](https://github.com/facebookresearch/atlas-lean/pull/61696)
-- [Prove that products of Lorentzian polynomials are Lorentzian](https://github.com/facebookresearch/atlas-lean/pull/61693)
 - [Expand global dynamics of nonisothermal stirred tanks](https://github.com/facebookresearch/atlas-lean/pull/61695)
 - [Prove Dugundji–Ugi chemical distance metric theorem](https://github.com/facebookresearch/atlas-lean/pull/61694)
+- [Prove that products of Lorentzian polynomials are Lorentzian](https://github.com/facebookresearch/atlas-lean/pull/61693)
 - [Prove Entringer–Jackson–Snyder extremal Wiener index theorem for trees](https://github.com/facebookresearch/atlas-lean/pull/61692)
 - [Prove Klavžar–Rajapakse–Gutman Szeged–Wiener theorem](https://github.com/facebookresearch/atlas-lean/pull/61691)
 - [Information flow: define qualified robustness for endorsement](https://github.com/facebookresearch/atlas-lean/pull/61690)
@@ -646,27 +688,19 @@ pie showData
 - [Prove Bollobás–Erdős extremal Randić connectivity index theorem](https://github.com/facebookresearch/atlas-lean/pull/61686)
 - [Prove Gutman–Mohar Kirchhoff index spectral theorem](https://github.com/facebookresearch/atlas-lean/pull/61685)
 - [Prove sharp lower bound on maximal distinct sum-free sets](https://github.com/facebookresearch/atlas-lean/pull/61684)
-- [Complete generated-cstar-subalgebra planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61666)
 - [Prove Hansen–Vukičević Zagreb index inequality](https://github.com/facebookresearch/atlas-lean/pull/61683)
+- [Expand Collins–Kimball rate constant node](https://github.com/facebookresearch/atlas-lean/pull/61682)
 - [Prove Lovász–Pelikán spectral radius bounds for trees](https://github.com/facebookresearch/atlas-lean/pull/61681)
 - [Prove uniqueness of runs for deterministic parallel register automata](https://github.com/facebookresearch/atlas-lean/pull/61680)
-- [Define coboundary and cosystolic expansion and state Linial-Meshulam and Gromov overlap](https://github.com/facebookresearch/atlas-lean/pull/61678)
 - [Prove binary Fano inequality](https://github.com/facebookresearch/atlas-lean/pull/61679)
+- [Define coboundary and cosystolic expansion and state Linial-Meshulam and Gromov overlap](https://github.com/facebookresearch/atlas-lean/pull/61678)
 - [Prove Deng's extremal Estrada index theorem for trees](https://github.com/facebookresearch/atlas-lean/pull/61677)
 - [Prove NP-hardness of unit-label restricted string-to-graph matching](https://github.com/facebookresearch/atlas-lean/pull/61676)
 - [Prove left convergence iff cut-distance convergence for graphons](https://github.com/facebookresearch/atlas-lean/pull/61674)
 - [Prove maximal-effort vaccination optimality theorems](https://github.com/facebookresearch/atlas-lean/pull/61671)
 - [Prove Vélez's theorem on uniform distribution of recurrences](https://github.com/facebookresearch/atlas-lean/pull/61668)
 - [Complete homology-les-pair-coefficients planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61667)
-- [Domains(Biology): enumerate symmetric noncrossing arc diagrams](https://github.com/facebookresearch/atlas-lean/pull/61707)
-- [MathlibExt(Combinatorics): prove continuation radius equals Taylor radius](https://github.com/facebookresearch/atlas-lean/pull/61705)
-- [Domains(Chemistry): prove Fujita unit-subduced-cycle-index theorem](https://github.com/facebookresearch/atlas-lean/pull/61704)
-- [Combinatorics: prove variable splitting preserves M-convex support](https://github.com/facebookresearch/atlas-lean/pull/61703)
-- [Domains(Chemistry): prove Longuet-Higgins NBMO bound and tree nullity theorem](https://github.com/facebookresearch/atlas-lean/pull/61701)
-- [Combinatorics: prove symmetric exchange for M-convex sets](https://github.com/facebookresearch/atlas-lean/pull/61702)
-- [Prove Hall's alternant bond-order matrix theorem](https://github.com/facebookresearch/atlas-lean/pull/61698)
-- [Combinatorics: prove partial derivatives preserve M-convexity](https://github.com/facebookresearch/atlas-lean/pull/61700)
-- [Prove Ruch–Hässelbarth–Richter double coset theorem](https://github.com/facebookresearch/atlas-lean/pull/61699)
+- [Complete generated-cstar-subalgebra planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61666)
 - [Complete homotopy-equivalence-homology-isomorphism planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61658)
 - [Complete h0-path-connected planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61657)
 - [Complete boundary-representation planned page in place](https://github.com/facebookresearch/atlas-lean/pull/61656)
@@ -696,7 +730,7 @@ pie showData
 - [Refute Friedgut's t-coset partition refinement conjecture (OWR-12481-012) and retire OWR12481Problem012Wanted](https://github.com/facebookresearch/atlas-lean/pull/28415)
 - [Prove Hellinger and TV-squared bounds for ancient population size change and retire AncientSizeChangeWanted](https://github.com/facebookresearch/atlas-lean/pull/28269)
 - [Prove fast SIS extinction time bounds on graphs and retire GraphSISExtinctionTimeWanted](https://github.com/facebookresearch/atlas-lean/pull/28268)
-- [Prove vec-permutation matrix block-Leslie and marginal identities and retire VecPermutationWanted](https://github.com/facebookresearch/atlas-lean/pull/28267)
+- [Prove block-Leslie age-by-stage projection identity and retire VecPermutationWanted](https://github.com/facebookresearch/atlas-lean/pull/28267)
 - [Prove ranked tree cherry distribution, moments, and coincidence theorems and retire RankedTreeCherriesWanted](https://github.com/facebookresearch/atlas-lean/pull/28211)
 - [Prove quasi-polynomial and Theta-prime profile vector counts for de Bruijn graphs and retire ProfileVectorsDeBruijnWanted](https://github.com/facebookresearch/atlas-lean/pull/28210)
 - [Prove coalescent site-frequency-spectrum KL divergence theorems and retire SFSDivergenceWanted](https://github.com/facebookresearch/atlas-lean/pull/25221)
@@ -708,31 +742,31 @@ pie showData
 <details>
 <summary><b>Okidoki9903/unsolved-science</b> (25)</summary>
 
-- [[ARXC-30191] Solution: Lean 4 formalization of the published answer on the type of quasi-cyclic codes over Z4](https://github.com/Okidoki9903/unsolved-science/pull/2547)
-- [[FORM-20310] Partial solution: Lean 4 formalization of the published Thue-Morse example for non-autonomous dynamical systems](https://github.com/Okidoki9903/unsolved-science/pull/2253)
-- [[FORM-20413] Partial solution: Lean 4 formalization of the published maximum of two Sombor-like graph invariants](https://github.com/Okidoki9903/unsolved-science/pull/2252)
-- [[FORM-20423] Partial solution: Lean 4 formalization of the published answer on 2^x + p = z^2 for p = 7, 13, 29, 37 and the even case of p = 257](https://github.com/Okidoki9903/unsolved-science/pull/2251)
-- [[FORM-20826] Partial solution: Lean 4 check of the five-point counterexample to Bouafia's diversity-maximizing algorithm](https://github.com/Okidoki9903/unsolved-science/pull/2194)
-- [[FORM-21140] Partial solution: Lean 4 check of Fitelson's four theorems answering Slaney's open questions](https://github.com/Okidoki9903/unsolved-science/pull/2193)
-- [[FORM-21938] Solution: Lean 4 formalization of the published answer on well-posedness for (1,r)-contractive multivalued operators](https://github.com/Okidoki9903/unsolved-science/pull/2190)
-- [[FORM-21160] Solution: Lean 4 formalization of the published answer on convergence for seminormed fuzzy integrals](https://github.com/Okidoki9903/unsolved-science/pull/2189)
-- [[FORM-20707] Solution: Lean 4 formalization of the published answer to two open problems on sinh and sin inequalities](https://github.com/Okidoki9903/unsolved-science/pull/2188)
-- [[FORM-20270] Partial solution: Lean 4 formalization of the published answer to Simsek's open problem (Corollaries 1 and 3)](https://github.com/Okidoki9903/unsolved-science/pull/1955)
-- [[FORM-20505] Partial solution: Lean 4 formalization of the published negative answers to two problems on totally ordered monoids](https://github.com/Okidoki9903/unsolved-science/pull/1954)
-- [[FORM-21150] Partial solution: Lean 4 formalization of the published answer to Furdui's Problem 3.137 and conjecture on a multiple factorial series](https://github.com/Okidoki9903/unsolved-science/pull/1953)
-- [[FORM-20381] Partial solution: Lean 4 formalization of two of the four constants in the published answer on Wilker-type inequalities](https://github.com/Okidoki9903/unsolved-science/pull/1931)
-- [[FORM-21003] Partial solution: Lean 4 formalization of Theorem 15 and the necessity half of the generalized Cusa-Huygens answer](https://github.com/Okidoki9903/unsolved-science/pull/1837)
-- [[FORM-21051] Partial solution: Lean 4 formalization of the published outerplanar counterexample for feedback arc sets and acyclic disconnection (Theorem 17)](https://github.com/Okidoki9903/unsolved-science/pull/1836)
-- [[FORM-20960] Solution: Lean 4 formalization of the published counterexample answering four problems on graceful labelings](https://github.com/Okidoki9903/unsolved-science/pull/1835)
-- [[FORM-20295] Partial solution: Lean 4 formalization of the published Gaddum-Nordhaus bound for the quorum coloring number (Theorem 10)](https://github.com/Okidoki9903/unsolved-science/pull/1834)
-- [[FORM-20555] Solution: Lean 4 formalization of the published answers on implicative pseudo-filters and Boolean filters of pseudo-BCK algebras](https://github.com/Okidoki9903/unsolved-science/pull/1833)
-- [[ARXP-30056] Partial solution: Lean 4 formalization of the published vertex-connectivity bound for the hyper-Zagreb index (Theorem 2.5)](https://github.com/Okidoki9903/unsolved-science/pull/1794)
-- [[FORM-20547] Solution: Lean 4 formalization of the published answer on implicative and Boolean filters of pseudo BCK algebras](https://github.com/Okidoki9903/unsolved-science/pull/1782)
-- [[FORM-20213] Solution: Lean 4 formalization of the published negative answer on convolution t-norms for type-2 fuzzy sets](https://github.com/Okidoki9903/unsolved-science/pull/1781)
-- [[FORM-20738] Solution: Lean 4 formalization of the published answer to two problems on t-norms with strong negations](https://github.com/Okidoki9903/unsolved-science/pull/1779)
-- [[FORM-20265] Solution: Lean 4 formalization of the published negative answer on the G-Drazin partial order](https://github.com/Okidoki9903/unsolved-science/pull/1767)
-- [[FORM-20119] Solution: Lean 4 formalization of Cheon and Kim's results on Riordan involutions (Q9.1, and Q8 in normalized form)](https://github.com/Okidoki9903/unsolved-science/pull/1725)
-- [[FORM-20388] Solution: Lean 4 check that (2t-1)C3 + C4 and (2t)C3 + C5 can have E-super vertex magic labelings](https://github.com/Okidoki9903/unsolved-science/pull/1672)
+- [\[ARXC-30191\] Solution: Lean 4 formalization of the published answer on the type of quasi-cyclic codes over Z4](https://github.com/Okidoki9903/unsolved-science/pull/2547)
+- [\[FORM-20310\] Partial solution: Lean 4 formalization of the published Thue-Morse example for non-autonomous dynamical systems](https://github.com/Okidoki9903/unsolved-science/pull/2253)
+- [\[FORM-20413\] Partial solution: Lean 4 formalization of the published maximum of two Sombor-like graph invariants](https://github.com/Okidoki9903/unsolved-science/pull/2252)
+- [\[FORM-20423\] Partial solution: Lean 4 formalization of the published answer on 2^x + p = z^2 for p = 7, 13, 29, 37 and the even case of p = 257](https://github.com/Okidoki9903/unsolved-science/pull/2251)
+- [\[FORM-20826\] Partial solution: Lean 4 check of the five-point counterexample to Bouafia's diversity-maximizing algorithm](https://github.com/Okidoki9903/unsolved-science/pull/2194)
+- [\[FORM-21140\] Partial solution: Lean 4 check of Fitelson's four theorems answering Slaney's open questions](https://github.com/Okidoki9903/unsolved-science/pull/2193)
+- [\[FORM-21938\] Solution: Lean 4 formalization of the published answer on well-posedness for (1,r)-contractive multivalued operators](https://github.com/Okidoki9903/unsolved-science/pull/2190)
+- [\[FORM-21160\] Solution: Lean 4 formalization of the published answer on convergence for seminormed fuzzy integrals](https://github.com/Okidoki9903/unsolved-science/pull/2189)
+- [\[FORM-20707\] Solution: Lean 4 formalization of the published answer to two open problems on sinh and sin inequalities](https://github.com/Okidoki9903/unsolved-science/pull/2188)
+- [\[FORM-20270\] Partial solution: Lean 4 formalization of the published answer to Simsek's open problem (Corollaries 1 and 3)](https://github.com/Okidoki9903/unsolved-science/pull/1955)
+- [\[FORM-20505\] Partial solution: Lean 4 formalization of the published negative answers to two problems on totally ordered monoids](https://github.com/Okidoki9903/unsolved-science/pull/1954)
+- [\[FORM-21150\] Partial solution: Lean 4 formalization of the published answer to Furdui's Problem 3.137 and conjecture on a multiple factorial series](https://github.com/Okidoki9903/unsolved-science/pull/1953)
+- [\[FORM-20381\] Partial solution: Lean 4 formalization of two of the four constants in the published answer on Wilker-type inequalities](https://github.com/Okidoki9903/unsolved-science/pull/1931)
+- [\[FORM-21003\] Partial solution: Lean 4 formalization of Theorem 15 and the necessity half of the generalized Cusa-Huygens answer](https://github.com/Okidoki9903/unsolved-science/pull/1837)
+- [\[FORM-21051\] Partial solution: Lean 4 formalization of the published outerplanar counterexample for feedback arc sets and acyclic disconnection (Theorem 17)](https://github.com/Okidoki9903/unsolved-science/pull/1836)
+- [\[FORM-20960\] Solution: Lean 4 formalization of the published counterexample answering four problems on graceful labelings](https://github.com/Okidoki9903/unsolved-science/pull/1835)
+- [\[FORM-20295\] Partial solution: Lean 4 formalization of the published Gaddum-Nordhaus bound for the quorum coloring number (Theorem 10)](https://github.com/Okidoki9903/unsolved-science/pull/1834)
+- [\[FORM-20555\] Solution: Lean 4 formalization of the published answers on implicative pseudo-filters and Boolean filters of pseudo-BCK algebras](https://github.com/Okidoki9903/unsolved-science/pull/1833)
+- [\[ARXP-30056\] Partial solution: Lean 4 formalization of the published vertex-connectivity bound for the hyper-Zagreb index (Theorem 2.5)](https://github.com/Okidoki9903/unsolved-science/pull/1794)
+- [\[FORM-20547\] Solution: Lean 4 formalization of the published answer on implicative and Boolean filters of pseudo BCK algebras](https://github.com/Okidoki9903/unsolved-science/pull/1782)
+- [\[FORM-20213\] Solution: Lean 4 formalization of the published negative answer on convolution t-norms for type-2 fuzzy sets](https://github.com/Okidoki9903/unsolved-science/pull/1781)
+- [\[FORM-20738\] Solution: Lean 4 formalization of the published answer to two problems on t-norms with strong negations](https://github.com/Okidoki9903/unsolved-science/pull/1779)
+- [\[FORM-20265\] Solution: Lean 4 formalization of the published negative answer on the G-Drazin partial order](https://github.com/Okidoki9903/unsolved-science/pull/1767)
+- [\[FORM-20119\] Solution: Lean 4 formalization of Cheon and Kim's results on Riordan involutions (Q9.1, and Q8 in normalized form)](https://github.com/Okidoki9903/unsolved-science/pull/1725)
+- [\[FORM-20388\] Solution: Lean 4 check that (2t-1)C3 + C4 and (2t)C3 + C5 can have E-super vertex magic labelings](https://github.com/Okidoki9903/unsolved-science/pull/1672)
 
 </details>
 
@@ -742,8 +776,8 @@ pie showData
 - [feat(OpenQuantumProblems/6): formalize nice error bases monomiality problem](https://github.com/google-deepmind/formal-conjectures/pull/11887)
 - [feat(OpenQuantumProblems/9): formalize reduction criterion implies majorization](https://github.com/google-deepmind/formal-conjectures/pull/11874)
 - [feat(Arxiv/2604.22375): prove Ciobanu-Turaev Conjecture 1 and Theorem 2](https://github.com/google-deepmind/formal-conjectures/pull/10492)
-- [feat(WrittenOnTheWallII/GraphConjecture111): prove conjecture111](https://github.com/google-deepmind/formal-conjectures/pull/10490)
-- [feat(WrittenOnTheWallII/GraphConjecture157): prove conjecture157](https://github.com/google-deepmind/formal-conjectures/pull/10484)
+- [feat(WrittenOnTheWallII/GraphConjecture111): link Palomar formal proof PALOMAR-2026-12-25-000189](https://github.com/google-deepmind/formal-conjectures/pull/10490)
+- [feat(WrittenOnTheWallII/GraphConjecture157): add Palomar formal proof PALOMAR-2026-12-25-000189](https://github.com/google-deepmind/formal-conjectures/pull/10484)
 - [feat(Wikipedia/ResolutionOfSingularities): prove exists_not_hasResolution_of_not_perfectField](https://github.com/google-deepmind/formal-conjectures/pull/10140)
 - [feat(Arxiv/0805.3777/TensorRank): prove isGenericRank_matrix](https://github.com/google-deepmind/formal-conjectures/pull/10139)
 - [feat(Wikipedia/LogRankConjecture): prove log_lower_bound](https://github.com/google-deepmind/formal-conjectures/pull/10136)
@@ -785,19 +819,31 @@ pie showData
 </details>
 
 <details>
-<summary><b>NVIDIA/cccl</b> (11)</summary>
+<summary><b>NVIDIA/cccl</b> (23)</summary>
 
+- [\[Thrust\] Link unresolved See also entries in the generated API reference](https://github.com/NVIDIA/cccl/pull/13559)
+- [\[libcu++\] Add ranges::any_view and any_view_options (P3411R7)](https://github.com/NVIDIA/cccl/pull/13558)
+- [\[libcu++\] Implement views::chunk and views::slide (P2442R1)](https://github.com/NVIDIA/cccl/pull/13557)
+- [\[libcu++\] Add move_only_function to &lt;cuda/std/functional&gt; (P0288R9)](https://github.com/NVIDIA/cccl/pull/13556)
+- [\[libcu++\] Implement views::split and views::lazy_split (P2210R2)](https://github.com/NVIDIA/cccl/pull/13555)
+- [\[libcu++\] Update the thread group requirements and hierarchy queries](https://github.com/NVIDIA/cccl/pull/13554)
+- [\[libcu++\] Add views::cartesian_product and cartesian_product_view (P2374R4)](https://github.com/NVIDIA/cccl/pull/13553)
+- [\[libcu++\] Accept ranges iterators in classic algorithms (P2408R5)](https://github.com/NVIDIA/cccl/pull/13552)
+- [\[libcu++\] Add ranges::reserve_hint and approximately_sized_range (P2846R6)](https://github.com/NVIDIA/cccl/pull/13551)
+- [\[libcu++\] Implement views::concat and concat_view (P2542R8)](https://github.com/NVIDIA/cccl/pull/13550)
+- [\[libcu++\] Make uninitialized default construction constexpr (P3369R0)](https://github.com/NVIDIA/cccl/pull/13549)
+- [\[libcu++\] Support const iteration of single-pass filter views (P3725R3)](https://github.com/NVIDIA/cccl/pull/13548)
 - [\[libcu++\] Deprecate is_trivial and is_trivial_v in C++26 (P3247R2)](https://github.com/NVIDIA/cccl/pull/13542)
 - [\[libcu++\] Deprecate aligned_storage and aligned_union in C++23 (P1413R3)](https://github.com/NVIDIA/cccl/pull/13541)
 - [\[libcu++\] Implement views::slice (P3216R6)](https://github.com/NVIDIA/cccl/pull/13540)
 - [\[libcu++\] Complete constexpr support for variant (P2231R1)](https://github.com/NVIDIA/cccl/pull/13539)
-- [\[libcu++\] Support compile-time callables in bind_front, bind_back and not_fn (P2714R1)](https://github.com/NVIDIA/cccl/pull/13537)
 - [\[libcu++\] Give `cuda::std::optional` range support (P3168R2)](https://github.com/NVIDIA/cccl/pull/13538)
+- [\[libcu++\] Support compile-time callables in bind_front, bind_back and not_fn (P2714R1)](https://github.com/NVIDIA/cccl/pull/13537)
 - [\[libcu++\] Implement C++26 `views::cache_latest` (P3138R5)](https://github.com/NVIDIA/cccl/pull/13536)
 - [\[libcu++\] Implement views::chunk_by (P2443R1)](https://github.com/NVIDIA/cccl/pull/13535)
-- [[libcu++] Support move-only projection results in indirect callable concepts (P2609R3)](https://github.com/NVIDIA/cccl/pull/13533)
-- [[libcu++] Implement ranges::starts_with and ranges::ends_with (P1659R3)](https://github.com/NVIDIA/cccl/pull/13532)
-- [[libcu++] Make multi-parameter view constructors explicit (P2711R1)](https://github.com/NVIDIA/cccl/pull/13531)
+- [\[libcu++\] Support move-only projection results in indirect callable concepts (P2609R3)](https://github.com/NVIDIA/cccl/pull/13533)
+- [\[libcu++\] Implement ranges::starts_with and ranges::ends_with (P1659R3)](https://github.com/NVIDIA/cccl/pull/13532)
+- [\[libcu++\] Make multi-parameter view constructors explicit (P2711R1)](https://github.com/NVIDIA/cccl/pull/13531)
 
 </details>
 
@@ -812,14 +858,6 @@ pie showData
 <summary><b>ArduPilot/ardupilot</b> (1)</summary>
 
 - [AP_Frsky_Telem: fix nav altitude frame and negative altitudes](https://github.com/ArduPilot/ardupilot/pull/35794)
-
-</details>
-
-<details>
-<summary><b>berkeley-abc/abc</b> (2)</summary>
-
-- [Fix register count and message in ind -x counterexample](https://github.com/berkeley-abc/abc/pull/707)
-- [Traverse constant-driven cones in Abc_NtkDfsReverse](https://github.com/berkeley-abc/abc/pull/706)
 
 </details>
 
@@ -854,7 +892,7 @@ pie showData
 <details>
 <summary><b>google-deepmind/cryptids</b> (1)</summary>
 
-- [Add 78-state Riemann Hypothesis machine (riemann_78, 80 -> 78)](https://github.com/google-deepmind/cryptids/pull/107)
+- [Add 78-state Riemann Hypothesis machine (riemann_78, 80 -&gt; 78)](https://github.com/google-deepmind/cryptids/pull/107)
 
 </details>
 
@@ -869,8 +907,8 @@ pie showData
 <summary><b>IQSS/dataverse-client-javascript</b> (3)</summary>
 
 - [feat: expose optional statusCode on RepositoryError](https://github.com/IQSS/dataverse-client-javascript/pull/549)
-- [fix: add p-limit to runtime dependencies](https://github.com/IQSS/dataverse-client-javascript/pull/547)
 - [fix: preserve undefined releaseTime in DatasetVersionInfo](https://github.com/IQSS/dataverse-client-javascript/pull/548)
+- [fix: add p-limit to runtime dependencies](https://github.com/IQSS/dataverse-client-javascript/pull/547)
 
 </details>
 
@@ -878,8 +916,8 @@ pie showData
 <summary><b>IQSS/dataverse-frontend</b> (3)</summary>
 
 - [fix: wait for quick-copy citation button to enable in test](https://github.com/IQSS/dataverse-frontend/pull/1191)
-- [Format single-valued compound fields with joinSubFields](https://github.com/IQSS/dataverse-frontend/pull/1189)
 - [Allow headings inside list items in RichTextEditor](https://github.com/IQSS/dataverse-frontend/pull/1190)
+- [Format single-valued compound fields with joinSubFields](https://github.com/IQSS/dataverse-frontend/pull/1189)
 
 </details>
 
@@ -887,13 +925,6 @@ pie showData
 <summary><b>JSBSim-Team/jsbsim</b> (1)</summary>
 
 - [Clear the burn state of rocket engines on reset](https://github.com/JSBSim-Team/jsbsim/pull/1586)
-
-</details>
-
-<details>
-<summary><b>MIT-LCP/wfdb-python</b> (1)</summary>
-
-- [Let callers mark where split_segments must start a new segment](https://github.com/MIT-LCP/wfdb-python/pull/1051)
 
 </details>
 
@@ -999,7 +1030,7 @@ pie showData
 <details>
 <summary><b>RobotLocomotion/drake</b> (1)</summary>
 
-- [[pydrake] Fix corrupt fix_inertia output for nested SDFormat models](https://github.com/RobotLocomotion/drake/pull/25477)
+- [\[pydrake\] Fix corrupt fix_inertia output for nested SDFormat models](https://github.com/RobotLocomotion/drake/pull/25477)
 
 </details>
 
@@ -1046,26 +1077,41 @@ pie showData
 </details>
 
 <details>
-<summary><b>NVIDIA/cudf-spark-tools</b> (5)</summary>
+<summary><b>NVIDIA/cudf-spark-tools</b> (17)</summary>
 
-- [Recognize both cuDF Spark plugin JAR names](https://github.com/NVIDIA/cudf-spark-tools/pull/2262)
+- [Restore optional GPU worker sizing for the Qualification CLI](https://github.com/NVIDIA/cudf-spark-tools/pull/2276)
+- [Honor Dataproc Serverless GPU limits in profiling recommendations](https://github.com/NVIDIA/cudf-spark-tools/pull/2275)
+- [Allow OnPrem target sizing without a GPU name](https://github.com/NVIDIA/cudf-spark-tools/pull/2274)
+- [Track running task attempts in incomplete Spark event logs](https://github.com/NVIDIA/cudf-spark-tools/pull/2273)
+- [Capture executor peaks from task ends in a per-executor CSV](https://github.com/NVIDIA/cudf-spark-tools/pull/2272)
+- [Stream per-task CSV reports from Qualification and Profiling](https://github.com/NVIDIA/cudf-spark-tools/pull/2271)
+- [Add conditional Hive guidance to unsupported operator details](https://github.com/NVIDIA/cudf-spark-tools/pull/2270)
+- [Report each observed stage once in Qualification](https://github.com/NVIDIA/cudf-spark-tools/pull/2269)
+- [Recommend a ten-minute Iceberg catalog cache interval in AutoTuner](https://github.com/NVIDIA/cudf-spark-tools/pull/2268)
+- [Expose SQL DataFrame duration in Qualification application summaries](https://github.com/NVIDIA/cudf-spark-tools/pull/2267)
+- [Limit the Python pre-commit dependency cache to on-prem artifacts](https://github.com/NVIDIA/cudf-spark-tools/pull/2266)
+- [Recognize EMR OutputAdapter in Qualification](https://github.com/NVIDIA/cudf-spark-tools/pull/2265)
 - [Report IgnoreNoPerf for removed operators in the Qualification execs table](https://github.com/NVIDIA/cudf-spark-tools/pull/2264)
 - [Recognize Spark noop V2 writes in Qualification](https://github.com/NVIDIA/cudf-spark-tools/pull/2263)
+- [Recognize both cuDF Spark plugin JAR names](https://github.com/NVIDIA/cudf-spark-tools/pull/2262)
 - [Cover qualification prediction and statistics failures](https://github.com/NVIDIA/cudf-spark-tools/pull/2261)
 - [Share profiler fixtures across Spark Connect API tests](https://github.com/NVIDIA/cudf-spark-tools/pull/2260)
 
 </details>
 
 <details>
-<summary><b>NVIDIA/cuvs</b> (1)</summary>
+<summary><b>NVIDIA/cuvs</b> (3)</summary>
 
+- [\[REVIEW\] Document migrating HNSW builds to Faiss CAGRA and cuVS Bench](https://github.com/NVIDIA/cuvs/pull/3276)
+- [\[REVIEW\] Add a GPU-indexed benchmark matrix to the benchmarking guide](https://github.com/NVIDIA/cuvs/pull/3275)
 - [\[REVIEW\] Document when the C API can replace the device memory resource](https://github.com/NVIDIA/cuvs/pull/3273)
 
 </details>
 
 <details>
-<summary><b>NVIDIA/cudf-spark</b> (3)</summary>
+<summary><b>NVIDIA/cudf-spark</b> (4)</summary>
 
+- [Document how to troubleshoot write compression with libcudf host workers \[skip ci\]](https://github.com/NVIDIA/cudf-spark/pull/17678)
 - [Exhaust CachedGpuBatchIterator on close](https://github.com/NVIDIA/cudf-spark/pull/17677)
 - [Show readable GPU write formats in Spark query plans \[databricks\]](https://github.com/NVIDIA/cudf-spark/pull/17676)
 - [Use LazyList for the safeMap failure test on Scala 2.13](https://github.com/NVIDIA/cudf-spark/pull/17675)
@@ -1090,6 +1136,14 @@ pie showData
 <summary><b>huggingface/transformers.js</b> (1)</summary>
 
 - [Add granite speech5 ctc](https://github.com/huggingface/transformers.js/pull/2025)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/OSMO</b> (2)</summary>
+
+- [#726 - Refresh workflow screenshots in the user guide](https://github.com/NVIDIA/OSMO/pull/1499)
+- [#643 - Limit workflow specification size at submission](https://github.com/NVIDIA/OSMO/pull/1498)
 
 </details>
 
