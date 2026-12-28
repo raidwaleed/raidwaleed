@@ -16,9 +16,9 @@ AI helps me explore further. Evidence, experiments and machine-checked proofs de
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-280_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-281_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-280-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-6_merged-76b900?style=flat-square)](https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-2_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![Berkeley_ABC](https://img.shields.io/badge/Berkeley_ABC-2_merged-003262?style=flat-square)](https://github.com/berkeley-abc/abc/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) [![Left to Solve Biology](https://img.shields.io/badge/Left_to_Solve_Biology-4_merged-138a72?style=flat-square)](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![TauCeti](https://img.shields.io/badge/TauCeti-2_Bors_accepted-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-281-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-7_merged-76b900?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3ANVIDIA) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-2_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![Berkeley_ABC](https://img.shields.io/badge/Berkeley_ABC-2_merged-003262?style=flat-square)](https://github.com/berkeley-abc/abc/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) [![Left to Solve Biology](https://img.shields.io/badge/Left_to_Solve_Biology-4_merged-138a72?style=flat-square)](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![TauCeti](https://img.shields.io/badge/TauCeti-2_Bors_accepted-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Research citations](#research-citations--recognition) · [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -149,6 +149,7 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 
 - 🛰️ **NASA flight-geometry software (PolyCARP):** [fixed small negative angles being turned into positive ones](https://github.com/nasa/PolyCARP/pull/6)
 - 🟢 **NVIDIA quantum-computer control software (cudaq-pulse, 6 merged):** [system diagnostics](https://github.com/NVIDIA/cudaq-pulse/pull/1335) and [error reporting](https://github.com/NVIDIA/cudaq-pulse/pull/1337); a [regression test that catches disabled schedule flattening](https://github.com/NVIDIA/cudaq-pulse/pull/1368); runnable [frequency and phase](https://github.com/NVIDIA/cudaq-pulse/pull/1371) and [amplitude calibration](https://github.com/NVIDIA/cudaq-pulse/pull/1375) examples; and [coherence tutorials across transmon, cat-qubit and neutral-atom simulators](https://github.com/NVIDIA/cudaq-pulse/pull/1376).
+- 🟢 **NVIDIA GPU compiler (numba-cuda-mlir, 1 merged):** [make the Blackwell GPU debugger job count towards the CI status check](https://github.com/NVIDIA/numba-cuda-mlir/pull/572).
 - 💨 **Aircraft and airflow simulation (SU2, began at Stanford):** [fixed how movement and forces pass between a flexible structure, such as a wing, and the air](https://github.com/su2code/SU2/pull/3133)
 - 📡 **Light simulation (Meep, began at MIT):** [fixed a crash in its design-optimisation tools](https://github.com/NanoComp/meep/pull/3421)
 - 🏥 **MIT Laboratory for Computational Physiology (wfdb-python, 2 merged):** [report why each waveform segment starts and the size of any preceding gap](https://github.com/MIT-LCP/wfdb-python/pull/1050), and [respect externally marked segment boundaries](https://github.com/MIT-LCP/wfdb-python/pull/1051).
@@ -175,7 +176,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ## 📊 Where my work has landed
 
-**280 pull requests merged on GitHub across 19 upstream repositories**, plus 2 accepted through TauCeti's Bors merge bot (**282 accepted contributions in total**). The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 28 Dec 2026.
+**281 pull requests merged on GitHub across 20 upstream repositories**, plus 2 accepted through TauCeti's Bors merge bot (**283 accepted contributions in total**). The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 28 Dec 2026.
 
 <table>
 <tr>
@@ -191,7 +192,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 12 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 3 | classical mechanics and a code-checking tool |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, NVIDIA cudaq-pulse, SU2, Meep, MIT WFDB, Berkeley ABC, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 18 | fixes, docs and plugins in open-source software |
+| NASA PolyCARP, NVIDIA cudaq-pulse and numba-cuda-mlir, SU2, Meep, MIT WFDB, Berkeley ABC, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 19 | fixes, docs and plugins in open-source software |
 
 </td>
 </tr>
@@ -199,12 +200,12 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 280 merged pull requests, by project
+    title 281 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
     "Left to Solve" : 33
     "Left to Solve Biology" : 4
     "Lean Riemann Hypothesis project" : 28
-    "Other scientific and engineering projects" : 21
+    "Other scientific and engineering projects" : 22
     "Unsolved Science" : 7
     "Google DeepMind" : 12
 ```
@@ -545,6 +546,7 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 - 🟢 NVIDIA cudaq-pulse: [add examples for the frequency and phase estimators in `classical.calibration`](https://github.com/NVIDIA/cudaq-pulse/pull/1371) *(merged)*
 - 🟢 NVIDIA cudaq-pulse: [add runnable examples for amplitude calibration and search helpers](https://github.com/NVIDIA/cudaq-pulse/pull/1375) *(merged)*
 - 🟢 NVIDIA cudaq-pulse: [teach T1 and Ramsey measurements on cat qubits and neutral atoms](https://github.com/NVIDIA/cudaq-pulse/pull/1376) *(merged)*
+- 🟢 NVIDIA numba-cuda-mlir: [include the Blackwell cuda-gdb job in the CI status check](https://github.com/NVIDIA/numba-cuda-mlir/pull/572) *(merged)*
 - 📡 Meep (began at MIT): [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
 - 🏥 MIT LCP (wfdb-python): [say why each segment from `split_segments` starts](https://github.com/MIT-LCP/wfdb-python/pull/1050) *(merged)*
 - 🏥 MIT LCP (wfdb-python): [allow caller-provided waveform segment boundaries](https://github.com/MIT-LCP/wfdb-python/pull/1051) *(merged)*
