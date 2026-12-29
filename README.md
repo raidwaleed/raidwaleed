@@ -16,9 +16,9 @@ AI helps me explore further. Evidence, experiments and machine-checked proofs de
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-281_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-284_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-281-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-12_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-7_merged-76b900?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3ANVIDIA) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-2_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![Berkeley_ABC](https://img.shields.io/badge/Berkeley_ABC-2_merged-003262?style=flat-square)](https://github.com/berkeley-abc/abc/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) [![Left to Solve Biology](https://img.shields.io/badge/Left_to_Solve_Biology-4_merged-138a72?style=flat-square)](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![TauCeti](https://img.shields.io/badge/TauCeti-2_Bors_accepted-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-284-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-15_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-7_merged-76b900?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3ANVIDIA) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-2_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![Berkeley_ABC](https://img.shields.io/badge/Berkeley_ABC-2_merged-003262?style=flat-square)](https://github.com/berkeley-abc/abc/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) [![Left to Solve Biology](https://img.shields.io/badge/Left_to_Solve_Biology-4_merged-138a72?style=flat-square)](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![TauCeti](https://img.shields.io/badge/TauCeti-2_Bors_accepted-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Research citations](#research-citations--recognition) · [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -106,6 +106,7 @@ In [`formal-conjectures`](https://github.com/google-deepmind/formal-conjectures)
 - [Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793): proof plus a sharpness result
 - [Conjecture 255, fixed total domination variant](https://github.com/google-deepmind/formal-conjectures/pull/10134) and [sharpness result](https://github.com/google-deepmind/formal-conjectures/pull/10143)
 - [Erdős Problem 1127 (Hajnal variant)](https://github.com/google-deepmind/formal-conjectures/pull/10141) ([Kakutani variant](https://github.com/google-deepmind/formal-conjectures/pull/10142)), [Erdős Problem 762 (Steiner variant)](https://github.com/google-deepmind/formal-conjectures/pull/10144), and [Written on the Wall II Conjecture 401a](https://github.com/google-deepmind/formal-conjectures/pull/10145)
+- New Lean results: the [log-rank lower-bound lemma](https://github.com/google-deepmind/formal-conjectures/pull/10136), [generic matrix rank](https://github.com/google-deepmind/formal-conjectures/pull/10139), and an [obstruction to resolution of singularities over non-perfect fields](https://github.com/google-deepmind/formal-conjectures/pull/10140)
 - Three more proofs from the [Palomar registry bundle](https://github.com/raidwaleed/formal-conjectures-proofs-rw) (Erdős problems 214, 860 and 1100)
 
 </td>
@@ -176,7 +177,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ## 📊 Where my work has landed
 
-**281 pull requests merged on GitHub across 20 upstream repositories**, plus 2 accepted through TauCeti's Bors merge bot (**283 accepted contributions in total**). The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 28 Dec 2026.
+**284 pull requests merged on GitHub across 20 upstream repositories**, plus 2 accepted through TauCeti's Bors merge bot (**286 accepted contributions in total**). The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 29 Dec 2026.
 
 <table>
 <tr>
@@ -189,7 +190,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 | [Left to Solve](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 33 | Lean proofs and formal statements for OEIS, MathOverflow, Erdős and physics entries |
 | [Left to Solve Biology](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 4 | Lean formalizations of mathematical biology results, accepted by automated checks |
 | [Unsolved Science](https://github.com/Okidoki9903/unsolved-science/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 7 | including a [disproof of the Price of Asynchrony conjecture](https://github.com/Okidoki9903/unsolved-science/pull/1034) |
-| [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 12 | `cryptids` records and `formal-conjectures` proofs |
+| [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 15 | `cryptids` records and `formal-conjectures` proofs |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 3 | classical mechanics and a code-checking tool |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
 | NASA PolyCARP, NVIDIA cudaq-pulse and numba-cuda-mlir, SU2, Meep, MIT WFDB, Berkeley ABC, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 19 | fixes, docs and plugins in open-source software |
@@ -200,14 +201,14 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 281 merged pull requests, by project
+    title 284 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
     "Left to Solve" : 33
     "Left to Solve Biology" : 4
     "Lean Riemann Hypothesis project" : 28
     "Other scientific and engineering projects" : 22
     "Unsolved Science" : 7
-    "Google DeepMind" : 12
+    "Google DeepMind" : 15
 ```
 
 ---
@@ -403,7 +404,7 @@ pie showData
 
 </details>
 
-## 🤖 Google DeepMind (12 merged)
+## 🤖 Google DeepMind (15 merged)
 
 **`cryptids`: Turing machines equivalent to open problems, verified in Lean 4 (3 merged)**
 
@@ -411,7 +412,7 @@ pie showData
 - ✅ [18-state Catalan–Mersenne conjecture machine](https://github.com/google-deepmind/cryptids/pull/88)
 - ✅ [26-state Brocard's problem machine (27 → 26 states)](https://github.com/google-deepmind/cryptids/pull/67)
 
-**`formal-conjectures` (9 merged)**
+**`formal-conjectures` (12 merged)**
 
 - ✅ [Formalize the lower-bound variant of Erdős Problem 1143 on distinct prime multiples](https://github.com/google-deepmind/formal-conjectures/pull/8739) *(merged)*
 - ✅ [Proof of Written on the Wall II Conjecture 310](https://github.com/google-deepmind/formal-conjectures/pull/8793) *(merged)*
@@ -423,8 +424,12 @@ pie showData
 - ✅ [Erdős Problem 762: `steiner` variant](https://github.com/google-deepmind/formal-conjectures/pull/10144) *(merged)*
 - ✅ [Written on the Wall II Conjecture 401a](https://github.com/google-deepmind/formal-conjectures/pull/10145) *(merged)*
 
+- ✅ [Log-rank conjecture: logarithmic lower-bound lemma](https://github.com/google-deepmind/formal-conjectures/pull/10136) *(merged)*
+- ✅ [Tensor rank: generic rank of matrices](https://github.com/google-deepmind/formal-conjectures/pull/10139) *(merged)*
+- ✅ [Resolution of singularities: obstruction over non-perfect fields](https://github.com/google-deepmind/formal-conjectures/pull/10140) *(merged)*
+
 <details>
-<summary>10 selected open PRs (review and merge status may change)</summary>
+<summary>7 selected open PRs (review and merge status may change)</summary>
 
 - [Erdős Problem 346](https://github.com/google-deepmind/formal-conjectures/pull/8933)
 - [Erdős Problem 346 variant (`f_isAddStronglyCompleteNatSeq`)](https://github.com/google-deepmind/formal-conjectures/pull/8929)
@@ -433,9 +438,6 @@ pie showData
 - [Erdős Problem 892 on primitive sequences](https://github.com/google-deepmind/formal-conjectures/pull/8805)
 - [Written on the Wall II conjectures 268, 281 and 302](https://github.com/google-deepmind/formal-conjectures/pull/8825)
 - [Written on the Wall II conjectures 232, 235, 247 and 258](https://github.com/google-deepmind/formal-conjectures/pull/8824)
-- [Log-rank conjecture: logarithmic lower bound](https://github.com/google-deepmind/formal-conjectures/pull/10136)
-- [Generic rank of matrices (tensor rank)](https://github.com/google-deepmind/formal-conjectures/pull/10139)
-- [Resolution of singularities fails over non-perfect fields](https://github.com/google-deepmind/formal-conjectures/pull/10140)
 
 </details>
 
@@ -560,7 +562,7 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (352 open PRs, as of 28 Dec 2026)
+## ⏳ Under review (389 open PRs, as of 29 Dec 2026)
 
 [Live open contribution list](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Aopen+-user%3Araidwaleed). Open proposals are not counted as accepted contributions.
 
@@ -650,8 +652,28 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 </details>
 
 <details>
-<summary><b>facebookresearch/atlas-lean</b> (129)</summary>
+<summary><b>facebookresearch/atlas-lean</b> (149)</summary>
 
+- [Prove multivariateTweedie](https://github.com/facebookresearch/atlas-lean/pull/61946)
+- [MathlibExt: define VagueConvergence on compactly supported tests](https://github.com/facebookresearch/atlas-lean/pull/61945)
+- [Prove MetaMathlibExt.equalRowHermiteRemainder](https://github.com/facebookresearch/atlas-lean/pull/61944)
+- [Prove monotoneMountain_exists_convex_and_isDiagonal](https://github.com/facebookresearch/atlas-lean/pull/61943)
+- [Prove uniformlyChargedBall_energy and retire wanted statement](https://github.com/facebookresearch/atlas-lean/pull/61942)
+- [Prove MeasureTheory.volume_superlevel_le_volume_shifted_superlevel](https://github.com/facebookresearch/atlas-lean/pull/61941)
+- [MathlibExt: prove local volume factor of hyperspherical coordinates](https://github.com/facebookresearch/atlas-lean/pull/61940)
+- [MathlibExt: prove sub_integral_mul_eq_integral_kernel_mul_deriv](https://github.com/facebookresearch/atlas-lean/pull/61939)
+- [Prove upper half-space Möbius action and limit-set basepoint invariance](https://github.com/facebookresearch/atlas-lean/pull/61938)
+- [Prove free-scalar creation energy step in a periodic box](https://github.com/facebookresearch/atlas-lean/pull/61937)
+- [Prove centered maximal averages essential supremum bound](https://github.com/facebookresearch/atlas-lean/pull/61936)
+- [MathlibExt: prove forward_site_probability for lazy lattice walks](https://github.com/facebookresearch/atlas-lean/pull/61935)
+- [Prove uniform approximation by a resolvent coordinate](https://github.com/facebookresearch/atlas-lean/pull/61934)
+- [Prove triangularMembrane_modes in MathlibExt.Analysis.PDE](https://github.com/facebookresearch/atlas-lean/pull/61933)
+- [Prove factored Schur bound for integral operators](https://github.com/facebookresearch/atlas-lean/pull/61902)
+- [Prove real direction of the logarithmic gradient](https://github.com/facebookresearch/atlas-lean/pull/61901)
+- [MathlibExt: prove homogeneousGraph_polarFactorization](https://github.com/facebookresearch/atlas-lean/pull/61900)
+- [Prove canonical thermodynamics of a single Ising bond](https://github.com/facebookresearch/atlas-lean/pull/61899)
+- [Prove optimalMulRF_iff_reducedRF_iff_maximumSupport (MulRFWanted)](https://github.com/facebookresearch/atlas-lean/pull/61898)
+- [Prove loop-free induction decides safety (LoopFreeSafetyWanted)](https://github.com/facebookresearch/atlas-lean/pull/61897)
 - [Prove compact abelianization for groups with property (T)](https://github.com/facebookresearch/atlas-lean/pull/61880)
 - [Prove complex_lines_on_indefinite_hyperquadric in MathlibExt](https://github.com/facebookresearch/atlas-lean/pull/61879)
 - [Prove triangle integrals in Schwarz reflection vanish and retire SchwarzReflectionTriangleWanted](https://github.com/facebookresearch/atlas-lean/pull/61878)
@@ -816,7 +838,7 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 </details>
 
 <details>
-<summary><b>google-deepmind/formal-conjectures</b> (21)</summary>
+<summary><b>google-deepmind/formal-conjectures</b> (18)</summary>
 
 - [feat(OpenQuantumProblems/10): Formalize additivity of classical capacity and minimum output entropy](https://github.com/google-deepmind/formal-conjectures/pull/12660)
 - [feat(OpenQuantumProblems/28): Formalize local equivalence of graph states](https://github.com/google-deepmind/formal-conjectures/pull/12659)
@@ -828,9 +850,6 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 - [feat(Arxiv/2604.22375): prove Ciobanu-Turaev Conjecture 1 and Theorem 2](https://github.com/google-deepmind/formal-conjectures/pull/10492)
 - [feat(WrittenOnTheWallII/GraphConjecture111): link Palomar formal proof PALOMAR-2026-12-25-000189](https://github.com/google-deepmind/formal-conjectures/pull/10490)
 - [feat(WrittenOnTheWallII/GraphConjecture157): add Palomar formal proof PALOMAR-2026-12-25-000189](https://github.com/google-deepmind/formal-conjectures/pull/10484)
-- [feat(Wikipedia/ResolutionOfSingularities): prove exists_not_hasResolution_of_not_perfectField](https://github.com/google-deepmind/formal-conjectures/pull/10140)
-- [feat(Arxiv/0805.3777/TensorRank): prove isGenericRank_matrix](https://github.com/google-deepmind/formal-conjectures/pull/10139)
-- [feat(Wikipedia/LogRankConjecture): prove log_lower_bound](https://github.com/google-deepmind/formal-conjectures/pull/10136)
 - [feat(GreensOpenProblems/22): prove green_22.variants.lower_nine](https://github.com/google-deepmind/formal-conjectures/pull/10135)
 - [feat(ErdosProblems/346): prove `erdos_346`](https://github.com/google-deepmind/formal-conjectures/pull/8933)
 - [feat(ErdosProblems/346): prove `erdos_346.variants.f_isAddStronglyCompleteNatSeq`](https://github.com/google-deepmind/formal-conjectures/pull/8929)
@@ -843,8 +862,15 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 </details>
 
 <details>
-<summary><b>lefttosolve-bio/left-to-solve-biology</b> (3)</summary>
+<summary><b>lefttosolve-bio/left-to-solve-biology</b> (10)</summary>
 
+- [Biology result: semple-steel-threshold-six-states](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1451)
+- [Biology result: competitive-lv3-limit-cycles](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1450)
+- [Biology result: sairs-global-stability-conjecture](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1449)
+- [Biology result: hp-2d-square-benchmark-100mers](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1448)
+- [Biology result: planar-mass-action-hilbert-number](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1447)
+- [Biology result: and-net-no-local-negative-cycle-no-fixed-point-min-dimension](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1446)
+- [Biology result: mackey-glass-decreasing-local-implies-global](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1445)
 - [Biology result: and-net-attractive-cycle-local-negative-cycle](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/587)
 - [Biology result: household-herd-immunity-hd-exceeds-hc](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/554)
 - [Biology result: feliu-helmer-one-reversible-reaction-three-steady-states](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/530)
@@ -887,13 +913,6 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 - [\[libcu++\] Support move-only projection results in indirect callable concepts (P2609R3)](https://github.com/NVIDIA/cccl/pull/13533)
 - [\[libcu++\] Implement ranges::starts_with and ranges::ends_with (P1659R3)](https://github.com/NVIDIA/cccl/pull/13532)
 - [\[libcu++\] Make multi-parameter view constructors explicit (P2711R1)](https://github.com/NVIDIA/cccl/pull/13531)
-
-</details>
-
-<details>
-<summary><b>leanprover-community/physlib</b> (1)</summary>
-
-- [feat(PhyslibAlpha/Thermodynamics): formalize Carnot's theorem for heat engines, refrigerators, and heat pumps](https://github.com/leanprover-community/physlib/pull/2513)
 
 </details>
 
@@ -1120,8 +1139,9 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 </details>
 
 <details>
-<summary><b>NVIDIA/cudf-spark-tools</b> (17)</summary>
+<summary><b>NVIDIA/cudf-spark-tools</b> (18)</summary>
 
+- [Count unreported inputs as N/A when the progress bar finishes](https://github.com/NVIDIA/cudf-spark-tools/pull/2277)
 - [Restore optional GPU worker sizing for the Qualification CLI](https://github.com/NVIDIA/cudf-spark-tools/pull/2276)
 - [Honor Dataproc Serverless GPU limits in profiling recommendations](https://github.com/NVIDIA/cudf-spark-tools/pull/2275)
 - [Allow OnPrem target sizing without a GPU name](https://github.com/NVIDIA/cudf-spark-tools/pull/2274)
@@ -1170,8 +1190,9 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 </details>
 
 <details>
-<summary><b>NVIDIA-NeMo/Lens</b> (1)</summary>
+<summary><b>NVIDIA-NeMo/Lens</b> (2)</summary>
 
+- [fix(logging): warn when no OpenTelemetry logging handler is available](https://github.com/NVIDIA-NeMo/Lens/pull/120)
 - [test(logging): verify trace correlation through the real OpenTelemetry bridge](https://github.com/NVIDIA-NeMo/Lens/pull/119)
 
 </details>
@@ -1195,6 +1216,84 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 <summary><b>NVIDIA/raft</b> (1)</summary>
 
 - [\[REVIEW\] Correct the histogram binner callback signatures](https://github.com/NVIDIA/raft/pull/3251)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/deepops</b> (1)</summary>
+
+- [fix(setup): check the controller Python version before creating the virtualenv](https://github.com/NVIDIA/deepops/pull/1510)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/k8s-test-infra</b> (1)</summary>
+
+- [docs(helm): correct the minimum Go version for source builds](https://github.com/NVIDIA/k8s-test-infra/pull/1763)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/container-canary</b> (1)</summary>
+
+- [Report the Docker CLI error when docker ps fails](https://github.com/NVIDIA/container-canary/pull/111)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/nim-skills</b> (2)</summary>
+
+- [nim-select: avoid selecting a model from an incomplete catalog](https://github.com/NVIDIA/nim-skills/pull/40)
+- [nim-select: check macOS ACLs on output and cache folders](https://github.com/NVIDIA/nim-skills/pull/39)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/hpc-container-maker</b> (1)</summary>
+
+- [Use librdmacm1t64 for inbox OFED on Ubuntu 24.04 and later](https://github.com/NVIDIA/hpc-container-maker/pull/557)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/cloudai</b> (1)</summary>
+
+- [\[Kubernetes\] Use the Python client's kubeconfig for kubectl](https://github.com/NVIDIA/cloudai/pull/1204)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/diffusion-audio-restoration</b> (1)</summary>
+
+- [Use a relative checkpoint directory by default in all three launchers](https://github.com/NVIDIA/diffusion-audio-restoration/pull/10)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/AMGX</b> (1)</summary>
+
+- [Clamp the convergence angle cosine before calling acos](https://github.com/NVIDIA/AMGX/pull/405)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/enroot</b> (1)</summary>
+
+- [Skip Enroot configuration for help and version requests](https://github.com/NVIDIA/enroot/pull/291)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/DeepLearningExamples</b> (1)</summary>
+
+- [\[ELECTRA/TF2\] Fix pretraining arguments in the DGX-1 and Slurm examples](https://github.com/NVIDIA/DeepLearningExamples/pull/1473)
+
+</details>
+
+<details>
+<summary><b>NVIDIA/cloud-native-docs</b> (1)</summary>
+
+- [docs(gpu-operator): Clarify which DRA installation the maturity table covers](https://github.com/NVIDIA/cloud-native-docs/pull/562)
 
 </details>
 
