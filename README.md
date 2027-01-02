@@ -4,6 +4,8 @@
 
 ### Curiosity is my discipline.
 
+**[raidwaleed.github.io](https://raidwaleed.github.io/)** · [Full CV](https://raidwaleed.github.io/Raidh-Waleed-CV.pdf)
+
 I build to discover what I don't yet know enough to be fascinated by.<br>
 Some questions lead me into mathematics, others into the night sky, the machinery of life, or the possibilities of artificial intelligence.
 
