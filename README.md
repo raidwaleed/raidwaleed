@@ -9,16 +9,16 @@ Some questions lead me into mathematics, others into the night sky, the machiner
 
 AI helps me explore further. Evidence, experiments and machine-checked proofs determine what holds up.
 
-**My open-source contributions have been merged into projects from Google DeepMind, NASA, NVIDIA, Meta FAIR, MIT's Laboratory for Computational Physiology and UC Berkeley.**
+**My open-source contributions have been merged into projects from Google DeepMind, NASA, NVIDIA, Meta FAIR, MIT's Laboratory for Computational Physiology, UC Berkeley, and RDKit.**
 
 <br>
 
 [![Record](https://img.shields.io/badge/RECORD-80--state_Riemann_Hypothesis_machine-d4af37?style=for-the-badge)](https://github.com/google-deepmind/cryptids/pull/87)
 [![Recurrence preprint](https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.25228205-10675f?style=for-the-badge)](https://doi.org/10.5281/zenodo.25228205)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8360--7835-437421?style=for-the-badge)](https://orcid.org/0009-0003-8360-7835)
-[![Merged](https://img.shields.io/badge/MERGED-296_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
+[![Merged](https://img.shields.io/badge/MERGED-297_pull_requests-2ea44f?style=for-the-badge)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+-user%3Araidwaleed)
 
-![merged](https://img.shields.io/badge/merged-296-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-21_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-12_merged-76b900?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3ANVIDIA) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_WFDB](https://img.shields.io/badge/MIT_WFDB-2_merged-a31f34?style=flat-square)](https://github.com/MIT-LCP/wfdb-python/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) [![Berkeley_ABC](https://img.shields.io/badge/Berkeley_ABC-2_merged-003262?style=flat-square)](https://github.com/berkeley-abc/abc/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) [![Left to Solve Biology](https://img.shields.io/badge/Left_to_Solve_Biology-4_merged-138a72?style=flat-square)](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![TauCeti](https://img.shields.io/badge/TauCeti-2_Bors_accepted-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24974561-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
+![merged](https://img.shields.io/badge/merged-297-2ea44f?style=flat-square) ![Google_DeepMind](https://img.shields.io/badge/Google_DeepMind-21_merged-4285f4?style=flat-square) [![NASA](https://img.shields.io/badge/NASA-1_merged-0b3d91?style=flat-square)](https://github.com/nasa/PolyCARP/pull/6) [![NVIDIA](https://img.shields.io/badge/NVIDIA-12_merged-76b900?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3ANVIDIA) [![SU2](https://img.shields.io/badge/SU2_aircraft_simulation-1_merged-8c1515?style=flat-square)](https://github.com/su2code/SU2/pull/3133) [![Meep](https://img.shields.io/badge/Meep_light_simulation-1_merged-a31f34?style=flat-square)](https://github.com/NanoComp/meep/pull/3421) [![MIT_LCP](https://img.shields.io/badge/MIT_LCP-3_merged-a31f34?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3AMIT-LCP) [![RDKit](https://img.shields.io/badge/RDKit-1_merged-2f6b8a?style=flat-square)](https://github.com/rdkit/rdkit/pull/9951) [![Berkeley_ABC](https://img.shields.io/badge/Berkeley_ABC-2_merged-003262?style=flat-square)](https://github.com/berkeley-abc/abc/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![Meta_ATLAS](https://img.shields.io/badge/Meta_ATLAS-175_merged-0866ff?style=flat-square) ![Lean_RH_project](https://img.shields.io/badge/Lean_Riemann_Hypothesis_project-28_merged-6f42c1?style=flat-square) ![Physlib](https://img.shields.io/badge/Physlib-3_merged-8a2be2?style=flat-square) [![Left to Solve Biology](https://img.shields.io/badge/Left_to_Solve_Biology-4_merged-138a72?style=flat-square)](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) ![TauCeti](https://img.shields.io/badge/TauCeti-2_Bors_accepted-0ea5e9?style=flat-square) ![paper](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25891579-1682d4?style=flat-square) ![Lean](https://img.shields.io/badge/Lean-4-blue?style=flat-square)
 
 [Research citations](#research-citations--recognition) · [Original research](#original-research) · [How I work](#how-i-work) · [Lean proofs](https://github.com/raidwaleed/lean-proofs) · [Full record](#full-record) · [X @raidhwaleed](https://x.com/raidhwaleed)
 
@@ -30,7 +30,7 @@ By day I lead B2B partnerships and AI & platform development at [Resort Life](ht
 
 ## Research citations & recognition
 
-Beyond merged contributions, some of my AI-assisted mathematical work has been cited, formally registered, discussed and extended by others.
+Some of my AI-assisted research has been cited, formally registered, discussed and extended by others. My open-source engineering work has also received documented release credit.
 
 | Source | Recognition |
 |---|---|
@@ -40,7 +40,9 @@ Beyond merged contributions, some of my AI-assisted mathematical work has been c
 | **[Google DeepMind · Cryptids](https://google-deepmind.github.io/cryptids/Cryptids/Brocard26/)** | Credits my 26-state Brocard machine reduction in its technical documentation. Another contributor later [built on my 18-state Catalan–Mersenne machine](https://github.com/google-deepmind/cryptids/pull/102) to reach 16 states. |
 | **[AI Proof Watch](https://aiproofwatch.com/updates/a-sharp-distance-sum-bound-for-total-domination-125e7d45)** | Discusses the total domination proof and its sharpness, with notes on formal verification and the remaining opportunity for a human-readable explanation. Also [credits my Lean proof of WOWII Conjecture 111](https://aiproofwatch.com/problems/wowii-111-neighborhood-independence), with a named citation and BibTeX record. |
 
-These are public citations, formal verification records and documented reuse, not claims of journal peer review or institutional affiliation.
+| **[RDKit · 2026.09.4 release](https://github.com/rdkit/rdkit/releases/tag/Release_2026_09_4)** | Named in the official release acknowledgments for my [SMARTS substructure-count documentation contribution](https://github.com/rdkit/rdkit/pull/9951) to the open-source cheminformatics toolkit. |
+
+These are public citations, formal verification records, documented reuse and release acknowledgments, not claims of journal peer review or institutional affiliation.
 
 ---
 
@@ -66,13 +68,13 @@ For a recurrence with coefficient `a` and starting pair `(x, y)`, the number is 
 
 [Preprint](https://doi.org/10.5281/zenodo.25228205) · [Reproduce the results](https://github.com/raidwaleed/lean-proofs/tree/main/recurrence-periods) · [Archived software](https://doi.org/10.5281/zenodo.25228819)
 
-### [Gcds of sums of consecutive Fibonacci and Lucas powers](https://doi.org/10.5281/zenodo.24974561)
+### [Gcds of sums of consecutive Fibonacci and Lucas powers](https://doi.org/10.5281/zenodo.25891579)
 
 I took up [Question 6.1 of Mbirika and Spilker](https://arxiv.org/abs/2204.12626). Pick a length, slide a window along the sequence and add the powers inside it. Which numbers divide every sum?
 
-**Proof status** · Lean checks all odd Fibonacci powers from 3 onward and both sequences for powers 3 through 7. The general odd-power Lucas argument has one remaining case in this repository.
+**Proof status (revised 2 Jan 2027)** · The revised manuscript withdraws the earlier universal odd-power formula: exponent 189 and window length 70 give gcd 911, not 1, in both sequences. It separates Lean-verified results from finite computational checks; the general odd-power Lucas problem remains open.
 
-[Paper](https://doi.org/10.5281/zenodo.24974561) · [Proofs and remaining cases](https://github.com/raidwaleed/lean-proofs#fibonacci-and-lucas-power-sums)
+[Revised paper (v2)](https://doi.org/10.5281/zenodo.25891579) · [Proofs and remaining cases](https://github.com/raidwaleed/lean-proofs#fibonacci-and-lucas-power-sums)
 
 ---
 
@@ -157,12 +159,12 @@ The detector is proved equivalent to the spec and tested against NASA's C++ impl
 - 🟢 **NVIDIA GPU compiler (numba-cuda-mlir, 1 merged):** [make the Blackwell GPU debugger job count towards the CI status check](https://github.com/NVIDIA/numba-cuda-mlir/pull/572).
 - 💨 **Aircraft and airflow simulation (SU2, began at Stanford):** [fixed how movement and forces pass between a flexible structure, such as a wing, and the air](https://github.com/su2code/SU2/pull/3133)
 - 📡 **Light simulation (Meep, began at MIT):** [fixed a crash in its design-optimisation tools](https://github.com/NanoComp/meep/pull/3421)
-- 🏥 **MIT Laboratory for Computational Physiology (wfdb-python, 2 merged):** [report why each waveform segment starts and the size of any preceding gap](https://github.com/MIT-LCP/wfdb-python/pull/1050), and [respect externally marked segment boundaries](https://github.com/MIT-LCP/wfdb-python/pull/1051).
+- 🏥 **MIT Laboratory for Computational Physiology (3 merged across WFDB and PhysioNet):** [report why each waveform segment starts and the size of any preceding gap](https://github.com/MIT-LCP/wfdb-python/pull/1050), [respect externally marked segment boundaries](https://github.com/MIT-LCP/wfdb-python/pull/1051), and [remove unnecessary retry-test delay while preserving coverage](https://github.com/MIT-LCP/physionet/pull/247).
 - 🧩 **UC Berkeley's ABC logic synthesis and verification framework (2 merged):** [fixed traversal of constant-driven logic to prevent an optimization crash](https://github.com/berkeley-abc/abc/pull/706) and [corrected register accounting in formal verification counterexamples](https://github.com/berkeley-abc/abc/pull/707).
 - ⚛️ **Physlib:** [nonlinear pendulum amplitude bound & turning points](https://github.com/leanprover-community/physlib/pull/2258) and [damped oscillator energy balance](https://github.com/leanprover-community/physlib/pull/2253)
 - 🧬 **Left to Solve Biology (4 merged):** formal proofs on [glucose–insulin model stability](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1400), [mutation-model threshold](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1401), [multitype epidemic final size](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1402) and [a model decay bound](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1403), accepted by automated checks.
 - 📊 **University of Washington Interactive Data Lab (Flechette):** [export Apache Arrow IPC decoding helpers and message headers](https://github.com/uwdata/flechette/pull/95).
-- 🧪 **RDKit:** [document cartridge SMARTS substructure counts](https://github.com/rdkit/rdkit/pull/9951) · **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118) · 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
+- 🧪 **RDKit:** [document cartridge SMARTS substructure counts](https://github.com/rdkit/rdkit/pull/9951), [credited in release 2026.09.4](https://github.com/rdkit/rdkit/releases/tag/Release_2026_09_4) · **PySCF:** [one-electron SCF logging fix](https://github.com/pyscf/pyscf/pull/3701) · ⚛️ **QuTiP:** [Bloch sphere `frame_width` fix](https://github.com/qutip/qutip/pull/3118) · 🧬 **OpenFold-3:** [contributor guide fix](https://github.com/aqlaboratory/openfold-3/pull/528)
 
 </td>
 </tr>
@@ -182,7 +184,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ## 📊 Where my work has landed
 
-**296 pull requests merged on GitHub across 22 upstream repositories**, plus 2 accepted through TauCeti's Bors merge bot (**298 accepted contributions in total**). The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 1 Jan 2027.
+**297 pull requests merged on GitHub across 23 upstream repositories**, plus 2 accepted through TauCeti's Bors merge bot (**299 accepted contributions in total**). The chart counts GitHub-recorded merges; open proposals are tracked separately below. Updated 2 Jan 2027.
 
 <table>
 <tr>
@@ -198,7 +200,7 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 | [Google DeepMind](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged+org%3Agoogle-deepmind) | 21 | `cryptids` records and `formal-conjectures` results |
 | [Physlib](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+author%3Araidwaleed+is%3Amerged) | 3 | classical mechanics and a code-checking tool |
 | [TauCeti](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Araidwaleed) | 2 | graph theory (merged by Bors) |
-| NASA PolyCARP, NVIDIA cudaq-pulse, numba-cuda-mlir and stdexec, SU2, Meep, MIT WFDB, Berkeley ABC, UW Flechette, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 25 | fixes, docs and plugins in open-source software |
+| NASA PolyCARP, NVIDIA cudaq-pulse, numba-cuda-mlir and stdexec, SU2, Meep, MIT WFDB and PhysioNet, Berkeley ABC, UW Flechette, RDKit, PySCF, OpenFold-3, QuTiP, Hermes Agent | 26 | fixes, docs and plugins in open-source software |
 
 </td>
 </tr>
@@ -206,12 +208,12 @@ I distinguish written arguments, numerical evidence and proofs checked by Lean. 
 
 ```mermaid
 pie showData
-    title 296 merged pull requests, by project
+    title 297 merged pull requests, by project
     "Meta FAIR ATLAS" : 175
     "Left to Solve" : 33
     "Left to Solve Biology" : 4
     "Lean Riemann Hypothesis project" : 28
-    "Other scientific and engineering projects" : 28
+    "Other scientific and engineering projects" : 29
     "Unsolved Science" : 7
     "Google DeepMind" : 21
 ```
@@ -567,10 +569,11 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 - 📡 Meep (began at MIT): [accept NumPy scalars as the adjoint filter resolution](https://github.com/NanoComp/meep/pull/3421) *(merged)*
 - 🏥 MIT LCP (wfdb-python): [say why each segment from `split_segments` starts](https://github.com/MIT-LCP/wfdb-python/pull/1050) *(merged)*
 - 🏥 MIT LCP (wfdb-python): [allow caller-provided waveform segment boundaries](https://github.com/MIT-LCP/wfdb-python/pull/1051) *(merged)*
+- 🏥 MIT LCP (PhysioNet): [remove real backoff delay from exhausted-retries test](https://github.com/MIT-LCP/physionet/pull/247) *(merged 2 Jan 2027)*
 - 🧩 UC Berkeley ABC: [traverse constant-driven logic cones correctly](https://github.com/berkeley-abc/abc/pull/706) *(merged)*
 - 🧩 UC Berkeley ABC: [fix register count and message in induction counterexamples](https://github.com/berkeley-abc/abc/pull/707) *(merged)*
 - 📊 UW Flechette: [export IPC decode helpers and MessageHeader](https://github.com/uwdata/flechette/pull/95) *(merged)*
-- 🧪 RDKit: [document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951) *(merged)*
+- 🧪 RDKit: [document SMARTS parsing for cartridge substructure counts](https://github.com/rdkit/rdkit/pull/9951) *(merged; [official release acknowledgment](https://github.com/rdkit/rdkit/releases/tag/Release_2026_09_4))*
 - ⚛️ Physlib: [nonlinear pendulum amplitude bound and turning points](https://github.com/leanprover-community/physlib/pull/2258) *(merged)*
 - ⚛️ Physlib: [energy balance for the damped oscillator](https://github.com/leanprover-community/physlib/pull/2253) *(merged)*
 - ⚛️ Physlib: [linter for multiple copyright lines](https://github.com/leanprover-community/physlib/pull/2512) *(merged)*
@@ -578,7 +581,7 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 - 🧪 PySCF: [one-electron SCF method/chkfile logging fix](https://github.com/pyscf/pyscf/pull/3701) *(merged)*
 - ⚛️ QuTiP: [Bloch sphere wireframe respects `frame_width`](https://github.com/qutip/qutip/pull/3118) *(merged)*
 
-## ⏳ Under review (425 open PRs, as of 1 Jan 2027)
+## ⏳ Under review (1 Jan 2027 snapshot, adjusted for the 2 Jan merge)
 
 [Live open contribution list](https://github.com/pulls?q=is%3Apr+author%3Araidwaleed+is%3Aopen+-user%3Araidwaleed). Open proposals are not counted as accepted contributions.
 
@@ -1025,13 +1028,6 @@ Four Lean 4 proof submissions accepted by the [Left to Solve Biology](https://gi
 <summary><b>JSBSim-Team/jsbsim</b> (1)</summary>
 
 - [Clear the burn state of rocket engines on reset](https://github.com/JSBSim-Team/jsbsim/pull/1586)
-
-</details>
-
-<details>
-<summary><b>MIT-LCP/physionet</b> (1)</summary>
-
-- [Remove real backoff delay from exhausted-retries test](https://github.com/MIT-LCP/physionet/pull/247)
 
 </details>
 
